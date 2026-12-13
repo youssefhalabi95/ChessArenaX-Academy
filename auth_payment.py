@@ -19,6 +19,13 @@ from flask import (Blueprint, abort, current_app, flash, jsonify, redirect,
 from werkzeug.security import check_password_hash, generate_password_hash
 
 account_bp = Blueprint("account", __name__)
+
+def _merge_guest_learning(user_id):
+    try:
+        from learning_progress import merge_guest_progress
+        merge_guest_progress(user_id, session.get("guest_id"))
+    except Exception:
+        current_app.logger.exception("Could not merge guest learning history")
 DB_PATH = Path(__file__).resolve().parent / "chessarenax_accounts.sqlite3"
 LEMON_API = "https://api.lemonsqueezy.com/v1/checkouts"
 
@@ -153,9 +160,13 @@ def signup():
                         (email, generate_password_hash(password))
                     )
                     user_id = cur.lastrowid
+                guest_id = session.get("guest_id")
                 session.clear()
+                if guest_id:
+                    session["guest_id"] = guest_id
                 session["user_id"] = user_id
                 session["csrf_token"] = secrets.token_urlsafe(32)
+                _merge_guest_learning(user_id)
                 flash("Your account has been created.", "success")
                 return redirect(_safe_next(request.form.get("next")))
             except sqlite3.IntegrityError:
@@ -182,9 +193,13 @@ def login():
         if recent >= 10:
             flash("Too many sign-in attempts. Please wait 15 minutes before trying again.", "error")
         elif user and check_password_hash(user["password_hash"], password):
+            guest_id = session.get("guest_id")
             session.clear()
+            if guest_id:
+                session["guest_id"] = guest_id
             session["user_id"] = user["id"]
             session["csrf_token"] = secrets.token_urlsafe(32)
+            _merge_guest_learning(user["id"])
             return redirect(_safe_next(request.args.get("next") or request.form.get("next")))
         else:
             with _db() as conn:

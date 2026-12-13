@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="csrf-token" content="{{ csrf_token() }}">
   <title>{{ opening.name }} | ChessArenaX</title>
 
   <link
@@ -648,6 +649,7 @@
 
     if (game.history().length >= variation.moves.length) {
       status("Excellent — you completed this variation!", "good");
+      if (window.trackLearningEvent) window.trackLearningEvent("opening_variation_completed", {module:"openings", item_id:{{ opening.slug | tojson }}, concept:currentVariation().name || "Opening variation"});
       return;
     }
 
@@ -702,6 +704,7 @@ function runOpponentMoves() {
 
     if (game.history().length >= currentVariation().moves.length) {
       status("Variation completed! Great work.", "good");
+      if (window.trackLearningEvent) window.trackLearningEvent("opening_variation_completed", {module:"openings", item_id:{{ opening.slug | tojson }}, concept:currentVariation().name || "Opening variation"});
     } else if (game.turn() === userColor) {
       status("Your turn. Find the next move in the selected variation.");
     }
@@ -816,5 +819,6 @@ function runOpponentMoves() {
   syncModeUI();
   selectVariation(0);
 </script>
+<script src="{{ url_for('static', filename='learning.js') }}"></script>
 </body>
 </html>

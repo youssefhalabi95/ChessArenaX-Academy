@@ -1,0 +1,21 @@
+LESSON 13 — PROMPT X REDESIGN
+===============================
+
+Title: Wrong-Coloured Bishop
+Starting FEN: 5k2/8/4K2P/5B2/8/8/8/8 w - - 0 1
+
+Main line (White wins by keeping the defender out):
+1.Bh7 Ke8 2.Kf6 Kf8 3.Kg6 Ke8 4.Kg7 Kd8 5.Bg6 Ke7 6.h7 Kd6 7.h8=Q
+
+The bishop on h7 controls g8 and the h6-pawn controls g7. The barrier stays in place until the white king reaches g7 and controls h8. Only then can the bishop leave h7 and the pawn advance.
+
+Defensive refutation of the premature pawn push:
+1.h7? Kg7! 2.h8=Q+ Kxh8
+
+Black enters g7 after the pawn leaves h6. The promoted queen is not protected, and K+B vs K is drawn.
+
+The lesson's variations declare expected_terminal values. validate_endgame.py and audit_all_endgame_lessons.py were updated to validate promotion and insufficient-material outcomes rather than incorrectly requiring every Lesson 13 line to end in stalemate.
+
+Source used for the endgame concept and model move order: Chess in Blue, “Wrong-colored bishop and rook pawn: the promotion corner” (https://chessinblue.com/endgames/wrong-bishop-and-rook-pawn/), especially the section “Keep the king out of the corner”. The source describes the same material placement and the sequence used in the main line.
+
+Verification note: Stockfish 19 was not available in this environment. Run the full batch audit locally before publishing.

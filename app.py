@@ -18,19 +18,21 @@ if not app.config["SECRET_KEY"]:
         raise RuntimeError("Set the SECRET_KEY environment variable before starting ChessArenaX.")
 
 from auth_payment import account_bp, init_account_db
+from endgame_room import endgame_bp
+from endgame_data import LESSONS as ENDGAME_LESSONS
+from learning_progress import learning_bp, init_learning_db
+from move_explainer import describe_move, explain_opening_line
 
 app.register_blueprint(account_bp)
+app.register_blueprint(endgame_bp)
+app.register_blueprint(learning_bp)
 
 init_account_db()
+init_learning_db()
 
-# IMPORTANT:
-# Paste your COMPLETE existing OPENINGS = [...] list here,
-# unchanged, from your Opening Trainer app.py.
-#
-# Each opening should retain:
-# slug, name, side, description, variations
-# Each variation should retain:
-# name, plan, moves
+# Opening library. Each opening has: slug, name, side, description and variations.
+# Each variation has: name, plan and moves (SAN, from the standard start position).
+# Every line is replayed with python-chess by tools/check_openings.py.
 
 OPENINGS = [
     {
@@ -500,19 +502,6 @@ OPENINGS = [
 # Opening Trainer functions
 # -------------------------
 
-def explain_opening_move(san, ply, opening_name, plan):
-    """Basic move explanation; replace with your original function if preferred."""
-    move_number = (ply + 2) // 2
-    side = "White" if ply % 2 == 0 else "Black"
-
-    return (
-        f"{side}'s move {san} in the {opening_name}. "
-        f"Follow the plan: {plan} "
-        "Consider the move's effect on development, the center, king safety, "
-        "and the opponent's possible replies."
-    )
-
-
 @app.route("/")
 def home():
     white_openings = [o for o in OPENINGS if o.get("side", "").lower() == "white"]
@@ -523,7 +512,8 @@ def home():
         white_openings=white_openings,
         black_openings=black_openings,
         opening_count=len(OPENINGS),
-        variation_count=sum(len(o.get("variations", [])) for o in OPENINGS)
+        variation_count=sum(len(o.get("variations", [])) for o in OPENINGS),
+        endgame_count=len(ENDGAME_LESSONS)
     )
 
 @app.route("/privacy")
@@ -561,18 +551,15 @@ def opening_page(slug):
         moves = variation.get("moves", [])
         if isinstance(moves, str):
             moves = moves.split()
-        explained_moves = []
-
-        for ply, san in enumerate(moves):
-            explained_moves.append({
-                "san": san,
-                "explanation": explain_opening_move(
-                    san,
-                    ply,
-                    opening["name"],
-                    variation.get("plan", opening.get("description", "Develop your pieces."))
-                )
-            })
+        try:
+            explained_moves = [
+                {"san": item["san"], "explanation": item["explanation"]}
+                for item in explain_opening_line(moves)
+            ]
+        except ValueError:
+            # Unreachable for the bundled library, which is validated in tests.
+            explained_moves = [{"san": san, "explanation": "This move could not be explained."}
+                               for san in moves]
 
         explained_variations.append({
             **variation,
@@ -608,8 +595,57 @@ PUZZLES = []
 LOAD_ERROR = None
 
 
+CURATED_PUZZLE_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "puzzles_curated.json")
+
+
+def load_curated_puzzles(path=CURATED_PUZZLE_FILE):
+    """Load the bundled, engine-verified puzzle set.
+
+    Every puzzle is replayed with python-chess before it is accepted. The file is
+    produced by tools/curate_puzzles.py, which checks each solution with Stockfish.
+    Returns an empty list if the file is missing or unreadable.
+    """
+    if not os.path.isfile(path):
+        return []
+    try:
+        with open(path, encoding="utf-8") as handle:
+            data = json.load(handle)
+    except (OSError, ValueError):
+        return []
+
+    valid = []
+    for item in data.get("puzzles", []):
+        try:
+            board = chess.Board(item["fen"])
+            moves = list(item["moves"])
+            if not moves:
+                continue
+            for uci in moves:
+                move = chess.Move.from_uci(uci)
+                if move not in board.legal_moves:
+                    raise ValueError("illegal move in curated puzzle")
+                board.push(move)
+            valid.append({
+                "id": str(item["id"]),
+                "fen": item["fen"],
+                "moves": moves,
+                "rating": int(item.get("rating") or 1200),
+                "themes": item.get("themes", ""),
+                "url": item.get("url", ""),
+            })
+        except (KeyError, ValueError, TypeError):
+            continue
+    return valid
+
+
 def load_puzzles():
     global PUZZLES, LOAD_ERROR
+
+    curated = load_curated_puzzles()
+    if curated:
+        PUZZLES = curated
+        LOAD_ERROR = None
+        return
 
     try:
         response = requests.get(PUZZLE_URL, timeout=30)
@@ -679,36 +715,9 @@ def load_puzzles():
 
 
 def explain_tactics_move(board, move):
-    san = board.san(move)
-    piece = board.piece_at(move.from_square)
-
-    piece_names = {
-        chess.PAWN: "pawn",
-        chess.KNIGHT: "knight",
-        chess.BISHOP: "bishop",
-        chess.ROOK: "rook",
-        chess.QUEEN: "queen",
-        chess.KING: "king"
-    }
-
-    piece_name = piece_names.get(piece.piece_type, "piece") if piece else "piece"
-    parts = []
-
-    if board.is_capture(move):
-        parts.append("captures material")
-    else:
-        parts.append("moves to a new square")
-
-    if board.gives_check(move):
-        parts.append("gives check")
-
-    if move.promotion:
-        parts.append("promotes")
-
-    return (
-        f"{san}: the {piece_name} {', '.join(parts)}. "
-        "Look at the opponent's forcing replies and the threats created."
-    )
+    """Factual sentence for a solution move. The SAN is shown separately by the page."""
+    clause = describe_move(board, move)
+    return clause[:1].upper() + clause[1:]
 
 
 def puzzle_by_id(puzzle_id):
@@ -718,14 +727,6 @@ def puzzle_by_id(puzzle_id):
 @app.route("/tactics")
 def tactics_home():
     return render_template("tactics.html")
-
-# ============================================================
-# CHESSARENA X STRATEGY LAB
-# ============================================================
-
-@app.route("/strategy")
-def strategy_home():
-    return render_template("strategy.html")
 
 
 @app.route("/api/status")

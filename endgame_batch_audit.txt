@@ -1,0 +1,247 @@
+CHESSARENAX ENDGAME MASTERY — BATCH ENGINE AUDIT
+Lessons audited: 14
+Skipped lesson IDs: [4]
+Stockfish depth: 18
+Root candidates: MultiPV 5 | Line checkpoints: MultiPV 3
+Scores are from the side-to-move perspective at each position.
+==============================================================================
+
+LESSON 1: Direct opposition: who must give way?
+------------------------------------------------------------------------------
+FEN: 8/8/4k3/8/4K3/4P3/8/8 w - - 0 1
+Side to move: White
+ROOT TOP MOVES:
+  1. Kd4        +0.01  PV: Kd4 Kd6 Ke4 Ke6 Kf4 Kf6 Kg3 Ke5
+  2. Kf4        +0.01  PV: Kf4 Kf6 Ke4 Ke6 Kd4 Kd6 Kc3 Ke6
+  3. Kf3        +0.00  PV: Kf3 Ke5 Kg3 Ke4 Kf2 Kf5 Kf3
+  4. Kd3        +0.00  PV: Kd3 Ke5 Kc2 Ke4 Kd2 Kd5 Ke1 Ke4
+AUTHORED LINE (4 plies):
+  REVIEW FLAG at ply 3 (White to move): authored Ke4; top 3: 1.Kc3 (+0.06), 2.Kc4 (+0.00), 3.e4 (+0.00)
+  LINE: 1.Kd4 1...Kd6 2.Ke4 2...Ke6
+  END POSITION: non-terminal.
+
+LESSON 2: The rule of the square: can the king catch the pawn?
+------------------------------------------------------------------------------
+FEN: 8/8/2k5/8/P7/8/8/4K3 w - - 0 1
+Side to move: White
+ROOT TOP MOVES:
+  1. Kd2        +0.41  PV: Kd2 Kb6 Kc2 Ka6 Kb3 Ka5 Ka3 Kb6
+  2. Kf2        +0.00  PV: Kf2 Kb6 Ke2 Ka5 Kd3 Kxa4 Kc4 Ka3
+  3. Ke2        +0.00  PV: Ke2 Kc5 Ke3 Kb4 Kd3 Ka5 Kd4 Kxa4
+  4. Kf1        +0.00  PV: Kf1 Kd5 Ke2 Kc5 Ke3 Kb4 Kd3 Ka5
+  5. Kd1        +0.00  PV: Kd1 Kc5 Ke2 Kb4 Kd3 Ka5 Kd4 Kxa4
+AUTHORED LINE (4 plies):
+  REVIEW FLAG at ply 1 (White to move): authored a5; top 3: 1.Kd2 (+0.29), 2.Ke2 (+0.00), 3.Kf2 (+0.00)
+  REVIEW FLAG at ply 3 (White to move): authored a6; top 3: 1.Ke2 (+0.00), 2.Kf2 (+0.00), 3.Kd2 (+0.00)
+  LINE: 1.a5 1...Kb5 2.a6 2...Kxa6
+  END POSITION: insufficient material.
+
+LESSON 3: The outside passed pawn: distract, then promote
+------------------------------------------------------------------------------
+FEN: 8/6k1/8/P6p/5K2/8/8/8 w - - 0 1
+Side to move: White
+ROOT TOP MOVES:
+  1. Kf5       +87.21  PV: Kf5 Kf7 a6 h4 a7 h3 a8=Q h2
+  2. Kg3       +87.21  PV: Kg3 Kf7 Kf4 Ke7 a6 h4 a7 h3
+  3. Ke3       +86.99  PV: Ke3 Kf6 Kf4 h4 a6 h3 a7 h2
+  4. a6        +86.96  PV: a6 h4 Kg4 Kf7 a7 h3 Kxh3 Ke6
+  5. Kg5       +86.96  PV: Kg5 Kf8 a6 Ke7 a7 h4 Kxh4 Kf7
+AUTHORED LINE (12 plies):
+  REVIEW FLAG at ply 2 (Black to move): authored Kf8; top 3: 1.Kf7 (-81.25), 2.h4 (-83.20), 3.Kg8 (-85.97)
+  LINE: 1.Kf5 1...Kf8 2.Kf6 2...Ke8 3.a6 3...Kd8 4.a7 4...Kd7 5.Ke5 5...Kc6 6.a8=Q+ 6...Kb5
+  END POSITION: non-terminal.
+
+LESSON 5: A protected passed pawn
+------------------------------------------------------------------------------
+FEN: 8/4k3/2P5/1P6/8/4K3/8/8 w - - 0 1
+Side to move: White
+ROOT TOP MOVES:
+  1. c7           #12  PV: c7 Kd7 b6 Kc8 Ke4 Kd7 Ke5 Kc8
+  2. b6           #13  PV: b6 Kd6 c7 Kd7 Ke4 Kc8 Kd5 Kb7
+  3. Ke4       +59.32  PV: Ke4 Kd6 Kd4 Kc7 Kc5 Kd8 Kd6 Kc8
+  4. Kf4       +16.36  PV: Kf4 Kd6 Kf5 Kd5 c7 Kd6 c8=Q Kd5
+  5. Kd3       +16.31  PV: Kd3 Ke6 Ke4 Kd6 Kd4 Ke6 Kc5 Ke5
+AUTHORED LINE (3 plies):
+  REVIEW FLAG at ply 1 (White to move): authored c7; top 3: 1.b6 (#12), 2.Kd4 (#13), 3.Ke4 (#13)
+  LINE: 1.c7 1...Kd7 2.b6
+  END POSITION: non-terminal.
+
+LESSON 6: Pawn breakthrough: sacrifice to create a passer
+------------------------------------------------------------------------------
+FEN: 8/2K1k3/ppp5/1PPP4/8/8/8/8 w - - 0 1
+Side to move: White
+ROOT TOP MOVES:
+  1. d6+       +12.21  PV: d6+ Ke6 bxa6 Kd5 cxb6 c5 d7 Ke4
+  2. Kxc6      +11.76  PV: Kxc6 a5 cxb6 a4 d6+ Kf6 d7 a3
+  3. bxa6      +11.40  PV: bxa6 cxd5 cxb6 Kf6 a7 Kf5 b7 Kf4
+  4. cxb6      +10.86  PV: cxb6 cxb5 b7 Kf6 d6 Kf5 d7 Ke4
+  5. bxc6      +10.56  PV: bxc6 b5 Kb8 a5 c7 a4 d6+ Ke6
+AUTHORED LINE (8 plies):
+  REVIEW FLAG at ply 7 (White to move): authored Qb8; top 3: 1.c6 (#10), 2.Kb6 (#10), 3.Qc6+ (#11)
+  LINE: 1.bxa6 1...b5 2.a7 2...cxd5 3.a8=Q 3...Ke6 4.Qb8 4...d4
+  END POSITION: non-terminal.
+
+LESSON 7: Rook Behind the Passer
+------------------------------------------------------------------------------
+FEN: 7r/4k3/8/P7/8/8/8/R5K1 w - - 0 1
+Side to move: White
+ROOT TOP MOVES:
+  1. Kf2        +0.00  PV: Kf2 Kd6 Ke3 Kc5 a6 Kb6 a7 Ra8
+  2. Ra2        +0.00  PV: Ra2 Kd6 Ra1 Ra8 a6 Kc6 Kf2 Kb6
+  3. a6         +0.00  PV: a6 Kd6 Kf2 Kc5 a7 Ra8 Kf3 Kb6
+  4. Kg2        +0.00  PV: Kg2 Kd6 Kf3 Kc5 a6 Kb6 Ke4 Re8+
+  5. Ra4        +0.00  PV: Ra4 Kd6 a6 Kc5 a7 Ra8 Ra2 Kb6
+AUTHORED LINE (12 plies):
+  REVIEW FLAG at ply 7 (White to move): authored a7; top 3: 1.Ra2 (+0.00), 2.Ke4 (+0.00), 3.Kf4 (+0.00)
+  LINE: 1.a6 1...Kd6 2.Kf2 2...Kc5 3.Ke3 3...Ra8 4.a7 4...Kb6 5.Kd4 5...Rxa7 6.Rxa7 6...Kxa7
+  END POSITION: insufficient material.
+
+LESSON 8: Lucena Bridge
+------------------------------------------------------------------------------
+FEN: 1K6/1P1k4/8/8/8/8/r7/2R5 w - - 0 1
+Side to move: White
+ROOT TOP MOVES:
+  1. Rb1        +4.20  PV: Rb1 Ra3 Rd1+ Ke6 Rd4 Rb3 Ka7 Rb2
+  2. Rd1+       +4.20  PV: Rd1+ Ke6 Rd4 Rb2 Kc7 Ke5 Ra4 Kd5
+  3. Rc7+       +4.20  PV: Rc7+ Ke6 Kc8 Rb2 b8=Q Rxb8+ Kxb8 Kd5
+  4. Rf1        +4.15  PV: Rf1 Rb2 Ra1 Kc6 Ra6+ Kc5 Rg6 Rxb7+
+  5. Rc4        +4.13  PV: Rc4 Rb2 Ra4 Kc6 Ra6+ Kd5 Rg6 Ra2
+AUTHORED LINE (13 plies):
+  REVIEW FLAG at ply 12 (Black to move): authored Rb1+; top 3: 1.Ke6 (-73.17), 2.Kf7 (-73.40), 3.Rf1 (-73.40)
+  LINE: 1.Rd1+ 1...Ke7 2.Rd4 2...Ra1 3.Kc7 3...Rc1+ 4.Kb6 4...Rb1+ 5.Kc6 5...Rc1+ 6.Kb5 6...Rb1+ 7.Rb4
+  END POSITION: non-terminal.
+
+LESSON 9: Philidor Defence
+------------------------------------------------------------------------------
+FEN: 4k3/R7/1r6/4PK2/8/8/8/8 b - - 0 1
+Side to move: Black
+ROOT TOP MOVES:
+  1. Rh6        -0.08  PV: Rh6 Rg7 Kf8 Rg6 Rh1 Rc6 Ke7 Rc7+
+  2. Rc6        -0.12  PV: Rc6 Rb7 Ra6 Rb8+ Ke7 Rb1 Kf8 e6
+  3. Kf8        -0.12  PV: Kf8 Rh7 Ke8 Rg7 Rh6 Rg6 Rh7 Rb6
+  4. Kd8        -0.22  PV: Kd8 Rg7 Ke8 Rg6 Rb7 Re6+ Kf8 Rh6
+  5. Rb3        -0.33  PV: Rb3 Kf6 Re3 Ra6 Re2 Rb6 Rf2+ Ke6
+AUTHORED LINE (11 plies):
+  REVIEW FLAG at ply 2 (White to move): authored e6; top 3: 1.Rh7 (+0.01), 2.Rg7 (+0.01), 3.Rb7 (+0.01)
+  LINE: 1...Rc6 2.e6 2...Rc1 3.Kf6 3...Rf1+ 4.Ke5 4...Re1+ 5.Kd6 5...Rd1+ 6.Ke5 6...Re1+
+  END POSITION: non-terminal.
+
+LESSON 10: Vancura Defence
+------------------------------------------------------------------------------
+FEN: R7/6k1/P4r2/8/3K4/8/8/8 w - - 0 1
+Side to move: White
+ROOT TOP MOVES:
+  1. Ke4        +0.33  PV: Ke4 Rd6 Ra7+ Kg6 Ke5 Rc6 Kd5 Rf6
+  2. Kd3        +0.33  PV: Kd3 Rc6 Ke4 Re6+ Kd4 Rd6+ Kc4 Rf6
+  3. Ra7+       +0.33  PV: Ra7+ Kg6 Ra8 Kg7 Ke4 Rd6 Ra7+ Kg6
+  4. Ke5        +0.29  PV: Ke5 Rc6 Kd5 Rf6 Kc5 Rf5+ Kc6 Rf6+
+  5. Kd5        +0.29  PV: Kd5 Rf5+ Ke4 Rf6 Ra7+ Kg6 Kd4 Rd6+
+AUTHORED LINE (10 plies):
+  LINE: 1.Kd5 1...Rf5+ 2.Kc4 2...Rf6 3.Kb5 3...Rf5+ 4.Kc6 4...Rf6+ 5.Kb7 5...Rf7+
+  END POSITION: non-terminal.
+
+LESSON 11: Rook Cut-Off
+------------------------------------------------------------------------------
+FEN: 8/7p/4k3/4p3/R7/4P3/8/6K1 w - - 0 1
+Side to move: White
+ROOT TOP MOVES:
+  1. Ra8        +6.84  PV: Ra8 Kf5 Kf2 Kg6 Kf3 Kf5 Re8 h5
+  2. Kf1        +6.84  PV: Kf1 Kf5 Kg2 Kg6 Kf3 Kg5 Ke4 Kf6
+  3. Kf2        +6.84  PV: Kf2 Kf5 Kf3 Kg5 Ra5 Kf5 Ra6 Kg5
+  4. Rh4        +6.84  PV: Rh4 Kf5 Rxh7 Kg6 Rh2 Kf5 Rh3 e4
+  5. Kg2        +6.83  PV: Kg2 Kf6 Kf3 h5 Ra8 Kg7 Re8 Kf6
+AUTHORED LINE (12 plies):
+  REVIEW FLAG at ply 4 (Black to move): authored h5; top 3: 1.h6 (-7.13), 2.e4 (-7.14), 3.Kg5 (-7.14)
+  LINE: 1.Kf2 1...Kf5 2.Rh4 2...h5 3.Kf3 3...e4+ 4.Kg3 4...Kg5 5.Rh2 5...h4+ 6.Rxh4 6...Kf6
+  END POSITION: non-terminal.
+
+LESSON 12: Rook on the Seventh
+------------------------------------------------------------------------------
+FEN: 4k3/Rp5p/8/8/8/8/8/6K1 w - - 0 1
+Side to move: White
+ROOT TOP MOVES:
+  1. Rxb7       +6.83  PV: Rxb7 h6 Kf1 Kf8 Kg2 Ke8 Kf3 Kd8
+  2. Ra5        +5.40  PV: Ra5 Kd7 Kf2 Kc6 Rh5 b5 Ke3 b4
+  3. Kh2        +5.40  PV: Kh2 Ke7 Rxb7+ Kd6 Rb5 h5 Kg3 h4+
+  4. Kf2        +5.27  PV: Kf2 Kd7 Rxb7+ Kd6 Ke3 Kc5 Rb3 Kc4
+  5. Kg2        +5.21  PV: Kg2 Kd7 Rxb7+ Kd6 Kf3 Kc6 Rb3 Kd5
+AUTHORED LINE (12 plies):
+  REVIEW FLAG at ply 7 (White to move): authored Rf7; top 3: 1.Rg7 (#21), 2.Rh7 (+53.00), 3.Re7 (+52.87)
+  REVIEW FLAG at ply 11 (White to move): authored Kf4; top 3: 1.Rb7 (+82.92), 2.Kg4 (+82.92), 3.Rg7 (+82.47)
+  LINE: 1.Rxb7 1...h6 2.Kf2 2...Kd8 3.Kf3 3...Kc8 4.Rf7 4...Kd8 5.Rh7 5...Ke8 6.Kf4 6...Kd8
+  END POSITION: non-terminal.
+
+LESSON 13: Wrong-Coloured Bishop
+------------------------------------------------------------------------------
+FEN: 7k/8/6KP/8/8/8/8/1B6 w - - 0 1
+Side to move: White
+ROOT TOP MOVES:
+  1. Kf6        +0.78  PV: Kf6 Kg8 Bc2 Kh8 Kg5 Kg8 Kg4 Kh8
+  2. Bc2        +0.78  PV: Bc2 Kg8 Bd3 Kh8 Bf5 Kg8 Kg5 Kh8
+  3. Kg5        +0.78  PV: Kg5 Kg8 Kf4 Kh8 Kg4 Kg8 Bc2 Kh8
+  4. Kh5        +0.78  PV: Kh5 Kg8 Bc2 Kh8 Be4 Kg8 Kg6 Kh8
+  5. Be4        +0.78  PV: Be4 Kg8 Bf5 Kh8 Bb1 Kg8 Kg5 Kh8
+AUTHORED LINE (1 plies):
+  REVIEW FLAG at ply 1 (White to move): authored h7; top 3: 1.Kh5 (+1.00), 2.Kg5 (+0.89), 3.Bc2 (+0.84)
+  LINE: 1.h7
+  END POSITION: stalemate.
+
+LESSON 14: Bishop vs Knight
+------------------------------------------------------------------------------
+FEN: 8/8/2n1k3/4p3/P3K3/8/8/2B5 w - - 0 1
+Side to move: White
+ROOT TOP MOVES:
+  1. Kd3        +0.02  PV: Kd3 Kd5 Kc3 Na5 Kb4 Nc4 Bg5 Kd4
+  2. Be3        +0.01  PV: Be3 Na5 Kd3 Kd5 Kc3 Nb7 Kb4 Kd6
+  3. Bh6        +0.01  PV: Bh6 Na5 Bd2 Nc4 Bb4 Kd7 Kf5 Kc6
+  4. Bb2        +0.00  PV: Bb2 Kd6 Ba3+ Ke6
+  5. Ba3        +0.00  PV: Ba3 Na5 Bb4 Nc6
+AUTHORED LINE (5 plies):
+  REVIEW FLAG at ply 3 (White to move): authored Kd3; top 3: 1.a5 (+0.05), 2.Ba5 (+0.00), 3.Bb4 (+0.00)
+  LINE: 1.Bd2 1...Nd4 2.Kd3 2...Kd5 3.Be3
+  END POSITION: non-terminal.
+
+LESSON 15: Queen & King Mate
+------------------------------------------------------------------------------
+FEN: 6k1/8/5K2/5Q2/8/8/8/8 w - - 0 1
+Side to move: White
+ROOT TOP MOVES:
+  1. Qg4+          #2  PV: Qg4+ Kf8 Qc8#
+  2. Kg6           #2  PV: Kg6 Kh8 Qc8#
+  3. Qh5           #2  PV: Qh5 Kf8 Qf7#
+  4. Qh3           #2  PV: Qh3 Kf8 Qh8#
+  5. Qg6+          #2  PV: Qg6+ Kf8 Qf7#
+AUTHORED LINE (3 plies):
+  REVIEW FLAG at ply 1 (White to move): authored Qg5+; top 3: 1.Qg6+ (#2), 2.Qg4+ (#2), 3.Qh3 (#2)
+  LINE: 1.Qg5+ 1...Kh8 2.Qg7#
+  END POSITION: checkmate.
+
+==============================================================================
+AUDIT SUMMARY
+Lessons processed: 14
+Errors: 0
+Review flags: 15
+
+REVIEW FLAGS (not automatic proof of a mistake):
+ - Lesson 1: REVIEW FLAG at ply 3 (White to move): authored Ke4; top 3: 1.Kc3 (+0.06), 2.Kc4 (+0.00), 3.e4 (+0.00)
+ - Lesson 2: REVIEW FLAG at ply 1 (White to move): authored a5; top 3: 1.Kd2 (+0.29), 2.Ke2 (+0.00), 3.Kf2 (+0.00)
+ - Lesson 2: REVIEW FLAG at ply 3 (White to move): authored a6; top 3: 1.Ke2 (+0.00), 2.Kf2 (+0.00), 3.Kd2 (+0.00)
+ - Lesson 3: REVIEW FLAG at ply 2 (Black to move): authored Kf8; top 3: 1.Kf7 (-81.25), 2.h4 (-83.20), 3.Kg8 (-85.97)
+ - Lesson 5: REVIEW FLAG at ply 1 (White to move): authored c7; top 3: 1.b6 (#12), 2.Kd4 (#13), 3.Ke4 (#13)
+ - Lesson 6: REVIEW FLAG at ply 7 (White to move): authored Qb8; top 3: 1.c6 (#10), 2.Kb6 (#10), 3.Qc6+ (#11)
+ - Lesson 7: REVIEW FLAG at ply 7 (White to move): authored a7; top 3: 1.Ra2 (+0.00), 2.Ke4 (+0.00), 3.Kf4 (+0.00)
+ - Lesson 8: REVIEW FLAG at ply 12 (Black to move): authored Rb1+; top 3: 1.Ke6 (-73.17), 2.Kf7 (-73.40), 3.Rf1 (-73.40)
+ - Lesson 9: REVIEW FLAG at ply 2 (White to move): authored e6; top 3: 1.Rh7 (+0.01), 2.Rg7 (+0.01), 3.Rb7 (+0.01)
+ - Lesson 11: REVIEW FLAG at ply 4 (Black to move): authored h5; top 3: 1.h6 (-7.13), 2.e4 (-7.14), 3.Kg5 (-7.14)
+ - Lesson 12: REVIEW FLAG at ply 7 (White to move): authored Rf7; top 3: 1.Rg7 (#21), 2.Rh7 (+53.00), 3.Re7 (+52.87)
+ - Lesson 12: REVIEW FLAG at ply 11 (White to move): authored Kf4; top 3: 1.Rb7 (+82.92), 2.Kg4 (+82.92), 3.Rg7 (+82.47)
+ - Lesson 13: REVIEW FLAG at ply 1 (White to move): authored h7; top 3: 1.Kh5 (+1.00), 2.Kg5 (+0.89), 3.Bc2 (+0.84)
+ - Lesson 14: REVIEW FLAG at ply 3 (White to move): authored Kd3; top 3: 1.a5 (+0.05), 2.Ba5 (+0.00), 3.Bb4 (+0.00)
+ - Lesson 15: REVIEW FLAG at ply 1 (White to move): authored Qg5+; top 3: 1.Qg6+ (#2), 2.Qg4+ (#2), 3.Qh3 (#2)
+
+Interpretation:
+- A legal line can still be strategically inaccurate.
+- A move outside MultiPV 3 deserves review, but may be a sound alternative.
+- Compare engine candidates from the same position; do not compare isolated scores
+  from separate root-move searches.
+- Human review is still required for strategic truth and teaching quality.

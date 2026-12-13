@@ -4,7 +4,7 @@
 <body><header><div class="brand">ChessArena<span>X</span></div><div style="color:#d5d9e2;margin-top:5px">Account and purchases</div></header>
 <main><a href="/" style="color:inherit">← Back to Academy</a>
 {% for category, message in get_flashed_messages(with_categories=true) %}<p class="notice">{{ message }}</p>{% endfor %}
-<section class="card"><h1>My account</h1><p class="muted">Signed in as <strong>{{ user.email }}</strong></p>
+<section class="card"><h1>My account</h1><p><a class="btn" href="/my-learning">Open My Learning Dashboard →</a></p><p class="muted">Signed in as <strong>{{ user.email }}</strong></p>
 {% if premium %}<div class="success"><strong>Strategy Lab Premium is active.</strong><br>You can access all currently available premium lessons.</div><p><a class="btn" href="{{ url_for('strategy.strategy_home') }}">Open Strategy Lab →</a></p>
 {% else %}<p class="muted">You do not have a confirmed Strategy Lab Premium purchase on this account yet.</p><p><a class="btn" href="{{ url_for('strategy.strategy_home') }}">View Strategy Lab</a></p>{% endif %}
 <form method="post" action="{{ url_for('account.logout') }}"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="btn secondary" type="submit">Sign out</button></form></section>

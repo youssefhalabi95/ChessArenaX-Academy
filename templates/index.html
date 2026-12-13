@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="ChessArenaX Academy: study chess openings and sharpen your tactics.">
+  <meta name="description" content="ChessArenaX Academy: study chess openings, tactics, and endgames.">
   <title>ChessArenaX Academy</title>
   <style>
     :root {
@@ -203,7 +203,8 @@
   <header>
     <div class="header-inner">
       <div class="brand">ChessArena<span>X</span> Academy</div>
-      <div class="subtitle">Your complete chess training room</div>
+      <div class="subtitle">Your personal chess improvement companion</div>
+      <a href="/my-learning" style="display:inline-block;margin-top:9px;color:#172033;font-weight:800">My Learning Dashboard →</a>
     </div>
   </header>
 
@@ -212,8 +213,8 @@
       <div class="eyebrow">Train smarter. Play stronger.</div>
       <h1>Welcome to ChessArenaX Academy.</h1>
       <p>
-        Build a stronger opening, understand your plans,
-        calculate tactical combinations, and improve one move at a time.
+        Build a stronger opening, calculate tactical combinations,
+        and master practical endgames one move at a time.
         Choose a training room to begin.
       </p>
       <a class="button" href="/openings">Explore the Opening Trainer →</a>
@@ -229,7 +230,7 @@
         <span>Opening variations</span>
       </div>
       <div class="stat">
-        <strong>2</strong>
+        <strong>3</strong>
         <span>Training rooms</span>
       </div>
     </section>
@@ -265,6 +266,21 @@
         <a class="button" href="/tactics">Enter Tactics Trainer →</a>
       </article>
 
+      <article class="tool-card">
+        <div class="tool-icon" aria-hidden="true">♔</div>
+        <h2>Endgame Mastery</h2>
+        <p>
+          Master king and pawn endings, rook endgames, essential checkmates,
+          and practical endgame decisions.
+        </p>
+        <ul class="features">
+          <li>{{ endgame_count }} guided endgame lessons</li>
+          <li>Interactive board exercises</li>
+          <li>Play against the computer</li>
+        </ul>
+        <a class="button" href="/endgame">Enter Endgame Mastery →</a>
+      </article>
+
     </section>
 
     <h2 class="section-title">Start studying an opening</h2>
@@ -283,7 +299,7 @@
   </main>
 
   <footer>
-    ChessArenaX Academy · Opening preparation and tactical training.
+    ChessArenaX Academy · Openings, tactics, and endgame training.
     <br>
       <a href="{{ url_for('privacy_policy') }}">Privacy Policy</a>
 

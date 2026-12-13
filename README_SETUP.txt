@@ -107,3 +107,33 @@ LIMITATIONS / BEFORE A PUBLIC LAUNCH
 - SQLite is suitable for a small prototype. Ensure the database files live on persistent storage and are backed up. On a multi-worker/production deployment, consider a managed database.
 - Keep Python dependencies current and run the site behind HTTPS. Never run Flask's debug server in production.
 - If the Lemon Squeezy webhook is configured to send different event names or the payload shape changes, verify it against the current provider docs and test events before launch.
+
+PROMPT Y — PHASE 1 LEARNING PROGRESS
+-----------------------------------
+The app now includes /my-learning, a daily mission dashboard. Learning events are stored in the existing chessarenax_accounts.sqlite3 database. The learning_events table is created automatically on startup.
+
+Guest activity is stored against a random browser-session identifier. If the guest signs up or signs in in that same browser, the recorded guest events are transferred to the account. Sign-in/signup still uses the existing CSRF-protected account forms.
+
+The first daily mission contains three activities: solve a tactics puzzle, complete an endgame lesson, and complete an opening variation. Completion events are recorded by the existing training interfaces. No extra package is required.
+
+This is an initial progress foundation, not yet a mastery engine. It records completed activities but does not infer chess strength, concept mastery, or spaced-repetition schedules. Those are planned follow-on phases.
+
+
+PROMPT Y1 — PLAY COMPUTER ENGINE CONFIGURATION
+-----------------------------------------------
+Play Computer uses a Stockfish UCI executable. On Windows, set STOCKFISH_PATH
+to the full path of stockfish.exe before starting the app. Example PowerShell:
+
+    $env:STOCKFISH_PATH = 'C:\path\to\stockfish.exe'
+    $env:SECRET_KEY = 'your-long-random-secret'
+    python app.py
+
+The application attempts to discover Stockfish from STOCKFISH_PATH, PATH,
+common Linux/macOS locations, and the known local Windows path if it exists.
+For PythonAnywhere/Linux, configure the Linux executable path; a Windows .exe
+will not run on that host. If the engine cannot be found or started, the game
+interface now keeps the error visible instead of silently replacing it with
+normal turn text.
+
+The Endgame Mastery count on the homepage is generated from the actual lesson
+collection.

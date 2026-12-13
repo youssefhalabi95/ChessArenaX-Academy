@@ -1,0 +1,49 @@
+CHESSARENAX — ENDGAME LESSON STOCKFISH AUDIT
+
+PURPOSE
+This script checks the 15 Endgame Mastery lesson lines against Stockfish. It evaluates
+positions before each scripted move, lists Stockfish's top candidate moves, evaluates
+the move currently prescribed by the lesson, and estimates the difference from the top
+engine choice. It is an audit only: it does not change endgame_data.py or other files.
+
+REQUIREMENTS
+- Run from the project folder containing app.py and endgame_data.py.
+- Python and the project's requirements installed (python-chess is already in
+  requirements.txt).
+- A working Stockfish executable.
+
+WINDOWS / POWERSHELL STEPS
+1. Copy analyze_endgame_lessons.py into the project root (same folder as app.py).
+2. Open PowerShell in that folder.
+3. Set the path to your Stockfish executable:
+
+   $env:STOCKFISH_PATH = 'C:\Users\youss\OneDrive\Documentos\Youssef\Chess Tools\stockfish\stockfish-windows-x86-64-universal.exe'
+
+   If your Stockfish file is in a different location, use its actual path.
+
+4. Run the audit:
+
+   python analyze_endgame_lessons.py --depth 16 --multipv 3
+
+5. When it finishes, find endgame_engine_audit.txt in the project folder and upload
+   that report in this chat.
+
+OPTIONAL QUICKER AUDIT
+   python analyze_endgame_lessons.py --depth 12 --multipv 2
+
+OPTIONAL TIME-BASED SEARCH
+   python analyze_endgame_lessons.py --time 2 --multipv 3
+
+HOW TO INTERPRET IT
+- Candidate moves are Stockfish's leading choices at the selected search depth.
+- Estimated loss compares the evaluation after the lesson move with the top candidate.
+- REVIEW FLAG means the line deserves human review; it is not an automatic declaration
+  that the move is wrong. Some lessons deliberately demonstrate a drawing or defensive
+  idea rather than the engine's top practical move.
+- Evaluations depend on search depth, engine version, and position. They are not proofs.
+- The tool checks the move line; it cannot decide whether the prose is accurate,
+  understandable, or pedagogically effective. We will review those separately.
+
+SAFETY
+The script is read-only with respect to the project source. It does not edit lessons,
+replace files, or change the working Stockfish computer-game feature.
