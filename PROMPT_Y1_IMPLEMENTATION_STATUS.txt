@@ -1,0 +1,68 @@
+CHESSARENAX ACADEMY — PROMPT Y1 IMPLEMENTATION STATUS
+===================================================
+
+BASE USED
+---------
+The latest project archive available in this conversation was
+ChessArenaX-Academy-Prompt-Y-Phase1-Learning-System.zip. This Y1 package is
+based on that archive.
+
+IMPLEMENTED IN THIS PACKAGE
+---------------------------
+1. Homepage Endgame Mastery count is now passed from the actual LESSONS list
+   and rendered dynamically instead of displaying the stale hardcoded value 30.
+2. Removed the incorrect user-facing statement that described the opponent as
+   a built-in search opponent and said it was not Stockfish. Replaced it with
+   neutral product wording.
+3. Improved Stockfish executable discovery: STOCKFISH_PATH, PATH lookup, common
+   Linux/macOS locations, and the known local Windows installation path are
+   checked. The Windows fallback is used only if that executable exists.
+4. Improved Stockfish process health handling and one-time restart after a
+   terminated/unresponsive UCI process.
+5. Fixed a frontend status bug: after an API/engine failure, the finally block
+   previously overwrote the visible error with a normal turn status. The error
+   now remains visible so the cause is diagnosable.
+6. Improved malformed-response handling and illegal/missing computer-move checks.
+7. Prevented player moves when it is not the player's turn.
+
+IMPORTANT LIMITATIONS — DO NOT TREAT THIS AS A FULL Y1 SIGN-OFF
+--------------------------------------------------------------
+- This execution environment does not contain python-chess, Flask, or a
+  Stockfish executable, and network access is unavailable to install them.
+- Python syntax and JavaScript syntax checks can be run, but full Flask route,
+  UCI engine, browser interaction, and Stockfish 19 analysis cannot be run here.
+- The complete strategic re-audit and redesign of all 15 lessons has NOT been
+  completed or engine-verified in this package. Existing audit reports inside
+  the project contain review flags and should be treated as unresolved until
+  checked with Stockfish 19.
+- Lesson 15 (Queen-and-King Checkmate) still needs the requested central-king,
+  gradual-restriction redesign. Its existing starting position is too close
+  to a forced mating pattern to meet the new teaching brief. It has not been
+  replaced with an unverified line.
+- Existing long lesson explanations have not been globally shortened by
+  automatic text rewriting because that could remove essential chess meaning.
+  They require lesson-by-lesson editorial revision.
+
+STOCKFISH CONFIGURATION
+-----------------------
+Windows PowerShell (local):
+  $env:STOCKFISH_PATH = 'C:\path\to\stockfish.exe'
+  $env:SECRET_KEY = 'your-long-random-secret'
+  python app.py
+
+If the known local Stockfish 19 executable is still at the path recorded in
+endgame_room.py, it will be detected automatically. On PythonAnywhere/Linux,
+set STOCKFISH_PATH to the Linux executable path available on that host. A
+Windows .exe cannot run on PythonAnywhere/Linux.
+
+NEXT REQUIRED VALIDATION
+------------------------
+1. Install requirements.txt in the target environment.
+2. Set SECRET_KEY and STOCKFISH_PATH.
+3. Run: python validate_endgame.py
+4. Run: python audit_all_endgame_lessons.py with Stockfish 19 (depth 18 or
+   higher) and manually review all flags.
+5. Test all three computer levels in a real browser, including both player
+   colors, promotion, checkmate, stalemate, and engine restart/failure.
+6. Redesign Lesson 15 only after selecting and validating a suitable central
+   king position and complete legal main/defensive lines.

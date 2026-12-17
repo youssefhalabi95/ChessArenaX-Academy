@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="csrf-token" content="{{ csrf_token() }}">
+<meta name="description" content="Train chess tactics with interactive puzzles on ChessArenaX.">
+<title>ChessArenaX | Tactics Trainer</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/chessboard-js/1.0.0/chessboard-1.0.0.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/chessboard-js/1.0.0/chessboard-1.0.0.min.js"></script>
+
+<style>
+:root {
+  --ink: #172033;
+  --muted: #667085;
+  --line: #e3e7ee;
+  --bg: #f6f8fb;
+  --gold: #f7d66f;
+  --green: #e9f8ef;
+  --red: #fff0ed;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.5; }
+header { background: #fff; border-bottom: 1px solid var(--line); padding: 15px 18px; }
+.header-inner, .wrap { max-width: 1180px; margin: auto; }
+.header-inner { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.brand { font-size: 1.35rem; font-weight: 900; }
+.brand span { color: #b7791f; }
+.sub-brand { color: var(--muted); font-size: .9rem; }
+.back { color: var(--ink); text-decoration: none; font-weight: 700; }
+.wrap { padding: 24px 18px 40px; }
+.intro h1 { margin: 4px 0 6px; font-size: clamp(1.6rem, 3vw, 2.3rem); }
+.intro p { color: var(--muted); margin: 0; max-width: 760px; }
+.eyebrow { color: #8a6a00; font-weight: 800; text-transform: uppercase; font-size: .78rem; letter-spacing: .06em; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 18px 0; }
+.stat, .panel { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
+.stat strong { display: block; font-size: 1.6rem; }
+.stat span, .note { color: var(--muted); font-size: .92rem; }
+.panel h2 { margin: 0 0 10px; font-size: 1.1rem; }
+.filters { display: grid; grid-template-columns: 1fr 1fr auto; gap: 10px; }
+select, button { font: inherit; padding: 10px 12px; border-radius: 9px; border: 1px solid #cfd6e2; background: #fff; color: var(--ink); cursor: pointer; }
+button.primary { background: var(--gold); border-color: #e7c35b; font-weight: 800; }
+button:disabled { opacity: .55; cursor: not-allowed; }
+.layout { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: 18px; margin-top: 18px; align-items: start; }
+.board-panel { max-width: 550px; width: 100%; margin: auto; }
+#board { width: 100%; }
+/* Square highlights for hints and the last move. */
+#board [data-square].hl-from, #board [data-square].hl-to { box-shadow: inset 0 0 0 4px rgba(247, 214, 111, .95); }
+#board [data-square].hl-hint { box-shadow: inset 0 0 0 4px rgba(22, 131, 74, .9); }
+.status { min-height: 48px; margin: 12px 0; padding: 10px 12px; border-radius: 10px; background: #f2f4f7; font-weight: 700; }
+.status.good { background: var(--green); color: #05603a; }
+.status.bad { background: var(--red); color: #b42318; }
+.controls { display: flex; gap: 8px; flex-wrap: wrap; }
+.controls button { flex: 1 1 auto; }
+.plan { background: #f8fafc; border-left: 4px solid var(--gold); padding: 10px 12px; border-radius: 8px; margin-bottom: 14px; }
+.move-list { display: grid; gap: 8px; }
+.move-row { display: grid; grid-template-columns: 34px 70px minmax(0, 1fr); gap: 8px; padding: 9px; border: 1px solid var(--line); border-radius: 10px; }
+.move-no { color: var(--muted); font-weight: 700; }
+.move-san { font-weight: 800; }
+.move-explanation { font-size: .94rem; }
+footer { color: var(--muted); font-size: .88rem; margin-top: 26px; }
+@media (max-width: 820px) {
+  .layout { grid-template-columns: 1fr; }
+  .board-panel { max-width: 550px; }
+}
+@media (max-width: 520px) {
+  .filters { grid-template-columns: 1fr; }
+  .stats { grid-template-columns: 1fr 1fr 1fr; }
+  .move-row { grid-template-columns: 30px 56px minmax(0, 1fr); }
+}
+</style>
+<link rel="stylesheet" href="{{ url_for('static', filename='click_move.css') }}">
+<script src="{{ url_for('static', filename='click_move.js') }}"></script>
+</head>
+
+<body>
+{% include '_rooms_nav.html' %}
+<header>
+  <div class="header-inner">
+    <div>
+      <div class="brand">ChessArena<span>X</span></div>
+      <div class="sub-brand">Tactics Trainer</div>
+    </div>
+    <a class="back" href="{{ url_for('tactics_home') }}">← Tactics Home</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="intro">
+    <div class="eyebrow">Your tactical study room</div>
+    <h1>Find the winning move.</h1>
+    <p>Solve engine-checked puzzles. Drag a piece to its destination; each solution explains every move on the board.</p>
+  </section>
+
+  <section class="stats">
+    <div class="stat"><strong id="score">0</strong><span>Score</span></div>
+    <div class="stat"><strong id="streak">0</strong><span>Streak</span></div>
+    <div class="stat"><strong id="solved">0</strong><span>Solved</span></div>
+  </section>
+
+  <section class="panel">
+    <h2>Choose your training</h2>
+    <div class="filters">
+      <select id="difficulty" aria-label="Difficulty">
+        <option value="all">All difficulties</option>
+        <option value="beginner">Beginner · under 1400</option>
+        <option value="intermediate">Intermediate · 1400–1899</option>
+        <option value="advanced">Advanced · 1900+</option>
+      </select>
+      <select id="theme" aria-label="Tactical theme">
+        <option value="all">All tactical themes</option>
+        <option value="fork">Fork</option>
+        <option value="pin">Pin</option>
+        <option value="skewer">Skewer</option>
+        <option value="mate">Checkmate</option>
+        <option value="discovered">Discovered attack</option>
+        <option value="sacrifice">Sacrifice</option>
+        <option value="endgame">Endgame</option>
+      </select>
+      <button class="primary" id="new-btn">New Puzzle →</button>
+    </div>
+    <p class="note" id="library-status">Loading puzzle library…</p>
+  </section>
+
+  <section class="layout">
+    <div class="panel board-panel">
+      <h2 id="puzzle-title">Tactical Puzzle</h2>
+      <div class="note" id="side-label">Find the best move for the side to move.</div>
+      <div id="board" aria-label="Interactive chessboard"></div>
+      <div class="status" id="status" role="status" aria-live="polite">Loading puzzle…</div>
+      <div class="controls">
+        <button id="hint-btn">Hint</button>
+        <button id="solution-btn">Show Solution</button>
+        <button id="reset-btn">Reset</button>
+        <button class="primary" id="next-btn">Next Puzzle →</button>
+      </div>
+      <p class="note">Drag a piece to its destination. Pieces only move to legal squares, and wrong moves are not played.</p>
+    </div>
+
+    <div class="panel">
+      <h2>Reasoning</h2>
+      <div class="plan" id="theme-description">Look for checks, captures, and direct threats.</div>
+      <h2>Solution line</h2>
+      <div id="solution-list" class="move-list">
+        <p class="note">The full solution, with an explanation for each move, appears after you solve the puzzle or ask for it.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    ChessArenaX is a training aid. Puzzle ratings and themes come from the source dataset; each solution is checked
+    with python-chess and a Stockfish engine before it is offered.
+  </footer>
+</main>
+
+<script>
+"use strict";
+
+// Puzzle state
+let game = null;          // chess.js game for the current position
+let board = null;         // chessboard.js board
+let puzzle = null;        // {id, fen, rating, themes, total, orientation, solverColor}
+let solution = [];        // [{uci, san, color, explanation}]
+let ply = 0;              // number of solution moves already played
+let completed = false;
+let busy = false;
+let firstTry = true;
+let hintUsed = false;
+let currentRequest = 0;
+let seenIds = [];
+
+let score = 0;
+let streak = 0;
+let solved = 0;
+
+const $ = id => document.getElementById(id);
+
+function setStatus(message, kind) {
+  const el = $("status");
+  el.textContent = message;
+  el.className = "status" + (kind ? " " + kind : "");
+}
+
+function clearHighlights() {
+  $("board").querySelectorAll(".hl-from, .hl-to, .hl-hint").forEach(el => {
+    el.classList.remove("hl-from", "hl-to", "hl-hint");
+  });
+}
+
+function highlightMove(from, to) {
+  clearHighlights();
+  const fromEl = $("board").querySelector('[data-square="' + from + '"]');
+  const toEl = $("board").querySelector('[data-square="' + to + '"]');
+  if (fromEl) fromEl.classList.add("hl-from");
+  if (toEl) toEl.classList.add("hl-to");
+}
+
+function syncBoard() {
+  if (board && game) board.position(game.fen(), false);
+}
+
+function solverColor() {
+  return puzzle ? puzzle.solverColor : "w";
+}
+
+// Only the solver may drag, and only while the puzzle is active.
+function onDragStart(source, piece) {
+  if (!puzzle || busy || completed || !game) return false;
+  if (game.game_over()) return false;
+  return piece.charAt(0) === solverColor() && game.turn() === solverColor();
+}
+
+function onDrop(source, target) {
+    if (source === target) return "snapback";
+  if (!puzzle || busy || completed || !game) return "snapback";
+  const expected = solution[ply];
+  if (!expected) return "snapback";
+
+  const legal = game.moves({square: source, verbose: true}).some(m => m.to === target);
+  if (!legal) {
+    setStatus("That move is not legal here. Try another square.", "bad");
+    return "snapback";
+  }
+
+  // The move must match the solution's from and to squares. Promotions use the
+  // promotion piece in the solution, so an underpromotion is recognised too.
+  if (source + target !== expected.uci.slice(0, 4)) {
+    firstTry = false;
+    streak = 0;
+    $("streak").textContent = streak;
+    setStatus("Not quite. That move does not win. Look for a stronger tactical move.", "bad");
+    return "snapback";
+  }
+
+  const move = game.move({
+    from: source,
+    to: target,
+    promotion: expected.uci.length > 4 ? expected.uci.charAt(4) : undefined
+  });
+  if (!move) return "snapback";
+  ply++;
+  highlightMove(move.from, move.to);
+  $("theme-description").textContent = expected.explanation || "Good move. Look at the threats it creates.";
+  setStatus("Correct: " + move.san + ".", "good");
+
+  if (ply >= solution.length) {
+    finishPuzzle();
+    return undefined;
+  }
+  busy = true;
+  const requestAt = currentRequest;
+  window.setTimeout(() => {
+    if (requestAt !== currentRequest || !puzzle || completed) return;
+    playForcedReplies();
+  }, 650);
+  return undefined;
+}
+
+function onSnapEnd() {
+  syncBoard();
+}
+
+// Plays the opponent's forced replies until it is the solver's turn again.
+function playForcedReplies() {
+  if (!puzzle || completed) { busy = false; return; }
+  while (ply < solution.length && game.turn() !== solverColor()) {
+    const expected = solution[ply];
+    const move = game.move({
+      from: expected.uci.slice(0, 2),
+      to: expected.uci.slice(2, 4),
+      promotion: expected.uci.length > 4 ? expected.uci[4] : "q"
+    });
+    if (!move) {
+      busy = false;
+      setStatus("The solution line could not be replayed. Please load another puzzle.", "bad");
+      return;
+    }
+    ply++;
+    highlightMove(move.from, move.to);
+    syncBoard();
+    $("theme-description").textContent = expected.explanation || "The opponent has replied. Find your next move.";
+  }
+  busy = false;
+  if (ply >= solution.length) {
+    finishPuzzle();
+  } else {
+    setStatus("Your turn. Find the next move.", "good");
+  }
+}
+
+function finishPuzzle() {
+  if (completed) return;
+  completed = true;
+  busy = false;
+  solved++;
+  if (window.trackLearningEvent) {
+    window.trackLearningEvent("puzzle_solved", {
+      module: "tactics",
+      item_id: String(puzzle && puzzle.id || ""),
+      concept: "Tactical puzzle",
+      outcome: firstTry && !hintUsed ? "first_try" : "assisted"
+    });
+  }
+  streak++;
+  score += firstTry && !hintUsed ? 10 : 5;
+  $("score").textContent = score;
+  $("streak").textContent = streak;
+  $("solved").textContent = solved;
+  setStatus("Puzzle solved! Excellent work.", "good");
+  showSolution();
+}
+
+function showSolution() {
+  const list = $("solution-list");
+  list.innerHTML = "";
+  solution.forEach((move, index) => {
+    const row = document.createElement("div");
+    row.className = "move-row";
+    const number = document.createElement("span");
+    number.className = "move-no";
+    number.textContent = (index + 1) + ".";
+    const san = document.createElement("span");
+    san.className = "move-san";
+    san.textContent = move.san || move.uci;
+    const explanation = document.createElement("span");
+    explanation.className = "move-explanation";
+    explanation.textContent = move.explanation || "Study the resulting position and threats.";
+    row.append(number, san, explanation);
+    list.appendChild(row);
+  });
+}
+
+async function loadPuzzle() {
+  const requestId = ++currentRequest;
+  puzzle = null;
+  solution = [];
+  ply = 0;
+  completed = false;
+  busy = false;
+  firstTry = true;
+  hintUsed = false;
+  clearHighlights();
+  setStatus("Loading puzzle…");
+  $("solution-list").innerHTML = "";
+  $("theme-description").textContent = "Look for checks, captures, and threats.";
+
+  const params = new URLSearchParams({
+    difficulty: $("difficulty").value,
+    theme: $("theme").value,
+    exclude: seenIds.slice(-20).join(",")
+  });
+
+  try {
+    const response = await fetch("/api/puzzle?" + params.toString());
+    const data = await response.json();
+    if (requestId !== currentRequest) return;
+    if (!response.ok) throw new Error(data.error || "Could not load a puzzle.");
+
+    const candidate = new Chess(data.fen);
+    if (candidate.game_over()) {
+      throw new Error("This puzzle position has already ended. Please load another puzzle.");
+    }
+
+    const solResponse = await fetch("/api/solution/" + encodeURIComponent(data.id));
+    const solData = await solResponse.json();
+    if (requestId !== currentRequest) return;
+    if (!solResponse.ok) throw new Error(solData.error || "Solution unavailable.");
+    if (!solData.moves || !solData.moves.length) throw new Error("This puzzle has no solution moves.");
+
+    const solverColorValue = data.fen.split(" ")[1] === "w" ? "w" : "b";
+    puzzle = {
+      ...data,
+      solverColor: solverColorValue,
+      orientation: solverColorValue === "w" ? "white" : "black"
+    };
+    solution = solData.moves;
+    game = candidate;
+    seenIds.push(data.id);
+
+    board.orientation(puzzle.orientation);
+    board.position(game.fen(), false);
+
+    $("puzzle-title").textContent = "Tactical Puzzle · rated " + data.rating;
+    $("side-label").textContent = "You are playing " + (puzzle.orientation === "white" ? "White" : "Black") + ". Find the best move.";
+    $("library-status").textContent = data.total + " engine-checked puzzles available.";
+    $("theme-description").textContent = "Find a forcing move. Check captures, checks, forks, pins, and mating threats.";
+    setStatus("Your move. Calculate before moving.");
+  } catch (error) {
+    if (requestId !== currentRequest) return;
+    puzzle = null;
+    setStatus(error.message || "Could not load a puzzle.", "bad");
+  }
+}
+
+$("new-btn").addEventListener("click", loadPuzzle);
+$("next-btn").addEventListener("click", loadPuzzle);
+$("difficulty").addEventListener("change", loadPuzzle);
+$("theme").addEventListener("change", loadPuzzle);
+
+$("hint-btn").addEventListener("click", () => {
+  if (!puzzle || completed || busy) return;
+  const next = solution[ply];
+  if (!next) return;
+  hintUsed = true;
+  firstTry = false;
+  clearHighlights();
+  const fromEl = $("board").querySelector('[data-square="' + next.uci.slice(0, 2) + '"]');
+  if (fromEl) fromEl.classList.add("hl-hint");
+  setStatus("Hint: look at the piece on the highlighted square.");
+  $("theme-description").textContent = "Think about checks, captures, double attacks, pins, and undefended pieces.";
+});
+
+$("solution-btn").addEventListener("click", () => {
+  if (!solution.length) return;
+  firstTry = false;
+  showSolution();
+  setStatus("Study the solution line, then try another puzzle.");
+});
+
+$("reset-btn").addEventListener("click", () => {
+  if (!puzzle) return;
+  game = new Chess(puzzle.fen);
+  ply = 0;
+  completed = false;
+  busy = false;
+  firstTry = true;
+  hintUsed = false;
+  clearHighlights();
+  $("solution-list").innerHTML = "";
+  syncBoard();
+  setStatus("Position reset. Find the first move.");
+});
+
+function createBoard() {
+  board = Chessboard("board", {
+    position: "start",
+    orientation: "white",
+    draggable: true,
+    onDragStart: onDragStart,
+    onDrop: onDrop,
+    onSnapEnd: onSnapEnd,
+    pieceTheme: "https://chessboardjs.com/img/chesspieces/wikipedia/{piece}.png"
+  });
+  enableClickMoves({
+    boardId: "board",
+    getGame: () => game,
+    canSelect: (square, pieceCode) => {
+      if (!puzzle || busy || completed || !game || game.game_over()) return false;
+      return pieceCode.charAt(0) === solverColor() && game.turn() === solverColor();
+    },
+    tryMove: (from, to) => {
+      const result = onDrop(from, to);
+      board.position(game.fen(), false);
+      return result !== "snapback";
+    }
+  });
+  window.addEventListener("resize", () => board && board.resize());
+}
+
+async function initialise() {
+  createBoard();
+  try {
+    const response = await fetch("/api/status");
+    const data = await response.json();
+    $("library-status").textContent = data.count
+      ? data.count + " engine-checked puzzles available."
+      : "Puzzle library unavailable. Check the server logs.";
+  } catch (error) {
+    $("library-status").textContent = "Could not check the puzzle library.";
+  }
+  await loadPuzzle();
+}
+
+initialise();
+</script>
+<script src="{{ url_for('static', filename='learning.js') }}"></script>
+</body>
+</html>

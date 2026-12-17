@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="csrf-token" content="{{ csrf_token() }}">
+  <title>Play | ChessArenaX</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/chessboard-js/1.0.0/chessboard-1.0.0.min.css">
+  <link rel="stylesheet" href="{{ url_for('static', filename='click_move.css') }}">
+  <style>
+    :root { --ink:#172033; --muted:#667085; --line:#e3e7ee; --bg:#f6f8fb; --gold:#f7d66f; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: Arial, Helvetica, sans-serif; color:var(--ink); background:var(--bg); }
+    header { background:#fff; border-bottom:1px solid var(--line); padding:16px 20px; }
+    header .brand { font-size:1.4rem; font-weight:900; }
+    header .brand span { color:#c99a00; }
+    main { max-width:1100px; margin:auto; padding:20px; display:grid; grid-template-columns: minmax(280px, 420px) 1fr; gap:24px; }
+    @media (max-width: 860px) { main { grid-template-columns: 1fr; } }
+    .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:18px; margin-bottom:16px; }
+    .card h2 { margin:0 0 10px; font-size:1.1rem; }
+    .muted { color:var(--muted); font-size:0.92rem; }
+    select, button { font: 600 0.95rem Arial, Helvetica, sans-serif; padding:9px 12px; border-radius:8px; border:1px solid var(--line); background:#fff; }
+    button.primary { background:var(--ink); color:#fff; border-color:var(--ink); cursor:pointer; }
+    button.secondary { cursor:pointer; }
+    button:disabled { opacity:0.5; cursor:not-allowed; }
+    .row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin:8px 0; }
+    #status { min-height:1.4em; font-weight:700; }
+    #status.bad { color:#b42318; } #status.good { color:#067647; }
+    #board { width:100%; max-width:520px; }
+    #moves { font-family: Menlo, Consolas, monospace; font-size:0.9rem; line-height:1.6; max-height:200px; overflow:auto; }
+    .rating { font-size:1.6rem; font-weight:900; }
+  </style>
+</head>
+<body>
+{% include '_rooms_nav.html' %}
+<header><div class="brand">ChessArena<span>X</span> Play</div></header>
+
+<main>
+  <section>
+    <div class="card">
+      <h2>Play the computer</h2>
+      <p class="muted">Choose a level. Computer games do not change your rating.</p>
+      <div class="row">
+        <select id="level" aria-label="Computer level">
+          <option value="beginner">Beginner</option>
+          <option value="intermediate" selected>Intermediate</option>
+          <option value="advanced">Advanced</option>
+        </select>
+        <select id="colour" aria-label="Your colour">
+          <option value="white">Play White</option>
+          <option value="black">Play Black</option>
+        </select>
+        <button class="primary" id="new-computer" type="button">New computer game</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Play another player</h2>
+      {% if signed_in %}
+        <p class="muted">Your rating</p>
+        <div class="rating" id="my-rating">{{ rating }}</div>
+        <p class="muted">You are matched with players within 200 rating points. Results change both ratings.</p>
+        <div class="row">
+          <button class="primary" id="find" type="button">Find an opponent</button>
+          <button class="secondary" id="cancel-search" type="button" hidden>Cancel search</button>
+        </div>
+        <p class="muted" id="search-note"></p>
+      {% else %}
+        <p class="muted">Sign in to play another player. Your rating starts at 1200.</p>
+        <a class="secondary" href="{{ url_for('account.login', next='/play') }}">Sign in</a>
+      {% endif %}
+    </div>
+  </section>
+
+  <section>
+    <div id="board"></div>
+    <p id="status">Choose a game to start.</p>
+    <div class="row">
+      <button class="secondary" id="resign" type="button" disabled>Resign</button>
+    </div>
+    <div class="card" id="moves-card" hidden>
+      <h2>Moves</h2>
+      <div id="moves"></div>
+    </div>
+  </section>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/chessboard-js/1.0.0/chessboard-1.0.0.min.js"></script>
+<script src="{{ url_for('static', filename='click_move.js') }}"></script>
+<script>
+(function () {
+  const SIGNED_IN = {{ 'true' if signed_in else 'false' }};
+  const csrf = document.querySelector('meta[name="csrf-token"]').content;
+  const statusEl = document.getElementById('status');
+  const movesEl = document.getElementById('moves');
+
+  let game = new Chess();
+  let board = null;
+  let mode = null;            // 'computer' or 'player'
+  let myColor = 'w';          // 'w' or 'b'
+  let level = 'intermediate';
+  let gameId = null;
+  let busy = false;
+  let pollTimer = null;
+  let searchTimer = null;
+
+  function setStatus(text, kind) {
+    statusEl.textContent = text;
+    statusEl.className = kind || '';
+  }
+
+  function sanList() {
+    return game.history();
+  }
+
+  function renderMoves() {
+    const list = sanList();
+    const parts = [];
+    for (let i = 0; i < list.length; i += 2) {
+      parts.push((i / 2 + 1) + '. ' + list[i] + (list[i + 1] ? ' ' + list[i + 1] : ''));
+    }
+    movesEl.textContent = parts.join('   ');
+    document.getElementById('moves-card').hidden = list.length === 0;
+  }
+
+  function refreshBoard() {
+    board.position(game.fen(), false);
+    renderMoves();
+  }
+
+  function legalFrom(square) {
+    return game.moves({ square: square, verbose: true });
+  }
+
+  function allowedToMove(square, pieceCode) {
+    if (busy || game.game_over()) return false;
+    if (mode === 'computer' && game.turn() !== myColor) return false;
+    if (mode === 'player' && game.turn() !== myColor) return false;
+    if (!mode) return false;
+    return pieceCode.charAt(0) === game.turn();
+  }
+
+  // Apply a move typed by the user (drag or click). Returns true if accepted.
+  function userMove(from, to) {
+    if (busy) return false;
+    const candidate = legalFrom(from).find(m => m.to === to);
+    if (!candidate) return false;
+    const move = game.move({ from: from, to: to, promotion: 'q' });
+    if (!move) return false;
+    refreshBoard();
+    if (mode === 'computer') {
+      afterComputerMoveRequest();
+    } else {
+      sendPlayerMove(move.from + move.to + (move.promotion || ''));
+    }
+    return true;
+  }
+
+  // ---------- Computer games ----------
+  function afterComputerMoveRequest() {
+    if (game.game_over()) return finishLocal();
+    busy = true;
+    setStatus('The computer is thinking…');
+    fetch('/api/endgame/computer-move', {
+      method: 'POST',
+      credentials: 'same-origin',
+      headers: { 'Content-Type': 'application/json', 'X-CSRF-Token': csrf },
+      body: JSON.stringify({ fen: game.fen(), difficulty: level })
+    }).then(r => r.json().then(data => ({ ok: r.ok, data: data })))
+      .then(res => {
+        busy = false;
+        if (!res.ok) {
+          setStatus(res.data.error || 'The computer could not move. Try again.', 'bad');
+          return;
+        }
+        game.move({ from: res.data.move.from, to: res.data.move.to, promotion: res.data.move.promotion || undefined });
+        refreshBoard();
+        if (game.game_over()) finishLocal(); else setStatus('Your move.');
+      })
+      .catch(() => { busy = false; setStatus('Could not reach the server. Check your connection.', 'bad'); });
+  }
+
+  function finishLocal() {
+    let text = 'Game over. ';
+    if (game.in_checkmate()) text += (game.turn() === 'w' ? 'Black' : 'White') + ' wins by checkmate.';
+    else if (game.in_stalemate()) text += 'Stalemate — a draw.';
+    else text += 'Draw.';
+    setStatus(text, 'good');
+    document.getElementById('resign').disabled = true;
+  }
+
+  function startComputer() {
+    stopPolling();
+    mode = 'computer';
+    gameId = null;
+    level = document.getElementById('level').value;
+    const pick = document.getElementById('colour').value;
+    myColor = pick === 'black' ? 'b' : 'w';
+    game = new Chess();
+    board.orientation(myColor === 'b' ? 'black' : 'white');
+    refreshBoard();
+    document.getElementById('resign').disabled = true;
+    busy = false;
+    setStatus(myColor === 'w' ? 'Your move. Drag a piece or click it, then click the square.' : 'The computer plays White and opens the game…');
+    if (myColor === 'b') afterComputerMoveRequest();
+  }
+
+  // ---------- Player games ----------
+  function sendPlayerMove(uci) {
+    busy = true;
+    fetch('/api/play/games/' + gameId + '/move', {
+      method: 'POST',
+      credentials: 'same-origin',
+      headers: { 'Content-Type': 'application/json', 'X-CSRF-Token': csrf },
+      body: JSON.stringify({ uci: uci })
+    }).then(r => r.json().then(data => ({ ok: r.ok, data: data })))
+      .then(res => {
+        busy = false;
+        if (!res.ok) {
+          setStatus(res.data.error || 'That move was not accepted.', 'bad');
+          loadGame();
+          return;
+        }
+        applyView(res.data);
+      })
+      .catch(() => { busy = false; setStatus('Could not send your move. Try again.', 'bad'); });
+  }
+
+  function applyView(view) {
+    myColor = view.my_color === 'black' ? 'b' : 'w';
+    board.orientation(myColor === 'b' ? 'black' : 'white');
+    game = new Chess(view.fen);
+    refreshBoard();
+    if (view.status === 'finished') {
+      stopPolling();
+      document.getElementById('resign').disabled = true;
+      let outcome = view.result === '1/2-1/2' ? 'Draw.'
+        : ((view.result === '1-0') === (myColor === 'w') ? 'You won!' : 'You lost.');
+      setStatus('Game over. ' + outcome + ' Your rating is now updated.', 'good');
+      if (window.refreshRating) window.refreshRating();
+      return;
+    }
+    document.getElementById('resign').disabled = false;
+    if (view.turn === view.my_color) {
+      setStatus('Your move.' + (view.in_check ? ' You are in check.' : ''), view.in_check ? 'bad' : '');
+    } else {
+      setStatus('Waiting for your opponent…');
+    }
+  }
+
+  function loadGame() {
+    if (!gameId) return;
+    fetch('/api/play/games/' + gameId, { credentials: 'same-origin' })
+      .then(r => r.json())
+      .then(view => { if (!view.error) applyView(view); })
+      .catch(() => {});
+  }
+
+  function startPolling() {
+    stopPolling();
+    pollTimer = setInterval(() => {
+      if (mode === 'player' && gameId && !busy) loadGame();
+    }, 2000);
+  }
+
+  function stopPolling() {
+    if (pollTimer) clearInterval(pollTimer);
+    pollTimer = null;
+    if (searchTimer) clearInterval(searchTimer);
+    searchTimer = null;
+  }
+
+  function openPlayerGame(id) {
+    mode = 'player';
+    gameId = id;
+    game = new Chess();
+    refreshBoard();
+    document.getElementById('cancel-search') && (document.getElementById('cancel-search').hidden = true);
+    loadGame();
+    startPolling();
+  }
+
+  function searchForOpponent() {
+    if (!SIGNED_IN) return;
+    setSearching(true);
+    fetch('/api/play/queue', {
+      method: 'POST',
+      credentials: 'same-origin',
+      headers: { 'Content-Type': 'application/json', 'X-CSRF-Token': csrf }
+    }).then(r => r.json().then(data => ({ ok: r.ok, data: data })))
+      .then(res => {
+        if (!res.ok) { setSearching(false); setStatus(res.data.error || 'Could not start a search.', 'bad'); return; }
+        if (res.data.matched) { setSearching(false); openPlayerGame(res.data.game_id); return; }
+        document.getElementById('search-note').textContent = 'Searching for a player near your rating…';
+        searchTimer = setInterval(checkForMatch, 2000);
+      })
+      .catch(() => { setSearching(false); setStatus('Could not reach the server.', 'bad'); });
+  }
+
+  function checkForMatch() {
+    fetch('/api/play/state', { credentials: 'same-origin' })
+      .then(r => r.json())
+      .then(state => {
+        if (state.game) {
+          setSearching(false);
+          openPlayerGame(state.game.id);
+        }
+      })
+      .catch(() => {});
+  }
+
+  function cancelSearch() {
+    fetch('/api/play/queue/leave', {
+      method: 'POST', credentials: 'same-origin',
+      headers: { 'Content-Type': 'application/json', 'X-CSRF-Token': csrf }
+    }).finally(() => setSearching(false));
+  }
+
+  function setSearching(on) {
+    const find = document.getElementById('find');
+    const cancel = document.getElementById('cancel-search');
+    const note = document.getElementById('search-note');
+    if (searchTimer) clearInterval(searchTimer);
+    searchTimer = null;
+    if (on) {
+      find.disabled = true;
+      cancel.hidden = false;
+    } else {
+      find.disabled = false;
+      cancel.hidden = true;
+      note.textContent = '';
+    }
+  }
+
+  window.refreshRating = function () {
+    fetch('/api/play/state', { credentials: 'same-origin' })
+      .then(r => r.json())
+      .then(state => {
+        if (state.rating) document.getElementById('my-rating').textContent = state.rating;
+      });
+  };
+
+  document.getElementById('resign').addEventListener('click', function () {
+    if (mode !== 'player' || !gameId) return;
+    if (!confirm('Resign this game? Your rating will go down.')) return;
+    fetch('/api/play/games/' + gameId + '/resign', {
+      method: 'POST', credentials: 'same-origin',
+      headers: { 'Content-Type': 'application/json', 'X-CSRF-Token': csrf }
+    }).then(r => r.json()).then(view => { if (!view.error) applyView(view); });
+  });
+
+  document.getElementById('new-computer').addEventListener('click', startComputer);
+  if (SIGNED_IN) {
+    document.getElementById('find').addEventListener('click', searchForOpponent);
+    document.getElementById('cancel-search').addEventListener('click', cancelSearch);
+    // Resume an unfinished player game after a page reload.
+    fetch('/api/play/state', { credentials: 'same-origin' })
+      .then(r => r.json())
+      .then(state => {
+        if (state.game) openPlayerGame(state.game.id);
+        else if (state.queued) setSearching(true), (searchTimer = setInterval(checkForMatch, 2000));
+      });
+  }
+
+  board = Chessboard('board', {
+    position: 'start',
+    draggable: true,
+    onDragStart: (source, piece) => allowedToMove(source, piece),
+    onDrop: (source, target) => (userMove(source, target) ? undefined : 'snapback'),
+    onSnapEnd: () => board.position(game.fen(), false),
+    pieceTheme: 'https://chessboardjs.com/img/chesspieces/wikipedia/{piece}.png'
+  });
+
+  enableClickMoves({
+    boardId: 'board',
+    getGame: () => game,
+    canSelect: (square, pieceCode) => allowedToMove(square, pieceCode),
+    tryMove: (from, to) => userMove(from, to)
+  });
+
+  window.addEventListener('resize', () => board.resize());
+  setStatus('Choose a game to start.');
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,1814 @@
+{
+ "engine": "Stockfish 16",
+ "depth": 16,
+ "puzzles": [
+  {
+   "id": "002rd",
+   "fen": "r6k/q1p2p1p/1b2bPr1/p1ppP2Q/3P2p1/4B3/PP2NRPP/3R2K1 w - - 2 26",
+   "moves": [
+    "e2f4",
+    "c5d4",
+    "f4g6",
+    "f7g6",
+    "h5h6"
+   ],
+   "rating": 1829,
+   "themes": "crushing kingsideAttack long middlegame pin",
+   "url": "https://lichess.org/NcD6lul8/black#50",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 367,
+    "second_best_cp_for_solver": 56,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00K8j",
+   "fen": "r2q2kr/p1B2pp1/4b2p/n1Qn4/8/4P3/PP3PPP/2KR1BNR b - - 2 14",
+   "moves": [
+    "d8c7",
+    "c5c7",
+    "d5c7"
+   ],
+   "rating": 1428,
+   "themes": "advantage opening short",
+   "url": "https://lichess.org/AiNXhpcc#27",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 215,
+    "second_best_cp_for_solver": -74,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00FHO",
+   "fen": "8/1pp5/p2p3p/3P1Pk1/P5P1/1P3K1R/8/2r5 b - - 2 39",
+   "moves": [
+    "c1c3",
+    "f3g2",
+    "c3h3",
+    "g2h3",
+    "h6h5",
+    "g4h5",
+    "g5h5"
+   ],
+   "rating": 2233,
+   "themes": "crushing endgame rookEndgame veryLong",
+   "url": "https://lichess.org/0KBMAMQh#77",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 467,
+    "second_best_cp_for_solver": 15,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00H2L",
+   "fen": "8/8/2p2p2/p4P1p/Pk5P/3K2P1/8/8 b - - 2 39",
+   "moves": [
+    "c6c5",
+    "d3e2",
+    "c5c4",
+    "g3g4",
+    "h5g4"
+   ],
+   "rating": 2351,
+   "themes": "crushing endgame long pawnEndgame quietMove",
+   "url": "https://lichess.org/UMoEkwn0#77",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 314,
+    "second_best_cp_for_solver": 6,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00HEx",
+   "fen": "R7/5pk1/4pn1p/8/3NP3/5P2/6PP/2rB2K1 b - - 0 31",
+   "moves": [
+    "c1d1",
+    "g1f2",
+    "d1d4"
+   ],
+   "rating": 1490,
+   "themes": "crushing endgame fork hangingPiece short",
+   "url": "https://lichess.org/Kl5pBLfs#61",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 364,
+    "second_best_cp_for_solver": -21,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "0068D",
+   "fen": "7r/pppk4/2pN1r2/8/3P2p1/2P5/PP2RPP1/4R1K1 b - - 0 26",
+   "moves": [
+    "f6h6",
+    "f2f4",
+    "g4g3",
+    "e2e7",
+    "d7d6",
+    "g1f1",
+    "h6h1"
+   ],
+   "rating": 1500,
+   "themes": "crushing endgame veryLong",
+   "url": "https://lichess.org/WNAZgV2o#51",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 527,
+    "second_best_cp_for_solver": -195,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00N3B",
+   "fen": "r4rk1/1bb2ppp/p1n1p3/4P3/Np1q4/1B2NP2/1P4PP/2RQ1RK1 w - - 0 21",
+   "moves": [
+    "d1d4",
+    "c6d4",
+    "c1c7",
+    "d4b3",
+    "c7b7"
+   ],
+   "rating": 1500,
+   "themes": "crushing long middlegame",
+   "url": "https://lichess.org/knYvxXRq/black#40",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 348,
+    "second_best_cp_for_solver": -345,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "004RF",
+   "fen": "5rk1/5ppp/1p6/1q3P1Q/2pp3P/6R1/6PK/8 w - - 0 31",
+   "moves": [
+    "g3g7",
+    "g8g7",
+    "f5f6",
+    "g7f6",
+    "h5b5"
+   ],
+   "rating": 1788,
+   "themes": "attraction crushing discoveredAttack endgame long sacrifice",
+   "url": "https://lichess.org/2UeWcE4h/black#60",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 306,
+    "second_best_cp_for_solver": -510,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00KVb",
+   "fen": "2k2r2/pp5p/3p4/3Nb1p1/8/1P1P3P/P1PR4/1K3R2 b - - 0 28",
+   "moves": [
+    "f8f1",
+    "d2d1",
+    "f1d1"
+   ],
+   "rating": 1013,
+   "themes": "endgame hangingPiece mate mateIn2 short",
+   "url": "https://lichess.org/tzIW1ZLM#55",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 9998,
+    "second_best_cp_for_solver": -578,
+    "final_result": "0-1"
+   }
+  },
+  {
+   "id": "00LdT",
+   "fen": "r5k1/pbp2ppp/6q1/3p4/3p3r/2P1R1P1/PP2QP1P/R5K1 w - - 0 21",
+   "moves": [
+    "e3e8",
+    "a8e8",
+    "e2e8"
+   ],
+   "rating": 1078,
+   "themes": "kingsideAttack mate mateIn2 middlegame short",
+   "url": "https://lichess.org/MH7zaBHa/black#40",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 9998,
+    "second_best_cp_for_solver": -455,
+    "final_result": "1-0"
+   }
+  },
+  {
+   "id": "00AdI",
+   "fen": "3r4/4kp1p/1PQ1p1p1/p3b3/1p2P2P/1P5K/6P1/8 b - - 2 36",
+   "moves": [
+    "d8d3",
+    "g2g3",
+    "d3g3",
+    "h3h2",
+    "g3c3"
+   ],
+   "rating": 1500,
+   "themes": "crushing discoveredAttack endgame long",
+   "url": "https://lichess.org/WWyIGzPi#71",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 971,
+    "second_best_cp_for_solver": -124,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "002O7",
+   "fen": "r3qrk1/2p2pp1/p2bpn1p/2ppN3/3P1Pb1/1PP1P1B1/P2N2PP/R2Q1RK1 w - - 1 15",
+   "moves": [
+    "e5g4",
+    "f6g4",
+    "d1g4"
+   ],
+   "rating": 1267,
+   "themes": "crushing middlegame short",
+   "url": "https://lichess.org/dFEPPiEc/black#28",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 471,
+    "second_best_cp_for_solver": -71,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00HHN",
+   "fen": "4r2k/p4R1p/1p6/2p5/2P5/1P4R1/r5PP/2K5 b - - 1 32",
+   "moves": [
+    "e8e1"
+   ],
+   "rating": 1225,
+   "themes": "endgame mate mateIn1 oneMove rookEndgame",
+   "url": "https://lichess.org/tMmxk7ja#63",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 9999,
+    "second_best_cp_for_solver": 17,
+    "final_result": "0-1"
+   }
+  },
+  {
+   "id": "00C3O",
+   "fen": "r2qkbnr/pp4pp/2p2p2/4n2b/2B1P3/2N2N2/PPP1Q1PP/R1B2RK1 b kq - 1 10",
+   "moves": [
+    "h5f3",
+    "g2f3",
+    "d8d4"
+   ],
+   "rating": 1924,
+   "themes": "crushing kingsideAttack opening short",
+   "url": "https://lichess.org/F4Vo1eZG#19",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 359,
+    "second_best_cp_for_solver": 29,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "000Zo",
+   "fen": "4r3/1k6/pp3P2/1b5p/3R1p2/P1R2P2/1P4PP/6K1 b - - 0 35",
+   "moves": [
+    "e8e1",
+    "g1f2",
+    "e1f1"
+   ],
+   "rating": 1564,
+   "themes": "endgame mate mateIn2 short",
+   "url": "https://lichess.org/n8Ff742v#69",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 9998,
+    "second_best_cp_for_solver": -605,
+    "final_result": "0-1"
+   }
+  },
+  {
+   "id": "004X6",
+   "fen": "1r4k1/p4ppp/2Q5/3pq3/8/P6P/2PR1PP1/1R4K1 b - - 0 26",
+   "moves": [
+    "b8b1",
+    "d2d1",
+    "b1d1"
+   ],
+   "rating": 1176,
+   "themes": "endgame mate mateIn2 short",
+   "url": "https://lichess.org/wvPFkjF9#51",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 9998,
+    "second_best_cp_for_solver": -556,
+    "final_result": "0-1"
+   }
+  },
+  {
+   "id": "00HPz",
+   "fen": "6r1/7p/2pk1p2/P2p4/P2KbP2/2N1P3/5R1P/8 b - - 2 35",
+   "moves": [
+    "c6c5"
+   ],
+   "rating": 975,
+   "themes": "endgame mate mateIn1 oneMove",
+   "url": "https://lichess.org/ElfQqRYp#69",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 9999,
+    "second_best_cp_for_solver": 74,
+    "final_result": "0-1"
+   }
+  },
+  {
+   "id": "005xu",
+   "fen": "6r1/3k4/1K1P4/2P5/R7/5b2/8/8 w - - 1 69",
+   "moves": [
+    "a4a7",
+    "d7e6",
+    "a7e7",
+    "e6d5",
+    "d6d7"
+   ],
+   "rating": 1930,
+   "themes": "advancedPawn crushing endgame exposedKing long",
+   "url": "https://lichess.org/TDu28XvE/black#136",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 289,
+    "second_best_cp_for_solver": 13,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00HzH",
+   "fen": "5rk1/p2q2p1/1p2p1Np/3p3P/3Pb1P1/2P5/PP3R2/6K1 w - - 0 34",
+   "moves": [
+    "f2f8",
+    "g8h7",
+    "f8h8"
+   ],
+   "rating": 1003,
+   "themes": "endgame hookMate mate mateIn2 short",
+   "url": "https://lichess.org/XB8lgZ9N/black#66",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 9998,
+    "second_best_cp_for_solver": -571,
+    "final_result": "1-0"
+   }
+  },
+  {
+   "id": "00NGM",
+   "fen": "3k1rr1/R2b3Q/2pqp3/8/N2P4/8/5PB1/R4K2 b - - 0 34",
+   "moves": [
+    "f8f2",
+    "f1e1",
+    "d6b4",
+    "a4c3",
+    "b4c3",
+    "e1f2",
+    "c3d4",
+    "f2f1",
+    "g8f8"
+   ],
+   "rating": 2107,
+   "themes": "crushing middlegame veryLong",
+   "url": "https://lichess.org/Z5cYm9YQ#67",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 464,
+    "second_best_cp_for_solver": -510,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00HzX",
+   "fen": "4r1k1/5pp1/7R/1p6/8/1PP3QP/2q2PP1/6K1 b - - 0 29",
+   "moves": [
+    "c2c1",
+    "g1h2",
+    "c1h6"
+   ],
+   "rating": 1545,
+   "themes": "crushing endgame fork short",
+   "url": "https://lichess.org/tKKATkce#57",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 507,
+    "second_best_cp_for_solver": -4,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00Mei",
+   "fen": "8/6rk/6p1/1R5p/2pQ1P2/2Pb2P1/qP4PK/8 w - - 1 37",
+   "moves": [
+    "d4d8",
+    "a2a7",
+    "b5b8",
+    "a7b8",
+    "d8b8"
+   ],
+   "rating": 2567,
+   "themes": "advantage endgame long master quietMove",
+   "url": "https://lichess.org/xvCSyLc3/black#72",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 334,
+    "second_best_cp_for_solver": -72,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "000mr",
+   "fen": "5r1k/5rp1/p7/1b2B2p/1P1P1Pq1/2R3Q1/P3p1P1/2R3K1 b - - 1 41",
+   "moves": [
+    "f7f4",
+    "e5f4",
+    "f8f4"
+   ],
+   "rating": 1500,
+   "themes": "crushing middlegame short",
+   "url": "https://lichess.org/8sVpuwso#81",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 342,
+    "second_best_cp_for_solver": 39,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "0039T",
+   "fen": "1r5r/p3kp2/4p2p/4P3/R4Pp1/6P1/P1P4P/4K2R b K - 2 25",
+   "moves": [
+    "b8b1",
+    "e1f2",
+    "b1h1",
+    "a4a7",
+    "e7f8"
+   ],
+   "rating": 1200,
+   "themes": "crushing defensiveMove endgame long rookEndgame skewer",
+   "url": "https://lichess.org/BrtVeJlj#49",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 476,
+    "second_best_cp_for_solver": -54,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00LI0",
+   "fen": "r2qk2r/pp1n1ppp/4pn2/3N2B1/1b1P4/4QN1P/PPb1BPP1/R4RK1 b kq - 0 12",
+   "moves": [
+    "f6d5",
+    "g5d8",
+    "d5e3"
+   ],
+   "rating": 1434,
+   "themes": "crushing hangingPiece middlegame short",
+   "url": "https://lichess.org/sUoFIFQT#23",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 366,
+    "second_best_cp_for_solver": -92,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00Lyc",
+   "fen": "4R3/1p4k1/1q3bpp/3B4/4Np1P/p4P2/3RK1P1/8 b - - 5 42",
+   "moves": [
+    "b6b5",
+    "d2d3",
+    "b5e8"
+   ],
+   "rating": 1711,
+   "themes": "crushing endgame fork short",
+   "url": "https://lichess.org/YB9ozD4y#83",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 457,
+    "second_best_cp_for_solver": -123,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00HEh",
+   "fen": "3r2k1/pp3ppp/2p3b1/2n3P1/2B2q1P/5N2/PPP1QP2/4R1K1 w - - 0 24",
+   "moves": [
+    "e2e8",
+    "d8e8",
+    "e1e8"
+   ],
+   "rating": 1044,
+   "themes": "kingsideAttack mate mateIn2 middlegame sacrifice short",
+   "url": "https://lichess.org/ekEf00kl/black#46",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 9998,
+    "second_best_cp_for_solver": 34,
+    "final_result": "1-0"
+   }
+  },
+  {
+   "id": "008D5",
+   "fen": "r1bqk2r/pp3ppp/4p3/3pPn2/1b1P1P2/2N5/PP4PP/R1BQKB1R w KQkq - 3 10",
+   "moves": [
+    "d1a4",
+    "c8d7",
+    "a4b4"
+   ],
+   "rating": 1313,
+   "themes": "advantage fork master opening short",
+   "url": "https://lichess.org/jIGC2FuP/black#18",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 220,
+    "second_best_cp_for_solver": -25,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "005wy",
+   "fen": "1r6/pp2kppQ/2n1p1n1/3p2P1/5P2/2PqP3/PP1N4/2KR3R b - - 4 27",
+   "moves": [
+    "c6b4",
+    "c3b4",
+    "b8c8",
+    "d2c4",
+    "c8c4"
+   ],
+   "rating": 1815,
+   "themes": "long mate mateIn3 middlegame queensideAttack sacrifice",
+   "url": "https://lichess.org/mBQMheB4#53",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 9997,
+    "second_best_cp_for_solver": 79,
+    "final_result": "0-1"
+   }
+  },
+  {
+   "id": "00Evs",
+   "fen": "5qk1/pQ3p2/7p/b2N1bp1/P3r3/5K2/7P/R4B2 w - - 0 25",
+   "moves": [
+    "d5f6",
+    "g8h8",
+    "f6e4"
+   ],
+   "rating": 1055,
+   "themes": "advantage fork middlegame short",
+   "url": "https://lichess.org/ZuufvD5S/black#48",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 242,
+    "second_best_cp_for_solver": -277,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00F2o",
+   "fen": "6k1/4qpp1/3p3p/8/2BP4/1PQ5/3n1PPP/6K1 b - - 0 29",
+   "moves": [
+    "e7e1",
+    "c4f1",
+    "e1f1"
+   ],
+   "rating": 1047,
+   "themes": "endgame mate mateIn2 short",
+   "url": "https://lichess.org/Xik1cEk4#57",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 9998,
+    "second_best_cp_for_solver": -150,
+    "final_result": "0-1"
+   }
+  },
+  {
+   "id": "00DkJ",
+   "fen": "3r1bnr/2p2ppp/2bk4/R7/5P2/2N5/4N1PP/1R4K1 w - - 4 22",
+   "moves": [
+    "b1d1",
+    "d6e7",
+    "a5e5",
+    "e7f6",
+    "d1d8"
+   ],
+   "rating": 1758,
+   "themes": "crushing deflection exposedKing long middlegame",
+   "url": "https://lichess.org/JJiGlqDg/black#42",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 330,
+    "second_best_cp_for_solver": -312,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00IFk",
+   "fen": "r1b4r/ppk2ppp/2p5/6B1/2P5/2n3P1/P1P1B2P/2KR3R w - - 1 17",
+   "moves": [
+    "g5f4",
+    "c7b6",
+    "c4c5",
+    "b6c5",
+    "f4e3"
+   ],
+   "rating": 2118,
+   "themes": "attraction crushing long middlegame",
+   "url": "https://lichess.org/aDBJY27j/black#32",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 456,
+    "second_best_cp_for_solver": -65,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00NUc",
+   "fen": "6k1/2P3pp/1P6/4b3/3p4/Br5P/4prP1/R5RK b - - 0 30",
+   "moves": [
+    "b3h3",
+    "g2h3",
+    "f2h2"
+   ],
+   "rating": 1578,
+   "themes": "endgame mate mateIn2 sacrifice short",
+   "url": "https://lichess.org/8FRZVN6d#59",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 9998,
+    "second_best_cp_for_solver": -72,
+    "final_result": "0-1"
+   }
+  },
+  {
+   "id": "001w5",
+   "fen": "1rb3k1/q4rP1/4p2p/3p3p/3P1P2/2P5/2QK3P/3R2R1 w - - 1 30",
+   "moves": [
+    "c2h7",
+    "g8h7",
+    "g7g8q"
+   ],
+   "rating": 1444,
+   "themes": "advancedPawn attraction mate mateIn2 middlegame promotion short",
+   "url": "https://lichess.org/0e1vxAEn/black#58",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 9998,
+    "second_best_cp_for_solver": -258,
+    "final_result": "1-0"
+   }
+  },
+  {
+   "id": "00IpT",
+   "fen": "r1b4r/pppkn2p/3pNQ2/8/2BpP2p/8/PPPq2PP/R5K1 w - - 3 22",
+   "moves": [
+    "f6h8",
+    "d7c6",
+    "h8e8"
+   ],
+   "rating": 1686,
+   "themes": "crushing hangingPiece middlegame short",
+   "url": "https://lichess.org/pxYUaQJx/black#42",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 417,
+    "second_best_cp_for_solver": -250,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00Ea3",
+   "fen": "3r4/p5k1/1p1qpr1p/1Q1pn1p1/3P1pP1/1PP5/P5PP/4RRK1 w - - 0 30",
+   "moves": [
+    "d4e5",
+    "d6c5",
+    "b5c5",
+    "b6c5",
+    "e5f6"
+   ],
+   "rating": 1329,
+   "themes": "crushing fork long middlegame",
+   "url": "https://lichess.org/6TJRc5H1/black#58",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 435,
+    "second_best_cp_for_solver": 68,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00LRq",
+   "fen": "1k6/1p1q2r1/P2p3p/1NpPpn1Q/5b2/2P5/1P2B1P1/R6K w - - 4 29",
+   "moves": [
+    "a6a7",
+    "b8a8",
+    "b5c7",
+    "d7c7",
+    "h5e8",
+    "c7b8",
+    "a7b8q"
+   ],
+   "rating": 2291,
+   "themes": "advancedPawn doubleCheck mate mateIn4 middlegame promotion queensideAttack sacrifice veryLong",
+   "url": "https://lichess.org/i9yxFCW9/black#56",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 9996,
+    "second_best_cp_for_solver": 0,
+    "final_result": "1-0"
+   }
+  },
+  {
+   "id": "002VP",
+   "fen": "8/6p1/2B2n2/3b2k1/3B4/6K1/4P3/8 w - - 5 45",
+   "moves": [
+    "d4f6",
+    "g5f5",
+    "c6d5"
+   ],
+   "rating": 1368,
+   "themes": "crushing endgame short",
+   "url": "https://lichess.org/7yJGEbUK/black#88",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 628,
+    "second_best_cp_for_solver": 1,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "0092V",
+   "fen": "r2qk1nr/ppp3pp/2n5/1B1p4/1b1Pp3/5Q1P/PP1B1PP1/RN2K2R w KQkq - 0 12",
+   "moves": [
+    "b5c6",
+    "b7c6",
+    "f3h5",
+    "g7g6",
+    "h5e5"
+   ],
+   "rating": 2074,
+   "themes": "crushing exposedKing long opening",
+   "url": "https://lichess.org/bW5LiCa5/black#22",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 389,
+    "second_best_cp_for_solver": 23,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "001XA",
+   "fen": "2r2rk1/pbq1bppp/8/8/2p1N3/P1Bn2P1/2Q2PBP/1R3RK1 w - - 4 24",
+   "moves": [
+    "b1b7",
+    "c7b7",
+    "e4f6",
+    "e7f6",
+    "g2b7"
+   ],
+   "rating": 1787,
+   "themes": "crushing discoveredAttack long master middlegame sacrifice",
+   "url": "https://lichess.org/KZRiN695/black#46",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 474,
+    "second_best_cp_for_solver": -64,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00Dt6",
+   "fen": "5rk1/p4p1p/4p1p1/5nq1/8/5QPP/5PK1/1R1R4 b - - 7 35",
+   "moves": [
+    "f5h4",
+    "g2f1",
+    "h4f3"
+   ],
+   "rating": 1174,
+   "themes": "crushing endgame pin short",
+   "url": "https://lichess.org/TTZUVvIZ#69",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 587,
+    "second_best_cp_for_solver": -27,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00HoG",
+   "fen": "5r1k/8/2b2rQp/1p1p2p1/1q4P1/8/8/1B3R1K w - - 0 37",
+   "moves": [
+    "g6h7"
+   ],
+   "rating": 1383,
+   "themes": "mate mateIn1 middlegame oneMove",
+   "url": "https://lichess.org/zwJu9mKP/black#72",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 9999,
+    "second_best_cp_for_solver": -840,
+    "final_result": "1-0"
+   }
+  },
+  {
+   "id": "00KOz",
+   "fen": "8/r4k2/7R/3n1PK1/8/8/8/8 w - - 4 57",
+   "moves": [
+    "h6h7",
+    "f7f8",
+    "h7a7"
+   ],
+   "rating": 981,
+   "themes": "crushing endgame master short skewer",
+   "url": "https://lichess.org/QVprMNzR/black#112",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 573,
+    "second_best_cp_for_solver": 0,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00K0G",
+   "fen": "8/8/8/2Pk4/pK4p1/3N4/4bP2/8 w - - 8 60",
+   "moves": [
+    "d3f4",
+    "d5c6",
+    "f4e2"
+   ],
+   "rating": 746,
+   "themes": "crushing endgame fork master short",
+   "url": "https://lichess.org/xIDctz9w/black#118",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 673,
+    "second_best_cp_for_solver": 0,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "0088O",
+   "fen": "7Q/2p5/1p2prp1/p4k1p/q4p1P/8/6RK/8 w - - 0 38",
+   "moves": [
+    "g2g5",
+    "f5e4",
+    "h8f6"
+   ],
+   "rating": 1121,
+   "themes": "crushing deflection endgame short",
+   "url": "https://lichess.org/GmH1DPx6/black#74",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 311,
+    "second_best_cp_for_solver": 0,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00C7m",
+   "fen": "8/5k2/1P4RK/6P1/1r6/8/8/8 b - - 2 58",
+   "moves": [
+    "b4h4"
+   ],
+   "rating": 756,
+   "themes": "endgame mate mateIn1 oneMove rookEndgame",
+   "url": "https://lichess.org/ZbuTrTYp#115",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 9999,
+    "second_best_cp_for_solver": -600,
+    "final_result": "0-1"
+   }
+  },
+  {
+   "id": "00Ahb",
+   "fen": "1k5r/pp1r1ppp/4p2n/1Nb2q2/2Pp4/6P1/PP3P1P/R1BQR1K1 w - - 3 15",
+   "moves": [
+    "c1f4",
+    "f5f4",
+    "g3f4"
+   ],
+   "rating": 1206,
+   "themes": "crushing middlegame short",
+   "url": "https://lichess.org/Cyj8Qkox/black#28",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 444,
+    "second_best_cp_for_solver": -74,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00EoE",
+   "fen": "r1b5/ppr2k1p/5p2/5p2/8/2P3P1/P4PP1/4RK1R w - - 2 24",
+   "moves": [
+    "h1h7",
+    "f7g6",
+    "h7c7"
+   ],
+   "rating": 957,
+   "themes": "crushing endgame short skewer",
+   "url": "https://lichess.org/25vOJGCF/black#46",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 554,
+    "second_best_cp_for_solver": -416,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00GWg",
+   "fen": "1r1r2k1/pN4pp/2n1b3/2R2p2/2P1p3/8/P4PPP/3BR1K1 b - - 0 26",
+   "moves": [
+    "b8b7",
+    "c5c6",
+    "b7b1",
+    "g1f1",
+    "d8d1",
+    "e1d1",
+    "b1d1",
+    "f1e2",
+    "e6d7"
+   ],
+   "rating": 2243,
+   "themes": "crushing middlegame veryLong",
+   "url": "https://lichess.org/M7Dta3mv#51",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 345,
+    "second_best_cp_for_solver": -61,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "004kB",
+   "fen": "4rr1k/p1Qn2pp/3p1q2/8/8/2P5/PP3PPP/RN3RK1 b - - 0 16",
+   "moves": [
+    "f6f2",
+    "f1f2",
+    "e8e1",
+    "f2f1",
+    "e1f1"
+   ],
+   "rating": 1324,
+   "themes": "kingsideAttack long mate mateIn3 middlegame sacrifice",
+   "url": "https://lichess.org/Cl9T6bjt#31",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 9997,
+    "second_best_cp_for_solver": 16,
+    "final_result": "0-1"
+   }
+  },
+  {
+   "id": "00IF7",
+   "fen": "b3k2r/4bpp1/2q1p2p/1p1nP3/1Pp1N3/2P1B3/2B2PPP/3QR1K1 b k - 1 19",
+   "moves": [
+    "d5c3",
+    "d1g4",
+    "c3e4"
+   ],
+   "rating": 1666,
+   "themes": "crushing middlegame short",
+   "url": "https://lichess.org/7PRHzjIO#37",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 288,
+    "second_best_cp_for_solver": 13,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00Aas",
+   "fen": "3r1rk1/1p2q1pp/5p2/8/1P1n4/6Q1/PPBB1PPP/R4RK1 b - - 0 20",
+   "moves": [
+    "d4e2",
+    "g1h1",
+    "e2g3",
+    "f2g3",
+    "d8d2"
+   ],
+   "rating": 1303,
+   "themes": "crushing fork long middlegame",
+   "url": "https://lichess.org/wYjuq3zz#39",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 546,
+    "second_best_cp_for_solver": -416,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00KNB",
+   "fen": "3r2k1/2r2p2/4p2p/4N1pQ/1p3P2/4P3/np3P1P/2q2BRK w - - 2 33",
+   "moves": [
+    "h5h6",
+    "b2b1q",
+    "h6g5"
+   ],
+   "rating": 2627,
+   "themes": "crushing kingsideAttack master middlegame pin short",
+   "url": "https://lichess.org/Ri0duT8T/black#64",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 557,
+    "second_best_cp_for_solver": -121,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "002KJ",
+   "fen": "r3k2r/ppq1bppp/4pn2/2Ppn3/1P4bP/2P2N2/P3BPP1/RNBQ1RK1 w kq - 3 11",
+   "moves": [
+    "f3e5",
+    "c7e5",
+    "e2g4"
+   ],
+   "rating": 1499,
+   "themes": "crushing discoveredAttack middlegame short",
+   "url": "https://lichess.org/2NpTzh7O/black#20",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 359,
+    "second_best_cp_for_solver": -27,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "009lk",
+   "fen": "1R6/6pk/2p4p/3bP2r/5B1P/2P1RqP1/P4P1Q/6K1 b - - 3 40",
+   "moves": [
+    "f3d1",
+    "e3e1",
+    "d1e1"
+   ],
+   "rating": 1189,
+   "themes": "mate mateIn2 middlegame short",
+   "url": "https://lichess.org/gLNPef4f#79",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 9998,
+    "second_best_cp_for_solver": -610,
+    "final_result": "0-1"
+   }
+  },
+  {
+   "id": "00B7G",
+   "fen": "1rb2r1k/4q2p/p2p4/3B1p2/1pPb4/1P2NQ2/P5PP/2R2R1K b - - 2 24",
+   "moves": [
+    "e7e3",
+    "f3e3",
+    "d4e3"
+   ],
+   "rating": 1714,
+   "themes": "crushing middlegame short",
+   "url": "https://lichess.org/jBgjHSYd#47",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 403,
+    "second_best_cp_for_solver": 13,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "001xO",
+   "fen": "k1r1b3/p1r1nppp/Bp1qpn2/2Np4/1P1P4/PQR1PN2/5PPP/2R3K1 b - - 1 19",
+   "moves": [
+    "b6c5",
+    "a6c8",
+    "c5c4"
+   ],
+   "rating": 2011,
+   "themes": "crushing master masterVsMaster middlegame sacrifice short",
+   "url": "https://lichess.org/fNCePFgY#37",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 317,
+    "second_best_cp_for_solver": -14,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "006om",
+   "fen": "1r3k2/5p1p/2p1pp2/P2n4/r3N3/P4PK1/2R2P1P/2R5 w - - 10 30",
+   "moves": [
+    "e4c5",
+    "a4a5",
+    "c5d7",
+    "f8g7",
+    "d7b8"
+   ],
+   "rating": 1881,
+   "themes": "crushing endgame fork long master",
+   "url": "https://lichess.org/BMIgw1OR/black#58",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 414,
+    "second_best_cp_for_solver": -66,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00KYC",
+   "fen": "5rk1/pR5p/2r1pBp1/4P3/2b5/3p4/P4PPP/4R1K1 b - - 1 27",
+   "moves": [
+    "f8f6",
+    "e5f6",
+    "d3d2",
+    "e1d1",
+    "c4e2"
+   ],
+   "rating": 2243,
+   "themes": "advancedPawn clearance crushing endgame long master sacrifice",
+   "url": "https://lichess.org/wxhreSsZ#53",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 278,
+    "second_best_cp_for_solver": 68,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "002Ua",
+   "fen": "r4rk1/pp3ppp/3p1q2/P1P1p3/2B5/2B2n2/2P2P1P/R2Q1R1K b - - 1 16",
+   "moves": [
+    "f6f4",
+    "d1f3",
+    "f4f3"
+   ],
+   "rating": 1782,
+   "themes": "crushing kingsideAttack middlegame short",
+   "url": "https://lichess.org/06i3eMVp#31",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 598,
+    "second_best_cp_for_solver": 0,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00MHi",
+   "fen": "8/8/5pp1/5k1p/5P1P/6P1/2r1R3/5K2 b - - 1 43",
+   "moves": [
+    "c2e2",
+    "f1e2",
+    "f5g4",
+    "e2f2",
+    "g4h3"
+   ],
+   "rating": 2248,
+   "themes": "crushing endgame long rookEndgame zugzwang",
+   "url": "https://lichess.org/im48PGD7#85",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 546,
+    "second_best_cp_for_solver": 12,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00BKa",
+   "fen": "2r3k1/p1Rb1ppp/2n1pn2/8/8/2P3P1/q4PBP/1rNQK2R w K - 3 17",
+   "moves": [
+    "c7c8",
+    "d7c8",
+    "c1a2",
+    "b1d1",
+    "e1d1"
+   ],
+   "rating": 2403,
+   "themes": "advantage long middlegame",
+   "url": "https://lichess.org/0bBHtpd4/black#32",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 239,
+    "second_best_cp_for_solver": -534,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00EJb",
+   "fen": "6k1/5pp1/2R1p2p/8/P1B5/1P4P1/1q3QKP/3r4 b - - 2 35",
+   "moves": [
+    "d1d2",
+    "c6c8",
+    "g8h7",
+    "c4d3",
+    "f7f5",
+    "c8c2",
+    "d2f2"
+   ],
+   "rating": 2341,
+   "themes": "advantage endgame pin veryLong",
+   "url": "https://lichess.org/ki9WEgCM#69",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 314,
+    "second_best_cp_for_solver": -551,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00LBF",
+   "fen": "3r2k1/1b1q1pb1/pp4p1/3rp3/3R2P1/2P2NBP/PP2Q2K/3R4 w - - 1 34",
+   "moves": [
+    "d4d5",
+    "b7d5",
+    "c3c4"
+   ],
+   "rating": 2175,
+   "themes": "advantage master middlegame short",
+   "url": "https://lichess.org/HG0KKbWc/black#66",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 371,
+    "second_best_cp_for_solver": -52,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00JYV",
+   "fen": "r2q1rk1/p1p1bppp/2pp2b1/4p3/4n1PN/2NP3P/PPP2PK1/R1BQ1R2 w - - 0 12",
+   "moves": [
+    "h4g6",
+    "e4c3",
+    "g6e7",
+    "d8e7",
+    "b2c3"
+   ],
+   "rating": 1704,
+   "themes": "advantage kingsideAttack long opening",
+   "url": "https://lichess.org/rJrzfvfs/black#22",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 308,
+    "second_best_cp_for_solver": -178,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00FHX",
+   "fen": "2r3k1/5p1p/4pP2/3p3P/8/5P2/p5P1/1bR3K1 w - - 1 31",
+   "moves": [
+    "c1c8"
+   ],
+   "rating": 664,
+   "themes": "endgame hangingPiece mate mateIn1 oneMove",
+   "url": "https://lichess.org/rztVgThB/black#60",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 9999,
+    "second_best_cp_for_solver": -1050,
+    "final_result": "1-0"
+   }
+  },
+  {
+   "id": "006wz",
+   "fen": "2r5/4ppkp/6p1/1p6/1P6/P3B3/1br2PPP/1R1R2K1 w - - 3 23",
+   "moves": [
+    "b1b2",
+    "c2b2",
+    "e3d4",
+    "f7f6",
+    "d4b2"
+   ],
+   "rating": 1444,
+   "themes": "attraction crushing endgame fork long sacrifice",
+   "url": "https://lichess.org/qT0W6o27/black#44",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 472,
+    "second_best_cp_for_solver": 69,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "003Jb",
+   "fen": "6k1/Q2bqr1p/2rpp1pR/p7/Pp2P3/1B3P2/1PP3P1/2KR4 b - - 7 22",
+   "moves": [
+    "e7g5",
+    "c1b1",
+    "g5h6"
+   ],
+   "rating": 1010,
+   "themes": "advantage fork middlegame short",
+   "url": "https://lichess.org/8RvK0idj#43",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 330,
+    "second_best_cp_for_solver": -112,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00Knu",
+   "fen": "r2q1rk1/p3bpp1/2pp2b1/4p1Q1/4n3/1B3N1P/PPP3P1/R1B2RK1 w - - 1 19",
+   "moves": [
+    "g5g6",
+    "d8b6",
+    "g1h2"
+   ],
+   "rating": 1824,
+   "themes": "advantage defensiveMove opening pin short",
+   "url": "https://lichess.org/ICZqsNVs/black#36",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 253,
+    "second_best_cp_for_solver": -312,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "007AS",
+   "fen": "1r2kb1r/3nnpp1/4p1bp/1NppP3/3P4/6N1/P2BBPPP/R3K2R w KQk - 1 18",
+   "moves": [
+    "b5d6",
+    "e8d8",
+    "d2a5"
+   ],
+   "rating": 1569,
+   "themes": "crushing master middlegame short",
+   "url": "https://lichess.org/Nfuw1Dug/black#34",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 421,
+    "second_best_cp_for_solver": -14,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00Htd",
+   "fen": "rnbqk2r/1p3ppp/p4b2/2PQ4/8/2N2N2/PP2PPPP/R3KB1R b KQkq - 0 9",
+   "moves": [
+    "f6c3",
+    "b2c3",
+    "d8d5"
+   ],
+   "rating": 878,
+   "themes": "crushing intermezzo opening short",
+   "url": "https://lichess.org/ZWQwqa9S#17",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 636,
+    "second_best_cp_for_solver": -111,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00LoE",
+   "fen": "2k5/1p4p1/p4b2/3N4/3P4/2PQ4/PP3q2/1K6 b - - 0 37",
+   "moves": [
+    "f2g1",
+    "b1c2",
+    "g1g2"
+   ],
+   "rating": 1868,
+   "themes": "crushing endgame short",
+   "url": "https://lichess.org/bDt5hp3w#73",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 426,
+    "second_best_cp_for_solver": -83,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "001gi",
+   "fen": "N6r/1p1k1ppp/2np4/b3p3/4P1b1/N1Q5/P4PPP/R3KB1R b KQ - 0 18",
+   "moves": [
+    "a5c3"
+   ],
+   "rating": 1013,
+   "themes": "bodenMate hangingPiece mate mateIn1 middlegame oneMove",
+   "url": "https://lichess.org/1sV2Hr22#35",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 9999,
+    "second_best_cp_for_solver": -457,
+    "final_result": "0-1"
+   }
+  },
+  {
+   "id": "00D12",
+   "fen": "8/6pp/8/3kP3/1p1P2P1/1rpK3P/4R3/8 w - - 0 40",
+   "moves": [
+    "e5e6",
+    "c3c2",
+    "d3c2",
+    "b3c3",
+    "c2d2"
+   ],
+   "rating": 2415,
+   "themes": "crushing endgame long rookEndgame",
+   "url": "https://lichess.org/iC0vC5to/black#78",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 370,
+    "second_best_cp_for_solver": -33,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00J7i",
+   "fen": "3r2k1/pQ4pp/4p1n1/2q5/2P5/2B3P1/P4PBP/6K1 w - - 0 25",
+   "moves": [
+    "b7g7"
+   ],
+   "rating": 1000,
+   "themes": "endgame master masterVsMaster mate mateIn1 oneMove",
+   "url": "https://lichess.org/nBfwpOrE/black#48",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 9999,
+    "second_best_cp_for_solver": 57,
+    "final_result": "1-0"
+   }
+  },
+  {
+   "id": "004Op",
+   "fen": "2kr2r1/1bp4n/1pq1p2p/p1P5/1P3B2/P6P/5RP1/RB3QK1 b - - 4 26",
+   "moves": [
+    "d8d1",
+    "f1d1",
+    "g8g2",
+    "g1f1",
+    "g2g1",
+    "f1e2",
+    "g1d1"
+   ],
+   "rating": 2136,
+   "themes": "crushing deflection kingsideAttack middlegame pin sacrifice skewer veryLong",
+   "url": "https://lichess.org/tneg9Bzk#51",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 409,
+    "second_best_cp_for_solver": -13,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00MGA",
+   "fen": "r3r1k1/6b1/p2Nn2p/1P1Qp3/6nq/2P3P1/1PB2P2/R1B1R1K1 b - - 0 30",
+   "moves": [
+    "h4h2",
+    "g1f1",
+    "h2f2"
+   ],
+   "rating": 1267,
+   "themes": "kingsideAttack mate mateIn2 middlegame short",
+   "url": "https://lichess.org/dsGjft94#59",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 9998,
+    "second_best_cp_for_solver": -424,
+    "final_result": "0-1"
+   }
+  },
+  {
+   "id": "006yP",
+   "fen": "6R1/8/Kpk1p3/1p1pP3/6P1/PPr5/8/8 w - - 0 41",
+   "moves": [
+    "g8c8",
+    "c6d7",
+    "c8c3"
+   ],
+   "rating": 806,
+   "themes": "crushing endgame master rookEndgame short skewer",
+   "url": "https://lichess.org/vf9MOLH1/black#80",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 731,
+    "second_best_cp_for_solver": 2,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "004BW",
+   "fen": "r1bk2r1/ppq2NQp/3bpn2/1Bpn4/5P2/1P6/PBPP2PP/RN2K2R b KQ - 0 13",
+   "moves": [
+    "d8e7",
+    "g7g8",
+    "f6g8"
+   ],
+   "rating": 1696,
+   "themes": "advantage middlegame short",
+   "url": "https://lichess.org/EXlG6TZs#25",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 235,
+    "second_best_cp_for_solver": -633,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00Kd8",
+   "fen": "3R4/3P4/8/5p2/5kPp/8/3r2P1/6K1 b - - 2 64",
+   "moves": [
+    "f4g3",
+    "g1f1",
+    "f5g4"
+   ],
+   "rating": 2150,
+   "themes": "advantage endgame rookEndgame short",
+   "url": "https://lichess.org/loJK0sJF#127",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 255,
+    "second_best_cp_for_solver": 0,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00M7w",
+   "fen": "r1b1k2r/ppp3pp/2n2p2/2bBp3/2Pq4/3P1QP1/P2B1P1P/1R2K1NR w Kkq - 0 13",
+   "moves": [
+    "g1e2",
+    "d4f2",
+    "f3f2",
+    "c5f2",
+    "e1f2"
+   ],
+   "rating": 2274,
+   "themes": "crushing long opening",
+   "url": "https://lichess.org/rhyiYyX3/black#24",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 356,
+    "second_best_cp_for_solver": -8,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00Er4",
+   "fen": "r3k2r/p1bN2pp/2p1Rp2/3p3b/3P1q2/2N4P/PPPQ1PP1/R5K1 b kq - 0 16",
+   "moves": [
+    "e8d7",
+    "d2f4",
+    "c7f4"
+   ],
+   "rating": 1290,
+   "themes": "crushing hangingPiece middlegame short",
+   "url": "https://lichess.org/xukRQ21f#31",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 460,
+    "second_best_cp_for_solver": -282,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "004Ys",
+   "fen": "r4rk1/5pbp/p1n1p1p1/2p3NP/1p1q1B2/3P3Q/PPP3P1/R3R1K1 w - - 3 20",
+   "moves": [
+    "f4e3",
+    "d4f6",
+    "e1f1",
+    "f6e5",
+    "h5g6",
+    "e5e3",
+    "h3e3"
+   ],
+   "rating": 2233,
+   "themes": "advantage defensiveMove middlegame veryLong",
+   "url": "https://lichess.org/LcIJdugn/black#38",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 322,
+    "second_best_cp_for_solver": -118,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "009Os",
+   "fen": "r2b2k1/1p3q1p/p2p4/3P2p1/2P1PR1r/6Q1/P2B3P/2R4K b - - 2 29",
+   "moves": [
+    "h4f4",
+    "d2f4",
+    "f7f4",
+    "g3f4",
+    "g5f4"
+   ],
+   "rating": 1447,
+   "themes": "crushing long middlegame",
+   "url": "https://lichess.org/AdjEnXlm#57",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 360,
+    "second_best_cp_for_solver": -159,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "00LH7",
+   "fen": "6k1/6Bp/3q2pP/5p2/p2PnQ2/2r5/P5PK/4R3 w - - 2 40",
+   "moves": [
+    "e1e4",
+    "d6f4",
+    "e4f4"
+   ],
+   "rating": 1757,
+   "themes": "crushing endgame short",
+   "url": "https://lichess.org/7mA63Gfs/black#78",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 444,
+    "second_best_cp_for_solver": 28,
+    "final_result": "*"
+   }
+  },
+  {
+   "id": "0042j",
+   "fen": "3r2k1/4nppp/pq3b2/1p2p3/2r2P2/2P1NR2/PP1Q2BP/3R2K1 w - - 0 25",
+   "moves": [
+    "d2d8",
+    "b6d8",
+    "d1d8"
+   ],
+   "rating": 622,
+   "themes": "backRankMate mate mateIn2 middlegame short",
+   "url": "https://lichess.org/DuM2FZjg/black#48",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 9998,
+    "second_best_cp_for_solver": -264,
+    "final_result": "1-0"
+   }
+  },
+  {
+   "id": "00GAf",
+   "fen": "r5k1/5pp1/1p1rb1qp/3pR3/p1pP4/P1P3Q1/5PPN/4R1K1 w - - 2 31",
+   "moves": [
+    "g3g6",
+    "f7g6",
+    "e5e6",
+    "d6e6",
+    "e1e6"
+   ],
+   "rating": 1334,
+   "themes": "crushing long middlegame",
+   "url": "https://lichess.org/DJ3edB5i/black#60",
+   "verified": {
+    "engine": "Stockfish 16",
+    "depth": 16,
+    "best_eval_cp_for_solver": 431,
+    "second_best_cp_for_solver": -137,
+    "final_result": "*"
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "id": "00JFF",
+   "rating": "1700",
+   "reason": "ply 4 c7c5 loses 36 cp (engine prefers c7e5)"
+  },
+  {
+   "id": "008o6",
+   "rating": "1076",
+   "reason": "not unique (gap 0 cp)"
+  },
+  {
+   "id": "008LT",
+   "rating": "1645",
+   "reason": "ply 2 f8f7 loses 41 cp (engine prefers h8g8)"
+  },
+  {
+   "id": "00Ns0",
+   "rating": "2539",
+   "reason": "not decisive for solver (75 cp)"
+  },
+  {
+   "id": "001wb",
+   "rating": "1480",
+   "reason": "too easy for rating (single solver move)"
+  },
+  {
+   "id": "004d8",
+   "rating": "1560",
+   "reason": "not decisive for solver (177 cp)"
+  },
+  {
+   "id": "00Nf5",
+   "rating": "1606",
+   "reason": "not decisive for solver (186 cp)"
+  },
+  {
+   "id": "0055Y",
+   "rating": "2089",
+   "reason": "not decisive for solver (146 cp)"
+  },
+  {
+   "id": "00FF5",
+   "rating": "1993",
+   "reason": "ply 2 e8e7 loses 33 cp (engine prefers e8d7)"
+  },
+  {
+   "id": "006NL",
+   "rating": "2279",
+   "reason": "not decisive for solver (69 cp)"
+  },
+  {
+   "id": "003IX",
+   "rating": "1636",
+   "reason": "too easy for rating (single solver move)"
+  },
+  {
+   "id": "00LZf",
+   "rating": "2205",
+   "reason": "ply 2 g4g5 loses 36 cp (engine prefers g4e4)"
+  }
+ ]
+}

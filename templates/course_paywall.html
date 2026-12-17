@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+{% include '_course_head.html' %}
+<title>{{ lesson.title }} | ChessArenaX</title>
+</head>
+<body>
+{% include '_rooms_nav.html' %}
+<main class="wrap">
+  <div class="crumbs"><a href="{{ url_for('courses.courses_home') }}">Courses</a> / <a href="{{ url_for('courses.course_overview', slug=course.slug) }}">{{ course.title }}</a></div>
+  <div class="card">
+    <h1>Lesson {{ lesson.number }}: {{ lesson.title }}</h1>
+    <p>This lesson is part of the paid course <strong>{{ course.title }}</strong>.</p>
+    <p class="muted">Lesson 1 is free. Unlock the course to continue with lessons 2 to {{ course.lessons|length }}.</p>
+    {% if signed_in %}
+    <form method="post" action="{{ url_for('courses.buy_course') }}">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+      <button class="btn" type="submit">Unlock the course</button>
+    </form>
+    {% else %}
+    <a class="btn" href="{{ url_for('account.login', next=request.path) }}">Sign in to buy</a>
+    {% endif %}
+  </div>
+</main>
+</body></html>

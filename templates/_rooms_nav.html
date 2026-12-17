@@ -1,0 +1,43 @@
+<style>
+  /* Two levels: the Academy is the main bar; the rooms are subtabs under it. */
+  .site-nav { position: sticky; top: 0; z-index: 50; font-family: Arial, Helvetica, sans-serif; box-shadow: 0 2px 10px rgba(23, 32, 51, 0.18); }
+  .site-nav .main-bar { background: #172033; border-bottom: 1px solid #0e1626; }
+  .site-nav .main-inner { max-width: 1100px; margin: auto; padding: 0 16px; display: flex; align-items: center; min-height: 58px; }
+  .site-nav .academy-tab { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; background: #f7d66f; color: #172033; font-weight: 900; font-size: 1.12rem; letter-spacing: 0.2px; padding: 10px 18px; border-radius: 10px; box-shadow: 0 0 0 2px rgba(247, 214, 111, 0.35); }
+  .site-nav .academy-tab:hover { background: #ffe38a; }
+  .site-nav .academy-tab.on { box-shadow: 0 0 0 3px #fff, 0 0 0 5px #f7d66f; }
+  .site-nav .academy-tab .crown { font-size: 1rem; }
+  .site-nav .sub-bar { background: #f0f3f8; border-bottom: 1px solid #d9dfea; }
+  .site-nav .sub-inner { max-width: 1100px; margin: auto; padding: 0 16px 0 34px; display: flex; gap: 2px; overflow-x: auto; position: relative; }
+  .site-nav .sub-inner::before { content: ""; position: absolute; left: 16px; top: 10px; bottom: 10px; width: 3px; border-radius: 2px; background: #f7d66f; }
+  .site-nav .sub-tab { color: #475467; text-decoration: none; font-size: 0.86rem; font-weight: 700; padding: 9px 12px; white-space: nowrap; border-radius: 6px 6px 0 0; border-bottom: 3px solid transparent; }
+  .site-nav .sub-tab:hover { color: #172033; background: #e4e9f2; }
+  .site-nav .sub-tab.on { color: #172033; border-bottom-color: #172033; background: #fff; }
+  .site-nav .sub-label { color: #98a2b3; font-size: 0.7rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.8px; align-self: center; padding: 0 10px 0 0; white-space: nowrap; }
+  @media (max-width: 640px) {
+    .site-nav .academy-tab { font-size: 1rem; padding: 8px 14px; }
+    .site-nav .sub-label { display: none; }
+  }
+</style>
+{% set _here = request.endpoint or '' %}
+<nav class="site-nav" aria-label="Site navigation">
+  <div class="main-bar">
+    <div class="main-inner">
+      <a href="{{ url_for('home') }}" class="academy-tab {{ 'on' if _here == 'home' }}" aria-current="{{ 'page' if _here == 'home' else 'false' }}"><span class="crown">&#9818;</span> Academy</a>
+    </div>
+  </div>
+  <div class="sub-bar">
+    <div class="sub-inner">
+      <span class="sub-label">Rooms</span>
+      <a class="sub-tab {{ 'on' if _here in ('openings_home', 'opening_page') }}" href="{{ url_for('openings_home') }}">Openings</a>
+      <a class="sub-tab {{ 'on' if _here == 'tactics_home' }}" href="{{ url_for('tactics_home') }}">Tactics</a>
+      {% if courses_enabled %}
+      <a class="sub-tab {{ 'on' if _here.startswith('courses.') }}" href="{{ url_for('courses.courses_home') }}">Courses</a>
+      {% endif %}
+      <a class="sub-tab {{ 'on' if _here.startswith('endgame.') }}" href="{{ url_for('endgame.endgame_home') }}">Endgames</a>
+      <a class="sub-tab {{ 'on' if _here.startswith('play.') }}" href="{{ url_for('play.play_home') }}">Play</a>
+      <a class="sub-tab {{ 'on' if _here == 'learning.my_learning' }}" href="{{ url_for('learning.my_learning') }}">My Progress</a>
+      <a class="sub-tab {{ 'on' if _here.startswith('account.') }}" href="{{ url_for('account.account_home') if session.get('user_id') else url_for('account.login') }}">Account</a>
+    </div>
+  </div>
+</nav>

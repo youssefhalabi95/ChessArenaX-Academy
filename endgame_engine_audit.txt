@@ -1,0 +1,1635 @@
+CHESSARENAX ENDGAME MASTERY — STOCKFISH AUDIT
+Lessons: 15 | Search: depth 18 | MultiPV scan: 3
+Finite-depth engine evaluations are estimates, not proofs. Review flags require human inspection.
+========================================================================================
+
+LESSON 1: Direct Opposition
+Module: King and Pawn Endgames | Level: Beginner
+
+  Before 1.Kd4 (White to move)
+  FEN: 8/8/4k3/8/4K3/4P3/8/8 w - - 0 1
+  Initial Stockfish candidate scan:
+    1. Kd3       eval +0.00 | PV: 1. Kd3 Ke5 2. e4 Kf6 3. Kd4 Ke6 4. e5 Ke7
+    2. Kd4       eval +0.00 | PV: 1. Kd4 Kd6 2. e4 Ke6 3. e5 Ke7 4. Kd5 Kd7
+    3. Kf4       eval +0.00 | PV: 1. Kf4 Kf6 2. e4 Ke6 3. e5 Ke7 4. Kf5 Kf7
+  Preferred move: Kd3 | paired eval: +0.00
+  Lesson move:    Kd4 | paired eval: +0.00
+  Preferred PV: 1. Kd3 Ke5 2. e4 Kd6 3. Kd4 Ke6 4. e5 Ke7 5. Ke4 Ke6
+  Lesson PV:    1. Kd4 Kd6 2. e4 Ke6 3. e5 Ke7 4. Ke4 Ke6
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 1...Kd6 (Black to move)
+  FEN: 8/8/4k3/8/3K4/4P3/8/8 b - - 1 1
+  Initial Stockfish candidate scan:
+    1. Kd6       eval +0.00 | PV: 1... Kd6 2. Ke4 Ke6 3. Kf4 Kf6 4. e4 Ke6 5. Kf3
+    2. Kd7       eval -6.23 | PV: 1... Kd7 2. Kd5 Kc7 3. Ke6 Kb6 4. e4 Kc5 5. Kf6
+    3. Kf6       eval -6.71 | PV: 1... Kf6 2. Kd5 Ke7 3. Ke5 Kf7 4. Kd6 Kg7 5. Ke6
+  Preferred move: Kd6 | paired eval: +0.00
+  Lesson move:    Kd6 | paired eval: +0.00
+  Preferred PV: 1... Kd6 2. Ke4 Ke6 3. Kf4 Kf6 4. e4 Ke6 5. e5 Ke7 6. Kf3
+  Lesson PV:    1... Kd6 2. Ke4 Ke6 3. Kf4 Kf6 4. e4 Ke6 5. e5 Ke7 6. Kf3
+  Paired-search difference: 0.00 pawns
+
+  Before 2.Ke4 (White to move)
+  FEN: 8/8/3k4/8/3K4/4P3/8/8 w - - 2 2
+  Initial Stockfish candidate scan:
+    1. Kd3       eval +0.00 | PV: 2. Kd3 Kd5 3. e4+ Kd6 4. Kd4 Ke6 5. e5 Ke7
+    2. Kc3       eval +0.00 | PV: 2. Kc3 Ke6 3. Kc4 Ke5 4. Kd3 Kd5 5. e4+ Kd6
+    3. e4        eval +0.00 | PV: 2. e4 Ke6 3. e5 Ke7 4. Kd5 Kd7 5. Ke4 Ke7
+  Preferred move: Kd3 | paired eval: +0.00
+  Lesson move:    Ke4 | paired eval: +0.00
+  Preferred PV: 2. Kd3 Ke5 3. e4 Ke6 4. Kd4 Kd6 5. e5+ Ke7 6. Kd5 Kd7
+  Lesson PV:    2. Ke4 Ke6 3. Kf4 Kf6 4. e4 Ke6 5. Kf3 Ke5 6. Ke3 Kf6
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 2...Ke6 (Black to move)
+  FEN: 8/8/3k4/8/4K3/4P3/8/8 b - - 3 2
+  Initial Stockfish candidate scan:
+    1. Ke6       eval +0.00 | PV: 2... Ke6 3. Kf4 Kf6 4. e4 Ke6 5. e5 Ke7 6. Kf5
+    2. Kc5       eval -6.73 | PV: 2... Kc5 3. Kf5 Kb4 4. Kf6 Kc3 5. e4 Kd4 6. e5
+    3. Kd7       eval -6.73 | PV: 2... Kd7 3. Kf5 Ke7 4. Ke5 Kd7 5. Kf6 Ke8 6. e4
+  Preferred move: Ke6 | paired eval: +0.00
+  Lesson move:    Ke6 | paired eval: +0.00
+  Preferred PV: 2... Ke6 3. Kf4 Kf6 4. e4 Ke6 5. e5 Kd7 6. Kf5 Ke7 7. Kg6
+  Lesson PV:    2... Ke6 3. Kf4 Kf6 4. e4 Ke6 5. e5 Kd7 6. Kf5 Ke7 7. Kg6
+  Paired-search difference: 0.00 pawns
+
+  Final FEN: 8/8/4k3/8/4K3/4P3/8/8 w - - 4 3
+  Final status: ongoing
+
+LESSON 2: Square Rule
+Module: King and Pawn Endgames | Level: Beginner
+
+  Before 1.Kd2 (White to move)
+  FEN: 8/8/2k5/8/P7/8/8/4K3 w - - 0 1
+  Initial Stockfish candidate scan:
+    1. Kd2       eval +0.27 | PV: 1. Kd2 Kb6 2. Kc2 Ka5 3. Kb3 Ka6 4. Kb4 Kb6
+    2. Kf2       eval +0.00 | PV: 1. Kf2 Kc5 2. Ke3 Kb4 3. Kd4 Ka5 4. Kc5 Kxa4
+    3. Ke2       eval +0.00 | PV: 1. Ke2 Kc5 2. Kd3 Kb4 3. Kd4 Ka5 4. Kc5 Kxa4
+  Preferred move: Kd2 | paired eval: +0.03
+  Lesson move:    Kd2 | paired eval: +0.03
+  Preferred PV: 1. Kd2 Kc5 2. Kc3 Kb6 3. Kb4 Ka6 4. a5 Ka7 5. Kb5 Kb7
+  Lesson PV:    1. Kd2 Kc5 2. Kc3 Kb6 3. Kb4 Ka6 4. a5 Ka7 5. Kb5 Kb7
+  Paired-search difference: 0.00 pawns
+
+  Before 1...Kb6 (Black to move)
+  FEN: 8/8/2k5/8/P7/8/3K4/8 b - - 1 1
+  Initial Stockfish candidate scan:
+    1. Kb6       eval +0.00 | PV: 1... Kb6 2. Kc3 Ka6 3. Kb4 Kb6
+    2. Kc5       eval +0.00 | PV: 1... Kc5 2. Kc3 Kb6 3. Kb4 Ka6 4. a5 Kb7 5. Kb3
+    3. Kb7       eval +0.00 | PV: 1... Kb7 2. Kc3 Ka6 3. Kb4 Kb6 4. a5+ Kb7 5. Kb3
+  Preferred move: Kb6 | paired eval: +0.00
+  Lesson move:    Kb6 | paired eval: +0.00
+  Preferred PV: 1... Kb6 2. Kc3 Ka6 3. Kb4 Kb6 4. a5+ Kb7 5. Kc4 Ka6 6. Kb4
+  Lesson PV:    1... Kb6 2. Kc3 Ka6 3. Kb4 Kb6 4. a5+ Kb7 5. Kc4 Ka6 6. Kb4
+  Paired-search difference: 0.00 pawns
+
+  Before 2.Kc2 (White to move)
+  FEN: 8/8/1k6/8/P7/8/3K4/8 w - - 2 2
+  Initial Stockfish candidate scan:
+    1. Kc3       eval +0.00 | PV: 2. Kc3 Ka5 3. Kb3 Kb6 4. Kb4 Ka6 5. a5 Kb7
+    2. Kc2       eval +0.00 | PV: 2. Kc2 Ka5 3. Kb3 Kb6
+    3. Ke3       eval +0.00 | PV: 2. Ke3 Ka5 3. Kd4 Kxa4 4. Kc4 Ka3 5. Kc3 Ka2
+  Preferred move: Kc3 | paired eval: +0.00
+  Lesson move:    Kc2 | paired eval: +0.00
+  Preferred PV: 2. Kc3 Ka5 3. Kb3 Kb6 4. Kb4 Ka6 5. a5 Ka7 6. Kb5 Kb7
+  Lesson PV:    2. Kc2 Ka5 3. Kb3 Kb6
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 2...Ka6 (Black to move)
+  FEN: 8/8/1k6/8/P7/8/2K5/8 b - - 3 2
+  Initial Stockfish candidate scan:
+    1. Ka5       eval +0.00 | PV: 2... Ka5 3. Kb3 Ka6 4. Kb4 Kb6 5. a5+ Ka6 6. Ka4
+    2. Ka6       eval +0.00 | PV: 2... Ka6 3. Kc3 Ka5 4. Kb3 Ka6
+    3. Ka7       eval -0.01 | PV: 2... Ka7 3. Kc3 Ka6 4. Kb3 Ka5 5. Ka3 Ka6 6. Kb4
+  Preferred move: Ka5 | paired eval: +0.00
+  Lesson move:    Ka6 | paired eval: +0.00
+  Preferred PV: 2... Ka5 3. Kb3 Ka6 4. Kb4 Kb7 5. a5 Ka6 6. Ka4 Ka7 7. Ka3
+  Lesson PV:    2... Ka6 3. Kb3 Ka7 4. Kb4 Kb7 5. a5 Ka6 6. Ka4 Ka7 7. Ka3
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 3.Kb3 (White to move)
+  FEN: 8/8/k7/8/P7/8/2K5/8 w - - 4 3
+  Initial Stockfish candidate scan:
+    1. Kb2       eval +0.00 | PV: 3. Kb2 Kb7 4. Ka3 Ka6
+    2. Kc3       eval +0.00 | PV: 3. Kc3 Kb6 4. Kc2 Ka6 5. Kb2 Kb7 6. Ka3 Ka6
+    3. Kb3       eval +0.00 | PV: 3. Kb3 Kb6 4. Kb4 Kb7 5. Kb5 Ka7 6. Ka5 Kb7
+  Preferred move: Kb2 | paired eval: +0.00
+  Lesson move:    Kb3 | paired eval: +0.00
+  Preferred PV: 3. Kb2 Kb6 4. Ka3 Ka5 5. Kb3 Ka6
+  Lesson PV:    3. Kb3 Kb6 4. Kb4 Ka6
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 3...Ka5 (Black to move)
+  FEN: 8/8/k7/8/P7/1K6/8/8 b - - 5 3
+  Initial Stockfish candidate scan:
+    1. Ka5       eval +0.00 | PV: 3... Ka5 4. Ka3 Ka6 5. Kb4 Kb6 6. a5+ Ka7 7. Ka3
+    2. Kb7       eval +0.00 | PV: 3... Kb7 4. Kb4 Kb6 5. a5+ Ka7 6. Ka3 Kb7 7. Kb3
+    3. Ka7       eval +0.00 | PV: 3... Ka7 4. a5 Ka6 5. Ka4 Ka7
+  Preferred move: Ka5 | paired eval: +0.00
+  Lesson move:    Ka5 | paired eval: +0.00
+  Preferred PV: 3... Ka5 4. Ka3 Ka6 5. Kb4 Kb6 6. Kc3 Kc5 7. Kb3 Kb6
+  Lesson PV:    3... Ka5 4. Ka3 Ka6 5. Kb4 Kb6 6. Kc3 Kc5 7. Kb3 Kb6
+  Paired-search difference: 0.00 pawns
+
+  Before 4.Ka3 (White to move)
+  FEN: 8/8/8/k7/P7/1K6/8/8 w - - 6 4
+  Initial Stockfish candidate scan:
+    1. Ka3       eval +0.00 | PV: 4. Ka3 Kb6 5. Kb3 Kb7 6. a5 Ka7 7. Ka4 Ka6
+    2. Kc3       eval +0.00 | PV: 4. Kc3 Kxa4 5. Kc4 Ka3 6. Kc5 Kb3 7. Kc6 Kc4
+    3. Kc4       eval +0.00 | PV: 4. Kc4 Kxa4 5. Kc5 Ka3 6. Kc6 Kb3 7. Kd6 Kc4
+  Preferred move: Ka3 | paired eval: +0.00
+  Lesson move:    Ka3 | paired eval: +0.00
+  Preferred PV: 4. Ka3 Kb6 5. Kb4 Ka6 6. a5 Ka7 7. Kb3 Ka6 8. Kb4
+  Lesson PV:    4. Ka3 Kb6 5. Kb4 Ka6 6. a5 Ka7 7. Kb3 Ka6 8. Kb4
+  Paired-search difference: 0.00 pawns
+
+  Before 4...Kb6 (Black to move)
+  FEN: 8/8/8/k7/P7/K7/8/8 b - - 7 4
+  Initial Stockfish candidate scan:
+    1. Kb6       eval +0.00 | PV: 4... Kb6 5. Kb4 Ka6 6. a5 Kb7 7. Ka3 Ka6 8. Ka4
+    2. Ka6       eval +0.00 | PV: 4... Ka6 5. Kb4 Kb6 6. a5+ Ka6 7. Ka4 Ka7 8. Kb3
+  Preferred move: Kb6 | paired eval: +0.00
+  Lesson move:    Kb6 | paired eval: +0.00
+  Preferred PV: 4... Kb6 5. Kb4 Ka7 6. a5 Ka6 7. Ka4 Ka7 8. Kb3 Ka8 9. Kb4
+  Lesson PV:    4... Kb6 5. Kb4 Ka7 6. a5 Ka6 7. Ka4 Ka7 8. Kb3 Ka8 9. Kb4
+  Paired-search difference: 0.00 pawns
+
+  Final FEN: 8/8/1k6/8/P7/K7/8/8 w - - 8 5
+  Final status: ongoing
+
+LESSON 3: Outside Passed Pawn
+Module: King and Pawn Endgames | Level: Intermediate
+
+  Before 1.Kf5 (White to move)
+  FEN: 8/6k1/8/P6p/5K2/8/8/8 w - - 0 1
+  Initial Stockfish candidate scan:
+    1. a6        eval +7.09 | PV: 1. a6 Kf6 2. a7 Ke6 3. Ke4 Kd6 4. a8=Q Kc5
+    2. Kf5       eval +7.00 | PV: 1. Kf5 Kf7 2. a6 Ke7 3. Ke5 Kd7 4. a7 Kc6
+    3. Kg5       eval +6.98 | PV: 1. Kg5 h4 2. a6 h3 3. a7 Kf7 4. Kf5 Ke7
+  Preferred move: a6 | paired eval: +11.20
+  Lesson move:    Kf5 | paired eval: mate in 17
+  Preferred PV: 1. a6 Kf6 2. a7 Ke6 3. a8=Q Kd6 4. Qe4 Kc5 5. Ke3 h4
+  Lesson PV:    1. Kf5 Kf7 2. a6 Ke7 3. Ke5 Kd8 4. a7 Kd7 5. a8=Q Kc7
+  Lesson move creates a forced mate.
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 1...Kf7 (Black to move)
+  FEN: 8/6k1/8/P4K1p/8/8/8/8 b - - 1 1
+  Initial Stockfish candidate scan:
+    1. Kf7       eval mated in 10 | PV: 1... Kf7 2. a6 Ke7 3. Ke5 Kd7 4. a7 Kc6 5. a8=Q+
+    2. Kf8       eval mated in 10 | PV: 1... Kf8 2. a6 Ke7 3. Ke5 Kd7 4. a7 Kc6 5. a8=Q+
+    3. Kg8       eval mated in 10 | PV: 1... Kg8 2. a6 Kf8 3. a7 Ke7 4. Ke5 Kf7 5. a8=Q
+  Preferred move: Kf7 | paired eval: mated in 10
+  Lesson move:    Kf7 | paired eval: mated in 10
+  Preferred PV: 1... Kf7 2. a6 Ke7 3. Ke5 Kd7 4. a7 Kc6 5. a8=Q+ Kc5 6. Qd5+
+  Lesson PV:    1... Kf7 2. a6 Ke7 3. Ke5 Kd7 4. a7 Kc6 5. a8=Q+ Kc5 6. Qd5+
+  Both moves remain in a forced-mate-losing position.
+
+  Before 2.a6 (White to move)
+  FEN: 8/5k2/8/P4K1p/8/8/8/8 w - - 2 2
+  Initial Stockfish candidate scan:
+    1. a6        eval mate in 10 | PV: 2. a6 Ke7 3. Ke5 Kd7 4. a7 Kc6 5. a8=Q+ Kc5
+    2. Ke5       eval +11.74 | PV: 2. Ke5 Kg6 3. a6 Kg5 4. a7 Kg4 5. a8=Q Kg3
+    3. Kf4       eval +10.33 | PV: 2. Kf4 Ke6 3. a6 Kd5 4. a7 Kc5 5. a8=Q Kb4
+  Preferred move: a6 | paired eval: mate in 10
+  Lesson move:    a6 | paired eval: mate in 10
+  Preferred PV: 2. a6 Ke7 3. Ke5 Kd7 4. a7 Kc6 5. a8=Q+ Kc5 6. Qd5+ Kb6
+  Lesson PV:    2. a6 Ke7 3. Ke5 Kd7 4. a7 Kc6 5. a8=Q+ Kc5 6. Qd5+ Kb6
+  Both moves retain a forced mate in this search.
+
+  Before 2...h4 (Black to move)
+  FEN: 8/5k2/P7/5K1p/8/8/8/8 b - - 0 2
+  Initial Stockfish candidate scan:
+    1. Ke7       eval mated in 9 | PV: 2... Ke7 3. Ke5 Kd7 4. a7 Kc6 5. a8=Q+ Kc5 6. Qd5+
+    2. h4        eval mated in 8 | PV: 2... h4 3. a7 Ke7 4. Ke5 Kf7 5. a8=Q h3 6. Qf3+
+    3. Ke8       eval mated in 8 | PV: 2... Ke8 3. Ke6 Kd8 4. a7 Kc7 5. a8=Q Kb6 6. Kd5
+  Preferred move: Ke7 | paired eval: mated in 9
+  Lesson move:    h4 | paired eval: mated in 8
+  Preferred PV: 2... Ke7 3. Ke5 Kd7 4. a7 Kc6 5. a8=Q+ Kc5 6. Qd5+ Kb4 7. Kd4
+  Lesson PV:    2... h4 3. a7 Ke7 4. Ke5 Kf7 5. a8=Q h3 6. Qf3+ Kg7 7. Ke6
+  Both moves remain in a forced-mate-losing position.
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 3.a7 (White to move)
+  FEN: 8/5k2/P7/5K2/7p/8/8/8 w - - 0 3
+  Initial Stockfish candidate scan:
+    1. a7        eval mate in 8 | PV: 3. a7 Ke7 4. Ke5 Kf7 5. a8=Q h3 6. Qf3+ Kg7
+    2. Ke5       eval mate in 8 | PV: 3. Ke5 h3 4. a7 h2 5. a8=Q h1=Q 6. Qxh1 Kg6
+    3. Kf4       eval +13.62 | PV: 3. Kf4 h3 4. a7 Kf6 5. a8=Q h2 6. Qc6+ Kf7
+  Preferred move: a7 | paired eval: mate in 8
+  Lesson move:    a7 | paired eval: mate in 8
+  Preferred PV: 3. a7 Ke7 4. Ke5 Kf7 5. a8=Q h3 6. Qf3+ Kg7 7. Ke6 Kh7
+  Lesson PV:    3. a7 Ke7 4. Ke5 Kf7 5. a8=Q h3 6. Qf3+ Kg7 7. Ke6 Kh7
+  Both moves retain a forced mate in this search.
+
+  Before 3...h3 (Black to move)
+  FEN: 8/P4k2/8/5K2/7p/8/8/8 b - - 0 3
+  Initial Stockfish candidate scan:
+    1. Ke7       eval mated in 7 | PV: 3... Ke7 4. Ke5 Kf7 5. a8=Q Kg7 6. Kf5 Kh7 7. Kf6
+    2. Ke8       eval mated in 6 | PV: 3... Ke8 4. Ke6 Kd8 5. a8=Q+ Kc7 6. Kd5 h3 7. Qa7+
+    3. Kf8       eval mated in 5 | PV: 3... Kf8 4. a8=Q+ Ke7 5. Qc6 h3 6. Qc7+ Kf8 7. Kf6
+  Preferred move: Ke7 | paired eval: mated in 7
+  Lesson move:    h3 | paired eval: mated in 5
+  Preferred PV: 3... Ke7 4. Ke5 Ke8 5. Ke6 Kd8 6. a8=Q+ Kc7 7. Kd5 h3 8. Qa7+
+  Lesson PV:    3... h3 4. a8=Q Ke7 5. Qc6 h2 6. Qc7+ Kf8 7. Kf6 h1=Q 8. Qc8#
+  Both moves remain in a forced-mate-losing position.
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 4.a8=Q (White to move)
+  FEN: 8/P4k2/8/5K2/8/7p/8/8 w - - 0 4
+  Initial Stockfish candidate scan:
+    1. a8=Q      eval mate in 5 | PV: 4. a8=Q Ke7 5. Qc6 h2 6. Qc7+ Ke8 7. Ke6 h1=Q
+    2. Ke5       eval mate in 7 | PV: 4. Ke5 h2 5. a8=Q h1=Q 6. Qxh1 Kg6 7. Qb7 Kg5
+    3. Kf4       eval +52.35 | PV: 4. Kf4 Ke6 5. a8=Q Kd6 6. Qf8+ Kc7 7. Qh6 h2
+  Preferred move: a8=Q | paired eval: mate in 5
+  Lesson move:    a8=Q | paired eval: mate in 5
+  Preferred PV: 4. a8=Q Ke7 5. Qc6 h2 6. Qc7+ Ke8 7. Ke6 h1=Q 8. Qe7#
+  Lesson PV:    4. a8=Q Ke7 5. Qc6 h2 6. Qc7+ Ke8 7. Ke6 h1=Q 8. Qe7#
+  Both moves retain a forced mate in this search.
+
+  Before 4...h2 (Black to move)
+  FEN: Q7/5k2/8/5K2/8/7p/8/8 b - - 0 4
+  Initial Stockfish candidate scan:
+    1. Ke7       eval mated in 4 | PV: 4... Ke7 5. Qc6 Kf7 6. Qb7+ Kf8 7. Kf6 h2 8. Qf7#
+    2. h2        eval mated in 3 | PV: 4... h2 5. Qb7+ Kg8 6. Kf6 h1=Q 7. Qg7#
+    3. Kg7       eval mated in 3 | PV: 4... Kg7 5. Qa7+ Kh6 6. Qf7 h2 7. Qg6#
+  Preferred move: Ke7 | paired eval: mated in 4
+  Lesson move:    h2 | paired eval: mated in 3
+  Preferred PV: 4... Ke7 5. Qc6 Kf7 6. Qb7+ Kf8 7. Kf6 h2 8. Qf7#
+  Lesson PV:    4... h2 5. Qb7+ Kg8 6. Kf6 h1=Q 7. Qg7#
+  Both moves remain in a forced-mate-losing position.
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Final FEN: Q7/5k2/8/5K2/8/8/7p/8 w - - 0 5
+  Final status: ongoing
+
+LESSON 4: Shouldering
+Module: King and Pawn Endgames | Level: Advanced
+
+  Before 1.Ke6 (White to move)
+  FEN: 4k3/8/1p6/5K2/8/8/2P5/8 w - - 0 1
+  Initial Stockfish candidate scan:
+    1. Ke6       eval +6.27 | PV: 1. Ke6 b5 2. Kd5 b4 3. Kc4 b3 4. Kxb3 Kf8
+    2. Ke5       eval +0.00 | PV: 1. Ke5 Kd7 2. Kd5 Kc7 3. Kc4 Kd7 4. Kb5 Kc7
+    3. Ke4       eval +0.00 | PV: 1. Ke4 Kd7 2. Kd5 Kc7 3. Kc4 Kd7 4. Kb5 Kc7
+  Preferred move: Ke6 | paired eval: +6.29
+  Lesson move:    Ke6 | paired eval: +6.29
+  Preferred PV: 1. Ke6 b5 2. Kd5 b4 3. Kc4 b3 4. Kxb3 Kf8 5. Kc4 Ke8
+  Lesson PV:    1. Ke6 b5 2. Kd5 b4 3. Kc4 b3 4. Kxb3 Kf8 5. Kc4 Ke8
+  Paired-search difference: 0.00 pawns
+
+  Before 1...Kf8 (Black to move)
+  FEN: 4k3/8/1p2K3/8/8/8/2P5/8 b - - 1 1
+  Initial Stockfish candidate scan:
+    1. b5        eval -58.27 | PV: 1... b5 2. Kd5 b4 3. Kc4 b3 4. Kxb3 Kd7 5. Kb4
+    2. Kf8       eval -58.29 | PV: 1... Kf8 2. Kd6 b5 3. Kc5 b4 4. Kxb4 Ke7 5. Kc4
+    3. Kd8       eval -58.29 | PV: 1... Kd8 2. Kd6 Ke8 3. Kc6 Kf7 4. Kxb6 Ke6 5. c4
+  Preferred move: b5 | paired eval: -67.59
+  Lesson move:    Kf8 | paired eval: -67.60
+  Preferred PV: 1... b5 2. Kd5 b4 3. Kc4 b3 4. Kxb3 Kd7 5. Kb4 Kc6 6. Kc4
+  Lesson PV:    1... Kf8 2. Kd6 Ke8 3. Kc6 b5 4. Kxb5 Kd8 5. Kb6 Kc8 6. c3
+  Paired-search difference: 0.01 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 2.c4 (White to move)
+  FEN: 5k2/8/1p2K3/8/8/8/2P5/8 w - - 2 2
+  Initial Stockfish candidate scan:
+    1. Kd5       eval +56.01 | PV: 2. Kd5 Ke7 3. Kc6 b5 4. Kxb5 Ke6 5. c4 Kd6
+    2. Kd7       eval +56.00 | PV: 2. Kd7 b5 3. Kd6 b4 4. Kc5 Ke7 5. Kxb4 Kf7
+    3. Kd6       eval +55.99 | PV: 2. Kd6 b5 3. Kc5 b4 4. Kxb4 Kf7 5. Kb5 Ke6
+  Preferred move: Kd5 | paired eval: +53.57
+  Lesson move:    c4 | paired eval: +53.57
+  Preferred PV: 2. Kd5 Ke7 3. Kc6 b5 4. Kxb5 Ke6 5. Kc6 Kf6 6. c4 Ke7
+  Lesson PV:    2. c4 Kg7 3. Kd7 Kf6 4. Kc7 Kf5 5. Kb7 Kf4 6. Kxb6 Ke4
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 2...Ke8 (Black to move)
+  FEN: 5k2/8/1p2K3/8/2P5/8/8/8 b - - 0 2
+  Initial Stockfish candidate scan:
+    1. Ke8       eval -37.93 | PV: 2... Ke8 3. Kd6 Kd8 4. Kc6 Kc8 5. Kxb6 Kd7 6. c5
+    2. Kg8       eval -38.76 | PV: 2... Kg8 3. Kd6 Kg7 4. Kc6 Kf7 5. Kxb6 Ke7 6. c5
+    3. Kg7       eval -39.82 | PV: 2... Kg7 3. Kd7 Kf6 4. Kc6 Ke6 5. Kxb6 Kf5 6. c5
+  Preferred move: Ke8 | paired eval: -67.26
+  Lesson move:    Ke8 | paired eval: -67.26
+  Preferred PV: 2... Ke8 3. Kd6 Kf7 4. Kd7 Kf8 5. Kc6 Ke7 6. Kxb6 Kf6 7. c5
+  Lesson PV:    2... Ke8 3. Kd6 Kf7 4. Kd7 Kf8 5. Kc6 Ke7 6. Kxb6 Kf6 7. c5
+  Paired-search difference: 0.00 pawns
+
+  Before 3.Kd6 (White to move)
+  FEN: 4k3/8/1p2K3/8/2P5/8/8/8 w - - 1 3
+  Initial Stockfish candidate scan:
+    1. Kd6       eval +57.81 | PV: 3. Kd6 Kf8 4. Kc7 b5 5. cxb5 Ke7 6. b6 Ke6
+    2. Kd5       eval +0.00 | PV: 3. Kd5 Kd7 4. c5 bxc5 5. Kxc5 Ke6 6. Kb6 Kd6
+    3. Ke5       eval +0.00 | PV: 3. Ke5 Kd7 4. Kf4 Kc6 5. Ke3 Kd7
+  Preferred move: Kd6 | paired eval: +67.64
+  Lesson move:    Kd6 | paired eval: +67.64
+  Preferred PV: 3. Kd6 Kf7 4. Kc6 Ke7 5. Kxb6 Kd7 6. c5 Kc8 7. Kc6 Kd8
+  Lesson PV:    3. Kd6 Kf7 4. Kc6 Ke7 5. Kxb6 Kd7 6. c5 Kc8 7. Kc6 Kd8
+  Paired-search difference: 0.00 pawns
+
+  Before 3...Kf7 (Black to move)
+  FEN: 4k3/8/1p1K4/8/2P5/8/8/8 b - - 2 3
+  Initial Stockfish candidate scan:
+    1. Kf8       eval -68.12 | PV: 3... Kf8 4. Kd7 Kf7 5. Kc7 Ke7 6. Kxb6 Kf6 7. Kc7
+    2. Kf7       eval -68.20 | PV: 3... Kf7 4. Kc7 Ke7 5. Kxb6 Kf6 6. Kc7 Ke6 7. c5
+    3. Kd8       eval -68.25 | PV: 3... Kd8 4. Kc6 Ke8 5. Kb7 Ke7 6. Kxb6 Kf7 7. Kc7
+  Preferred move: Kf8 | paired eval: -68.34
+  Lesson move:    Kf7 | paired eval: -68.32
+  Preferred PV: 3... Kf8 4. Kc6 b5 5. cxb5 Kf7 6. Kd7 Kg6 7. b6 Kh5 8. Kc6
+  Lesson PV:    3... Kf7 4. Kc6 Ke6 5. Kxb6 Kd7 6. c5 Kc8 7. Kc6 Kd8 8. Kb7
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 4.Kc6 (White to move)
+  FEN: 8/5k2/1p1K4/8/2P5/8/8/8 w - - 3 4
+  Initial Stockfish candidate scan:
+    1. Kc6       eval +69.65 | PV: 4. Kc6 Ke7 5. Kb7 b5 6. cxb5 Kd7 7. b6 Kd6
+    2. Kd7       eval +69.65 | PV: 4. Kd7 Kf8 5. Kd6 Kf7 6. Kc7 Ke7 7. Kb7 b5
+    3. Kc7       eval +69.65 | PV: 4. Kc7 Ke7 5. Kb7 b5 6. cxb5 Kd7 7. b6 Kd6
+  Preferred move: Kc6 | paired eval: +69.72
+  Lesson move:    Kc6 | paired eval: +69.72
+  Preferred PV: 4. Kc6 Ke8 5. Kxb6 Kd7 6. c5 Kc8 7. Kc6 Kd8 8. Kb7 Kd7
+  Lesson PV:    4. Kc6 Ke8 5. Kxb6 Kd7 6. c5 Kc8 7. Kc6 Kd8 8. Kb7 Kd7
+  Paired-search difference: 0.00 pawns
+
+  Before 4...Ke6 (Black to move)
+  FEN: 8/5k2/1pK5/8/2P5/8/8/8 b - - 4 4
+  Initial Stockfish candidate scan:
+    1. Ke6       eval -67.62 | PV: 4... Ke6 5. Kxb6 Kd7 6. c5 Kc8 7. Kc6 Kd8 8. Kb7
+    2. Kg6       eval -67.62 | PV: 4... Kg6 5. Kxb6 Kf5 6. Kb5 Kf4 7. c5 Kf3 8. c6
+    3. Kf6       eval -67.65 | PV: 4... Kf6 5. Kb5 Ke6 6. Kxb6 Kd7 7. c5 Kc8 8. Kc6
+  Preferred move: Ke6 | paired eval: -68.83
+  Lesson move:    Ke6 | paired eval: -68.83
+  Preferred PV: 4... Ke6 5. Kxb6 Kd7 6. c5 Kc8 7. Kc6 Kb8 8. Kd7 Kb7 9. c6+
+  Lesson PV:    4... Ke6 5. Kxb6 Kd7 6. c5 Kc8 7. Kc6 Kb8 8. Kd7 Kb7 9. c6+
+  Paired-search difference: 0.00 pawns
+
+  Before 5.Kxb6 (White to move)
+  FEN: 8/8/1pK1k3/8/2P5/8/8/8 w - - 5 5
+  Initial Stockfish candidate scan:
+    1. Kb5       eval +69.13 | PV: 5. Kb5 Ke5 6. Kxb6 Kf5 7. c5 Ke6 8. c6 Kd5
+    2. Kxb6      eval +69.04 | PV: 5. Kxb6 Kf5 6. c5 Ke6 7. c6 Kf5 8. Kb5 Ke5
+    3. Kc7       eval +68.95 | PV: 5. Kc7 Ke5 6. Kxb6 Kf5 7. c5 Ke6 8. c6 Kf5
+  Preferred move: Kb5 | paired eval: +69.19
+  Lesson move:    Kxb6 | paired eval: +69.19
+  Preferred PV: 5. Kb5 Ke5 6. Kxb6 Kd4 7. c5 Ke5 8. c6 Kf5 9. c7 Kg4
+  Lesson PV:    5. Kxb6 Kf5 6. c5 Ke4 7. c6 Ke5 8. c7 Kf4 9. Kc6 Kg4
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 5...Kf5 (Black to move)
+  FEN: 8/8/1K2k3/8/2P5/8/8/8 b - - 0 5
+  Initial Stockfish candidate scan:
+    1. Kf5       eval -67.96 | PV: 5... Kf5 6. Kc7 Ke6 7. c5 Kf5 8. c6 Ke6 9. Kb6
+    2. Ke5       eval -68.29 | PV: 5... Ke5 6. Kc6 Ke4 7. c5 Kd4 8. Kb6 Ke5 9. c6
+    3. Kf7       eval -68.34 | PV: 5... Kf7 6. Ka7 Ke8 7. c5 Kd7 8. Kb7 Ke6 9. c6
+  Preferred move: Kf5 | paired eval: -62.05
+  Lesson move:    Kf5 | paired eval: -62.05
+  Preferred PV: 5... Kf5 6. Kb5 Ke6 7. c5 Ke5 8. c6 Kd4 9. Kb6 Ke3 10. c7
+  Lesson PV:    5... Kf5 6. Kb5 Ke6 7. c5 Ke5 8. c6 Kd4 9. Kb6 Ke3 10. c7
+  Paired-search difference: 0.00 pawns
+
+  Before 6.c5 (White to move)
+  FEN: 8/8/1K6/5k2/2P5/8/8/8 w - - 1 6
+  Initial Stockfish candidate scan:
+    1. Kc7       eval +65.56 | PV: 6. Kc7 Ke6 7. Kb7 Kf6 8. c5 Ke5 9. c6 Ke4
+    2. Kb7       eval +64.98 | PV: 6. Kb7 Ke4 7. c5 Kd4 8. c6 Kd3 9. c7 Ke3
+    3. c5        eval +64.79 | PV: 6. c5 Ke4 7. Kc6 Kd4 8. Kd6 Ke4 9. c6 Kd3
+  Preferred move: Kc7 | paired eval: +73.17
+  Lesson move:    c5 | paired eval: +73.17
+  Preferred PV: 6. Kc7 Ke5 7. c5 Kd5 8. c6 Kc4 9. Kb6 Kd4 10. Kb5 Ke3
+  Lesson PV:    6. c5 Ke4 7. Kb7 Kd4 8. c6 Ke4 9. c7 Ke3 10. c8=Q Kd2
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 6...Ke4 (Black to move)
+  FEN: 8/8/1K6/2P2k2/8/8/8/8 b - - 0 6
+  Initial Stockfish candidate scan:
+    1. Ke6       eval -84.64 | PV: 6... Ke6 7. c6 Kd5 8. c7 Kc4 9. c8=Q+ Kd4 10. Qg4+
+    2. Kf6       eval -84.68 | PV: 6... Kf6 7. c6 Ke7 8. c7 Kd7 9. Kb7 Kd6 10. c8=Q
+    3. Ke4       eval -84.77 | PV: 6... Ke4 7. Kb7 Kd4 8. c6 Ke5 9. c7 Kf4 10. Kb6
+  Preferred move: Ke6 | paired eval: -85.15
+  Lesson move:    Ke4 | paired eval: -85.21
+  Preferred PV: 6... Ke6 7. c6 Kd5 8. Kb7 Ke4 9. c7 Kf3 10. Kc6 Ke4 11. Kb6
+  Lesson PV:    6... Ke4 7. Kb7 Kd5 8. c6 Ke4 9. c7 Ke5 10. Kc6 Kd4 11. c8=Q
+  Paired-search difference: 0.06 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Final FEN: 8/8/1K6/2P5/4k3/8/8/8 w - - 1 7
+  Final status: ongoing
+
+LESSON 5: Protected Passed Pawn
+Module: King and Pawn Endgames | Level: Intermediate
+
+  Before 1.c7 (White to move)
+  FEN: 8/4k3/2P5/1P6/8/4K3/8/8 w - - 0 1
+  Initial Stockfish candidate scan:
+    1. Kd4       eval mate in 11 | PV: 1. Kd4 Kd6 2. Kc4 Kc7 3. Kc5 Kc8 4. b6 Kd8
+    2. Ke4       eval mate in 11 | PV: 1. Ke4 Ke6 2. b6 Kd6 3. b7 Kxc6 4. b8=Q Kc5
+    3. Kd3       eval mate in 12 | PV: 1. Kd3 Ke6 2. Ke4 Kd6 3. Kd4 Kc7 4. Kc5 Kc8
+  Preferred move: Kd4 | paired eval: mate in 11
+  Lesson move:    c7 | paired eval: +35.57
+  Preferred PV: 1. Kd4 Kd6 2. Kc4 Kc7 3. Kc5 Kc8 4. b6 Kd8 5. b7 Kc7
+  Lesson PV:    1. c7 Kd7 2. b6 Kc8 3. Kd4 Kd7 4. Kd5 Kc8 5. Kc5 Kb7
+  Preferred move shows forced mate; lesson move does not preserve it.
+  REVIEW FLAG: Inspect forced-mate implications and the full line.
+
+  Before 1...Kd7 (Black to move)
+  FEN: 8/2P1k3/8/1P6/8/4K3/8/8 b - - 0 1
+  Initial Stockfish candidate scan:
+    1. Kd7       eval mated in 16 | PV: 1... Kd7 2. b6 Kc8 3. Kd4 Kd7 4. Kc5 Kc8 5. Kd6
+    2. Ke6       eval mated in 7 | PV: 1... Ke6 2. c8=Q+ Kd5 3. b6 Ke5 4. b7 Kd5 5. Qg8+
+    3. Kd6       eval mated in 7 | PV: 1... Kd6 2. c8=Q Kd5 3. b6 Ke5 4. b7 Kd5 5. Qg8+
+  Preferred move: Kd7 | paired eval: mated in 14
+  Lesson move:    Kd7 | paired eval: mated in 14
+  Preferred PV: 1... Kd7 2. b6 Kc8 3. Kd4 Kd7 4. Ke4 Kc8 5. Kd5 Kd7 6. c8=Q+
+  Lesson PV:    1... Kd7 2. b6 Kc8 3. Kd4 Kd7 4. Ke4 Kc8 5. Kd5 Kd7 6. c8=Q+
+  Both moves remain in a forced-mate-losing position.
+
+  Before 2.b6 (White to move)
+  FEN: 8/2Pk4/8/1P6/8/4K3/8/8 w - - 1 2
+  Initial Stockfish candidate scan:
+    1. b6        eval mate in 15 | PV: 2. b6 Kc8 3. Kd4 Kd7 4. Kc4 Kc8 5. Kc5 Kb7
+    2. Kd4       eval +0.00 | PV: 2. Kd4 Kxc7 3. Kc5 Kb7 4. b6 Kb8 5. Kd5 Kb7
+    3. c8=Q+     eval +0.00 | PV: 2. c8=Q+ Kxc8 3. Kd4 Kb7 4. Kc5 Kc7 5. Kd5 Kb6
+  Preferred move: b6 | paired eval: mate in 15
+  Lesson move:    b6 | paired eval: mate in 15
+  Preferred PV: 2. b6 Kc8 3. Kd4 Kd7 4. Kc4 Kc8 5. Kc5 Kb7 6. Kb5 Kc8
+  Lesson PV:    2. b6 Kc8 3. Kd4 Kd7 4. Kc4 Kc8 5. Kc5 Kb7 6. Kb5 Kc8
+  Both moves retain a forced mate in this search.
+
+  Final FEN: 8/2Pk4/1P6/8/8/4K3/8/8 b - - 0 2
+  Final status: ongoing
+
+LESSON 6: Pawn Breakthrough
+Module: King and Pawn Endgames | Level: Advanced
+
+  Before 1.d6+ (White to move)
+  FEN: 8/2K1k3/ppp5/1PPP4/8/8/8/8 w - - 0 1
+  Initial Stockfish candidate scan:
+    1. d6+       eval +11.68 | PV: 1. d6+ Ke6 2. cxb6 Kf5 3. bxa6 c5 4. b7 c4
+    2. cxb6      eval +11.31 | PV: 1. cxb6 Kf6 2. d6 Kf5 3. b7 Ke4 4. bxa6 Kd3
+    3. bxc6      eval +10.39 | PV: 1. bxc6 a5 2. d6+ Ke6 3. d7 a4 4. d8=Q a3
+  Preferred move: d6+ | paired eval: +11.81
+  Lesson move:    d6+ | paired eval: +11.81
+  Preferred PV: 1. d6+ Kf6 2. cxb6 c5 3. d7 a5 4. d8=Q+ Ke6
+  Lesson PV:    1. d6+ Kf6 2. cxb6 c5 3. d7 a5 4. d8=Q+ Ke6
+  Paired-search difference: 0.00 pawns
+
+  Before 1...Ke6 (Black to move)
+  FEN: 8/2K1k3/pppP4/1PP5/8/8/8/8 b - - 0 1
+  Initial Stockfish candidate scan:
+    1. Ke6       eval -13.76 | PV: 1... Ke6 2. cxb6 a5 3. b7 a4 4. b8=Q a3 5. d7
+    2. Kf6       eval -15.41 | PV: 1... Kf6 2. cxb6 c5 3. d7 c4 4. b7 Kf5 5. bxa6
+    3. Kf7       eval -18.55 | PV: 1... Kf7 2. cxb6 c5 3. b7 c4 4. bxa6 Kg6 5. b8=Q
+  Preferred move: Ke6 | paired eval: -19.54
+  Lesson move:    Ke6 | paired eval: -19.54
+  Preferred PV: 1... Ke6 2. cxb6 axb5 3. b7 b4 4. b8=Q b3 5. Kxc6 b2 6. Qxb2
+  Lesson PV:    1... Ke6 2. cxb6 axb5 3. b7 b4 4. b8=Q b3 5. Kxc6 b2 6. Qxb2
+  Paired-search difference: 0.00 pawns
+
+  Before 2.bxa6 (White to move)
+  FEN: 8/2K5/pppPk3/1PP5/8/8/8/8 w - - 1 2
+  Initial Stockfish candidate scan:
+    1. cxb6      eval +21.63 | PV: 2. cxb6 axb5 3. d7 Kf7 4. d8=Q Kg6 5. Qg8+ Kh6
+    2. bxa6      eval +19.20 | PV: 2. bxa6 bxc5 3. a7 Kd5 4. d7 Ke4 5. a8=Q Kf4
+    3. d7        eval +18.89 | PV: 2. d7 bxc5 3. bxc6 c4 4. d8=Q c3 5. Qd4 c2
+  Preferred move: cxb6 | paired eval: +19.88
+  Lesson move:    bxa6 | paired eval: +17.56
+  Preferred PV: 2. cxb6 axb5 3. b7 Kd5 4. d7 Ke4 5. b8=Q Kf4 6. Kxc6+ Kg4
+  Lesson PV:    2. bxa6 Ke5 3. d7 Kf4 4. cxb6 Kg4 5. b7 Kh5 6. d8=Q Kg4
+  Paired-search difference: 2.32 pawns
+  REVIEW FLAG: Lesson move trails by at least 2.00 pawns in paired search.
+
+  Before 2...Kd5 (Black to move)
+  FEN: 8/2K5/PppPk3/2P5/8/8/8/8 b - - 0 2
+  Initial Stockfish candidate scan:
+    1. Kd5       eval mated in 10 | PV: 2... Kd5 3. cxb6 Ke4 4. d7 Kd4 5. d8=Q+ Ke4 6. b7
+    2. Kf5       eval mated in 9 | PV: 2... Kf5 3. a7 bxc5 4. a8=Q c4 5. Qxc6 c3 6. d7
+    3. bxc5      eval mated in 9 | PV: 2... bxc5 3. d7 c4 4. a7 Kf5 5. a8=Q c3 6. Qxc6
+  Preferred move: Kd5 | paired eval: mated in 8
+  Lesson move:    Kd5 | paired eval: mated in 8
+  Preferred PV: 2... Kd5 3. a7 Kxc5 4. d7 Kd4 5. d8=Q+ Ke3 6. a8=Q Kf4 7. Qxc6
+  Lesson PV:    2... Kd5 3. a7 Kxc5 4. d7 Kd4 5. d8=Q+ Ke3 6. a8=Q Kf4 7. Qxc6
+  Both moves remain in a forced-mate-losing position.
+
+  Before 3.cxb6 (White to move)
+  FEN: 8/2K5/PppP4/2Pk4/8/8/8/8 w - - 1 3
+  Initial Stockfish candidate scan:
+    1. a7        eval mate in 8 | PV: 3. a7 Kxc5 4. d7 Kd4 5. d8=Q+ Ke3 6. a8=Q Kf4
+    2. d7        eval mate in 8 | PV: 3. d7 Kd4 4. a7 bxc5 5. a8=Q c4 6. d8=Q+ Ke3
+    3. cxb6      eval mate in 9 | PV: 3. cxb6 Ke4 4. d7 Kd4 5. b7 Ke5 6. b8=Q Kf5
+  Preferred move: a7 | paired eval: mate in 8
+  Lesson move:    cxb6 | paired eval: mate in 9
+  Preferred PV: 3. a7 Kxc5 4. d7 Kd4 5. d8=Q+ Ke3 6. a8=Q Kf4 7. Qxc6 Kg3
+  Lesson PV:    3. cxb6 Ke4 4. d7 Kd4 5. b7 Ke5 6. b8=Q Kf5 7. Qg8 c5
+  Both retain mate; lesson move is slower (mate in 9 vs 8).
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 3...c5 (Black to move)
+  FEN: 8/2K5/PPpP4/3k4/8/8/8/8 b - - 0 3
+  Initial Stockfish candidate scan:
+    1. Kd4       eval mated in 8 | PV: 3... Kd4 4. d7 Kd3 5. b7 c5 6. d8=Q+ Ke2 7. b8=Q
+    2. Kc4       eval mated in 8 | PV: 3... Kc4 4. b7 Kb5 5. b8=Q+ Kc4 6. d7 Kd4 7. d8=Q+
+    3. Ke4       eval mated in 8 | PV: 3... Ke4 4. d7 Kd4 5. b7 Ke5 6. b8=Q Kf5 7. Qg8
+  Preferred move: Kd4 | paired eval: mated in 8
+  Lesson move:    c5 | paired eval: mated in 7
+  Preferred PV: 3... Kd4 4. d7 Kd3 5. b7 c5 6. d8=Q+ Ke2 7. b8=Q c4 8. Qa8
+  Lesson PV:    3... c5 4. d7 Kd4 5. a7 Kc4 6. d8=Q Kb5 7. a8=Q Kb4 8. Qd2+
+  Both moves remain in a forced-mate-losing position.
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 4.d7 (White to move)
+  FEN: 8/2K5/PP1P4/2pk4/8/8/8/8 w - - 0 4
+  Initial Stockfish candidate scan:
+    1. d7        eval mate in 7 | PV: 4. d7 Kd4 5. a7 Kc4 6. d8=Q Kb5 7. a8=Q Kb4
+    2. a7        eval mate in 7 | PV: 4. a7 Kc4 5. d7 Kb4 6. a8=Q Kb3 7. d8=Q c4
+    3. b7        eval mate in 8 | PV: 4. b7 c4 5. d7 c3 6. b8=Q Ke4 7. Qb1+ c2
+  Preferred move: d7 | paired eval: mate in 7
+  Lesson move:    d7 | paired eval: mate in 7
+  Preferred PV: 4. d7 Kd4 5. a7 Kc4 6. d8=Q Kb5 7. a8=Q Kb4 8. Qd2+ Kb5
+  Lesson PV:    4. d7 Kd4 5. a7 Kc4 6. d8=Q Kb5 7. a8=Q Kb4 8. Qd2+ Kb5
+  Both moves retain a forced mate in this search.
+
+  Before 4...Ke4 (Black to move)
+  FEN: 8/2KP4/PP6/2pk4/8/8/8/8 b - - 0 4
+  Initial Stockfish candidate scan:
+    1. c4        eval mated in 6 | PV: 4... c4 5. a7 Ke4 6. a8=Q+ Kd3 7. d8=Q+ Ke3 8. Qg2
+    2. Kc4       eval mated in 6 | PV: 4... Kc4 5. a7 Kb4 6. a8=Q Kb3 7. d8=Q c4 8. Qd2
+    3. Kd4       eval mated in 6 | PV: 4... Kd4 5. a7 Kc4 6. d8=Q Kb5 7. a8=Q Kb4 8. Qd2+
+  Preferred move: c4 | paired eval: mated in 6
+  Lesson move:    Ke4 | paired eval: mated in 6
+  Preferred PV: 4... c4 5. a7 Ke4 6. a8=Q+ Kd3 7. d8=Q+ Ke3 8. Qg2 c3 9. Qdd5
+  Lesson PV:    4... Ke4 5. a7 Kd5 6. d8=Q+ Ke4 7. a8=Q+ Kf5 8. Qf3+ Kg6 9. Qg4+
+  Both moves remain in a forced-mate-losing position.
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Final FEN: 8/2KP4/PP6/2p5/4k3/8/8/8 w - - 1 5
+  Final status: ongoing
+
+LESSON 7: Rook Behind Passer
+Module: Rook Endgames | Level: Intermediate
+
+  Before 1.a6 (White to move)
+  FEN: 7r/4k3/8/P7/8/8/8/R5K1 w - - 0 1
+  Initial Stockfish candidate scan:
+    1. Kf2       eval +0.00 | PV: 1. Kf2 Kd7 2. Ke3 Kc7 3. a6 Ra8 4. a7 Kb7
+    2. a6        eval +0.00 | PV: 1. a6 Kd7 2. a7 Ra8 3. Ra6 Kc7 4. Re6 Kb7
+    3. Kg2       eval +0.00 | PV: 1. Kg2 Rf8 2. a6 Kd7 3. a7 Ra8 4. Kf2 Kc7
+  Preferred move: Kf2 | paired eval: +0.00
+  Lesson move:    a6 | paired eval: +0.00
+  Preferred PV: 1. Kf2 Kd6 2. a6 Kc7 3. a7 Ra8 4. Ke3 Kb7 5. Ra3 Re8+
+  Lesson PV:    1. a6 Ra8 2. Kf2 Kd6 3. a7 Kc7 4. Ra2 Kb7 5. Rb2+ Kc6
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 1...Kd6 (Black to move)
+  FEN: 7r/4k3/P7/8/8/8/8/R5K1 b - - 0 1
+  Initial Stockfish candidate scan:
+    1. Kd6       eval +0.00 | PV: 1... Kd6 2. a7 Ra8 3. Kf2 Kc7 4. Ke3 Kb7 5. Rb1+
+    2. Kd7       eval +0.00 | PV: 1... Kd7 2. Kf2 Kc7 3. a7 Ra8 4. Ke3 Kb6 5. Kd4
+    3. Ra8       eval +0.00 | PV: 1... Ra8 2. Kf2 Kd6 3. Ke3 Kc7 4. a7 Kb7 5. Rb1+
+  Preferred move: Kd6 | paired eval: +0.00
+  Lesson move:    Kd6 | paired eval: +0.00
+  Preferred PV: 1... Kd6 2. a7 Ra8 3. Kf2 Kc7 4. Ke3 Kb7 5. Kd4 Rd8+ 6. Kc4
+  Lesson PV:    1... Kd6 2. a7 Ra8 3. Kf2 Kc7 4. Ke3 Kb7 5. Kd4 Rd8+ 6. Kc4
+  Paired-search difference: 0.00 pawns
+
+  Before 2.Kf2 (White to move)
+  FEN: 7r/8/P2k4/8/8/8/8/R5K1 w - - 1 2
+  Initial Stockfish candidate scan:
+    1. a7        eval +0.00 | PV: 2. a7 Ra8 3. Ra6+ Kc5 4. Kf2 Kb5 5. Ra3 Kb6
+    2. Ra4       eval +0.00 | PV: 2. Ra4 Ra8 3. a7 Kc6 4. Ra2 Kb7 5. Rg2 Re8
+    3. Kf2       eval +0.00 | PV: 2. Kf2 Kc7 3. a7 Ra8 4. Ke3 Kb7 5. Rb1+ Kc6
+  Preferred move: a7 | paired eval: +0.00
+  Lesson move:    Kf2 | paired eval: +0.00
+  Preferred PV: 2. a7 Ra8 3. Ra6+ Kc5 4. Kf2 Kb5 5. Ra1 Kb6 6. Ke3 Kb7
+  Lesson PV:    2. Kf2 Ra8 3. a7 Kc6 4. Ke3 Kb7 5. Rb1+ Kc6
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 2...Kc5 (Black to move)
+  FEN: 7r/8/P2k4/8/8/8/5K2/R7 b - - 2 2
+  Initial Stockfish candidate scan:
+    1. Ra8       eval +0.00 | PV: 2... Ra8 3. a7 Kc7 4. Ke3 Kb7 5. Kd4 Rd8+ 6. Ke3
+    2. Kc7       eval +0.00 | PV: 2... Kc7 3. a7 Ra8 4. Ke3 Kb7 5. Rb1+ Kc7
+    3. Kc6       eval +0.00 | PV: 2... Kc6 3. Ke3 Kc7 4. a7 Ra8 5. Ra6 Kb7 6. Ra3
+  Preferred move: Ra8 | paired eval: +0.00
+  Lesson move:    Kc5 | paired eval: +0.00
+  Preferred PV: 2... Ra8 3. a7 Kc7 4. Ke3 Kb6 5. Ke4 Kb7 6. Rb1+ Kc6 7. Rc1+
+  Lesson PV:    2... Kc5 3. a7 Ra8 4. Ke3 Kb6 5. Ke4 Kb7 6. Rb1+ Kc6 7. Ra1
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 3.Ke3 (White to move)
+  FEN: 7r/8/P7/2k5/8/8/5K2/R7 w - - 3 3
+  Initial Stockfish candidate scan:
+    1. a7        eval +0.00 | PV: 3. a7 Ra8 4. Ke3 Kb6 5. Ra2 Kb7 6. Rb2+ Kc6
+    2. Ke2       eval +0.00 | PV: 3. Ke2 Ra8 4. a7 Kb6 5. Kf2 Kb7 6. Rb1+ Kc6
+    3. Ke3       eval +0.00 | PV: 3. Ke3 Ra8 4. a7 Kb6 5. Ra2 Kb7 6. Rb2+ Kc6
+  Preferred move: a7 | paired eval: +0.01
+  Lesson move:    Ke3 | paired eval: +0.04
+  Preferred PV: 3. a7 Ra8 4. Ke3 Kb6 5. Kd4 Kb7 6. Ke5 Re8+ 7. Kd6 Ka8
+  Lesson PV:    3. Ke3 Ra8 4. a7 Kb6 5. Kd4 Kb7 6. Ke5 Re8+ 7. Kd6 Ka8
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 3...Ra8 (Black to move)
+  FEN: 7r/8/P7/2k5/8/4K3/8/R7 b - - 4 3
+  Initial Stockfish candidate scan:
+    1. Ra8       eval +0.00 | PV: 3... Ra8 4. a7 Kb6 5. Kf4 Kb7 6. Ke5 Re8+ 7. Kd6
+    2. Kb6       eval +0.00 | PV: 3... Kb6 4. a7 Ra8 5. Kf4 Kb7 6. Rb1+ Kc6 7. Ra1
+    3. Kc6       eval +0.00 | PV: 3... Kc6 4. a7 Ra8 5. Kf4 Kb7 6. Rb1+ Kc6 7. Ra1
+  Preferred move: Ra8 | paired eval: +0.00
+  Lesson move:    Ra8 | paired eval: +0.00
+  Preferred PV: 3... Ra8 4. a7 Kb6 5. Kf4 Kb7 6. Rb1+ Kc6 7. Rc1+ Kb7
+  Lesson PV:    3... Ra8 4. a7 Kb6 5. Kf4 Kb7 6. Rb1+ Kc6 7. Rc1+ Kb7
+  Paired-search difference: 0.00 pawns
+
+  Before 4.a7 (White to move)
+  FEN: r7/8/P7/2k5/8/4K3/8/R7 w - - 5 4
+  Initial Stockfish candidate scan:
+    1. a7        eval +0.00 | PV: 4. a7 Kc6 5. Kd4 Kb7 6. Ke5 Re8+ 7. Kd6 Ka8
+    2. Ke4       eval +0.00 | PV: 4. Ke4 Kb6 5. a7 Kb7 6. Ke5 Re8+ 7. Kd6 Ka8
+    3. Kf4       eval +0.00 | PV: 4. Kf4 Kb6 5. a7 Kb7 6. Ke5 Re8+ 7. Kd6 Ka8
+  Preferred move: a7 | paired eval: +0.00
+  Lesson move:    a7 | paired eval: +0.00
+  Preferred PV: 4. a7 Kc6 5. Rc1+ Kb7 6. Rb1+ Kc6 7. Rc1+
+  Lesson PV:    4. a7 Kc6 5. Rc1+ Kb7 6. Rb1+ Kc6 7. Rc1+
+  Paired-search difference: 0.00 pawns
+
+  Before 4...Kb6 (Black to move)
+  FEN: r7/P7/8/2k5/8/4K3/8/R7 b - - 0 4
+  Initial Stockfish candidate scan:
+    1. Kc6       eval +0.00 | PV: 4... Kc6 5. Kd4 Kb7 6. Ke5 Re8+ 7. Kd6 Ka8 8. Kd7
+    2. Kb6       eval +0.00 | PV: 4... Kb6 5. Kd4 Kb7 6. Ke5 Re8+ 7. Kd6 Ka8 8. Kd7
+    3. Kb5       eval -0.06 | PV: 4... Kb5 5. Kf4 Kb6 6. Ke5 Rxa7 7. Rxa7 Kxa7 8. Ke6
+  Preferred move: Kc6 | paired eval: +0.00
+  Lesson move:    Kb6 | paired eval: +0.00
+  Preferred PV: 4... Kc6 5. Rc1+ Kb7 6. Rb1+ Kc6 7. Rc1+
+  Lesson PV:    4... Kb6 5. Rb1+ Kc6 6. Rc1+ Kb7 7. Rb1+
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 5.Kd4 (White to move)
+  FEN: r7/P7/1k6/8/8/4K3/8/R7 w - - 1 5
+  Initial Stockfish candidate scan:
+    1. Kd3       eval +0.00 | PV: 5. Kd3 Kb7 6. Kc4 Rc8+ 7. Kb5 Ka8 8. Kb6 Rc6+
+    2. Kd4       eval +0.00 | PV: 5. Kd4 Kb7 6. Ke5 Re8+ 7. Kd6 Ka8 8. Kd7 Rc8
+    3. Kf4       eval +0.00 | PV: 5. Kf4 Kb7 6. Ke5 Re8+ 7. Kd6 Ka8 8. Kd7 Rc8
+  Preferred move: Kd3 | paired eval: +0.00
+  Lesson move:    Kd4 | paired eval: +0.00
+  Preferred PV: 5. Kd3 Kb7 6. Kc4 Rc8+ 7. Kb5 Ka8 8. Kb6 Rc6+ 9. Kxc6
+  Lesson PV:    5. Kd4 Kb7 6. Ke5 Re8+ 7. Kd6 Ka8 8. Kd7 Rc8 9. Kxc8
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 5...Rxa7 (Black to move)
+  FEN: r7/P7/1k6/8/3K4/8/8/R7 b - - 2 5
+  Initial Stockfish candidate scan:
+    1. Kb7       eval +0.00 | PV: 5... Kb7 6. Ke5 Re8+ 7. Kd6 Ka8 8. Kd7 Rc8 9. Kxc8
+    2. Kc6       eval +0.00 | PV: 5... Kc6 6. Ke5 Kb6 7. Kd6 Rd8+ 8. Ke7 Ra8 9. Kd7
+    3. Rxa7      eval +0.00 | PV: 5... Rxa7 6. Rxa7 Kxa7 7. Kc3 Kb6 8. Kc4 Ka7 9. Kc5
+  Preferred move: Kb7 | paired eval: +0.00
+  Lesson move:    Rxa7 | paired eval: +0.00
+  Preferred PV: 5... Kb7 6. Ke5 Re8+ 7. Kd6 Ka8 8. Kd7 Rc8 9. Kxc8
+  Lesson PV:    5... Rxa7 6. Rxa7 Kxa7 7. Kc5 Kb7 8. Kd5 Ka7 9. Kc6 Ka6 10. Kc7
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 6.Rxa7 (White to move)
+  FEN: 8/r7/1k6/8/3K4/8/8/R7 w - - 0 6
+  Initial Stockfish candidate scan:
+    1. Rxa7      eval +0.00 | PV: 6. Rxa7 Kxa7 7. Kc4 Kb6 8. Kd5 Kb7 9. Kc5 Ka6
+    2. Rh1       eval +0.00 | PV: 6. Rh1 Rg7 7. Ke5 Rg5+ 8. Kd4 Ka7 9. Rh7+ Kb8
+    3. Rf1       eval +0.00 | PV: 6. Rf1 Rg7 7. Rb1+ Kc7 8. Rh1 Rd7+ 9. Ke5 Rf7
+  Preferred move: Rxa7 | paired eval: +0.00
+  Lesson move:    Rxa7 | paired eval: +0.00
+  Preferred PV: 6. Rxa7 Kxa7 7. Kd5 Kb6 8. Ke5 Kc5 9. Kf5 Kb6 10. Ke5
+  Lesson PV:    6. Rxa7 Kxa7 7. Kd5 Kb6 8. Ke5 Kc5 9. Kf5 Kb6 10. Ke5
+  Paired-search difference: 0.00 pawns
+
+  Before 6...Kxa7 (Black to move)
+  FEN: 8/R7/1k6/8/3K4/8/8/8 b - - 0 6
+  Initial Stockfish candidate scan:
+    1. Kxa7      eval +0.00 | PV: 6... Kxa7 7. Kc5 Ka6 8. Kc6 Ka5 9. Kc5
+    2. Kc6       eval -7.24 | PV: 6... Kc6 7. Ra6+ Kb5 8. Rh6 Kb4 9. Rb6+ Ka5 10. Rb7
+    3. Kb5       eval -7.73 | PV: 6... Kb5 7. Ra8 Kb6 8. Rh8 Kc7 9. Rh6 Kd7 10. Ke5
+  Preferred move: Kxa7 | paired eval: +0.00
+  Lesson move:    Kxa7 | paired eval: +0.00
+  Preferred PV: 6... Kxa7 7. Kc5 Kb7 8. Kb5 Kc7 9. Kc5 Kd7 10. Kd5 Ke7 11. Ke5
+  Lesson PV:    6... Kxa7 7. Kc5 Kb7 8. Kb5 Kc7 9. Kc5 Kd7 10. Kd5 Ke7 11. Ke5
+  Paired-search difference: 0.00 pawns
+  Result after move: DRAW by insufficient material.
+
+  Final FEN: 8/k7/8/8/3K4/8/8/8 w - - 0 7
+  Final status: draw
+
+LESSON 8: Lucena Bridge
+Module: Rook Endgames | Level: Advanced
+
+  Before 1.Rd1+ (White to move)
+  FEN: 1K6/1P1k4/8/8/8/8/r7/2R5 w - - 0 1
+  Initial Stockfish candidate scan:
+    1. Rb1       eval +3.92 | PV: 1. Rb1 Ra4 2. Rd1+ Ke6 3. Kc7 Rc4+ 4. Kb6 Rb4+
+    2. Rd1+      eval +3.90 | PV: 1. Rd1+ Ke6 2. Rd4 Ke5 3. Rb4 Kd5 4. Kc7 Ra7
+    3. Rg1       eval +3.89 | PV: 1. Rg1 Rb2 2. Rg6 Rb1 3. Ka7 Kc7 4. b8=Q+ Rxb8
+  Preferred move: Rb1 | paired eval: +4.48
+  Lesson move:    Rd1+ | paired eval: +4.46
+  Preferred PV: 1. Rb1 Ra4 2. Rb2 Ra1 3. Rd2+ Kc6 4. Kc8 Rb1 5. b8=R Rxb8+
+  Lesson PV:    1. Rd1+ Kc6 2. Kc8 Rb2 3. b8=Q Rxb8+ 4. Kxb8 Kb5 5. Kc7 Kc5
+  Paired-search difference: 0.02 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 1...Ke7 (Black to move)
+  FEN: 1K6/1P1k4/8/8/8/8/r7/3R4 b - - 1 1
+  Initial Stockfish candidate scan:
+    1. Ke6       eval -4.88 | PV: 1... Ke6 2. Rd4 Ke5 3. Rb4 Rh2 4. Ra4 Kd6 5. Ka7
+    2. Kc6       eval -4.88 | PV: 1... Kc6 2. Kc8 Rb2 3. b8=Q Rxb8+ 4. Kxb8 Kc5 5. Kb7
+    3. Ke7       eval -4.88 | PV: 1... Ke7 2. Rd4 Ke6 3. Kc7 Rc2+ 4. Kb6 Rg2 5. Kc6
+  Preferred move: Ke6 | paired eval: -5.65
+  Lesson move:    Ke7 | paired eval: -5.65
+  Preferred PV: 1... Ke6 2. Rd4 Ra3 3. Kc7 Rc3+ 4. Kb6 Rf3 5. Kc6 Rf8 6. Ra4
+  Lesson PV:    1... Ke7 2. Rd4 Rb2 3. Kc7 Rc2+ 4. Kb6 Rh2 5. Rb4 Rh8 6. Kc7
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 2.Rd4 (White to move)
+  FEN: 1K6/1P2k3/8/8/8/8/r7/3R4 w - - 2 2
+  Initial Stockfish candidate scan:
+    1. Rd4       eval +6.99 | PV: 2. Rd4 Ke6 3. Kc7 Rc2+ 4. Kb6 Rb2+ 5. Kc6 Rb1
+    2. Kc7       eval +6.66 | PV: 2. Kc7 Rc2+ 3. Kb8 Ke6 4. Rd4 Rb2 5. Kc7 Rc2+
+    3. Rd5       eval +6.65 | PV: 2. Rd5 Ke6 3. Rd4 Rb2 4. Kc7 Rc2+ 5. Kb6 Rb2+
+  Preferred move: Rd4 | paired eval: +6.96
+  Lesson move:    Rd4 | paired eval: +6.96
+  Preferred PV: 2. Rd4 Ke6 3. Kc7 Rc2+ 4. Kb6 Rb2+ 5. Kc6 Rb1 6. Rd6+ Ke5
+  Lesson PV:    2. Rd4 Ke6 3. Kc7 Rc2+ 4. Kb6 Rb2+ 5. Kc6 Rb1 6. Rd6+ Ke5
+  Paired-search difference: 0.00 pawns
+
+  Before 2...Ra1 (Black to move)
+  FEN: 1K6/1P2k3/8/8/3R4/8/r7/8 b - - 3 2
+  Initial Stockfish candidate scan:
+    1. Ke6       eval -6.98 | PV: 2... Ke6 3. Kc7 Rc2+ 4. Kb6 Rb2+ 5. Kc6 Kf5 6. Ra4
+    2. Ra3       eval -8.20 | PV: 2... Ra3 3. Kc7 Rc3+ 4. Kb6 Rb3+ 5. Kc6 Ke6 6. Rd6+
+    3. Ra1       eval -8.34 | PV: 2... Ra1 3. Kc7 Rc1+ 4. Kb6 Rb1+ 5. Kc6 Ke6 6. Rd6+
+  Preferred move: Ke6 | paired eval: -11.54
+  Lesson move:    Ra1 | paired eval: -12.68
+  Preferred PV: 2... Ke6 3. Kc7 Rc2+ 4. Kb6 Rf2 5. b8=Q Rb2+ 6. Kc7 Rc2+ 7. Kd8
+  Lesson PV:    2... Ra1 3. Kc7 Rc1+ 4. Kb6 Rb1+ 5. Kc6 Rc1+ 6. Kb5 Rg1 7. b8=Q
+  Paired-search difference: 1.14 pawns
+  REVIEW FLAG: Lesson move trails by at least 0.80 pawns; inspect alternatives.
+
+  Before 3.Kc7 (White to move)
+  FEN: 1K6/1P2k3/8/8/3R4/8/8/r7 w - - 4 3
+  Initial Stockfish candidate scan:
+    1. Kc7       eval +13.90 | PV: 3. Kc7 Rc1+ 4. Kb6 Rb1+ 5. Kc6 Kf8 6. Rd5 Rc1+
+    2. Kc8       eval +9.15 | PV: 3. Kc8 Rc1+ 4. Kb8 Kf6 5. Ra4 Kg5 6. Ka7 Rc7
+    3. Rd5       eval +8.28 | PV: 3. Rd5 Ke6 4. Rd4 Ke5 5. Rb4 Kd6 6. Kc8 Rc1+
+  Preferred move: Kc7 | paired eval: +12.23
+  Lesson move:    Kc7 | paired eval: +12.23
+  Preferred PV: 3. Kc7 Rc1+ 4. Kb6 Rf1 5. Ra4 Rf6+ 6. Kc7 Rf5 7. b8=Q Kf7
+  Lesson PV:    3. Kc7 Rc1+ 4. Kb6 Rf1 5. Ra4 Rf6+ 6. Kc7 Rf5 7. b8=Q Kf7
+  Paired-search difference: 0.00 pawns
+
+  Before 3...Rc1+ (Black to move)
+  FEN: 8/1PK1k3/8/8/3R4/8/8/r7 b - - 5 3
+  Initial Stockfish candidate scan:
+    1. Rc1+      eval -8.69 | PV: 3... Rc1+ 4. Kb6 Rb1+ 5. Kc6 Ke6 6. Rd6+ Kf5 7. Rd5+
+    2. Ke6       eval -29.65 | PV: 3... Ke6 4. Rb4 Rc1+ 5. Kb6 Rf1 6. b8=Q Rf6 7. Kb7
+    3. Re1       eval -41.78 | PV: 3... Re1 4. b8=Q Rc1+ 5. Kb7 Rb1+ 6. Kc8 Rxb8+ 7. Kxb8
+  Preferred move: Rc1+ | paired eval: -8.88
+  Lesson move:    Rc1+ | paired eval: -8.88
+  Preferred PV: 3... Rc1+ 4. Kb6 Rb1+ 5. Kc6 Ke6 6. Rd6+ Kf5 7. Rd5+ Kg4 8. Rb5
+  Lesson PV:    3... Rc1+ 4. Kb6 Rb1+ 5. Kc6 Ke6 6. Rd6+ Kf5 7. Rd5+ Kg4 8. Rb5
+  Paired-search difference: 0.00 pawns
+
+  Before 4.Kb6 (White to move)
+  FEN: 8/1PK1k3/8/8/3R4/8/8/2r5 w - - 6 4
+  Initial Stockfish candidate scan:
+    1. Kb6       eval +12.14 | PV: 4. Kb6 Rb1+ 5. Kc7 Ke6 6. b8=Q Rc1+ 7. Kd8 Rh1
+    2. Kb8       eval +8.69 | PV: 4. Kb8 Ke6 5. Ra4 Kd5 6. Ka8 Rf1 7. b8=Q Kc6
+    3. Rc4       eval +0.00 | PV: 4. Rc4 Rxc4+ 5. Kb6 Rb4+ 6. Ka7 Ra4+ 7. Kb6
+  Preferred move: Kb6 | paired eval: +10.83
+  Lesson move:    Kb6 | paired eval: +10.83
+  Preferred PV: 4. Kb6 Rb1+ 5. Kc6 Ke6 6. Rd6+ Kf5 7. Rd5+ Kg4 8. Rb5 Re1
+  Lesson PV:    4. Kb6 Rb1+ 5. Kc6 Ke6 6. Rd6+ Kf5 7. Rd5+ Kg4 8. Rb5 Re1
+  Paired-search difference: 0.00 pawns
+
+  Before 4...Rb1+ (Black to move)
+  FEN: 8/1P2k3/1K6/8/3R4/8/8/2r5 b - - 7 4
+  Initial Stockfish candidate scan:
+    1. Rb1+      eval -8.61 | PV: 4... Rb1+ 5. Kc6 Rc1+ 6. Kb5 Rb1+ 7. Rb4 Rxb4+ 8. Kxb4
+    2. Re1       eval -65.83 | PV: 4... Re1 5. b8=Q Re6+ 6. Kb5 Re3 7. Qc7+ Ke6 8. Qd6+
+    3. Rc2       eval -65.88 | PV: 4... Rc2 5. Rb4 Rg2 6. b8=Q Rg6+ 7. Kb7 Rg2 8. Rb5
+  Preferred move: Rb1+ | paired eval: -11.22
+  Lesson move:    Rb1+ | paired eval: -11.22
+  Preferred PV: 4... Rb1+ 5. Kc6 Ke6 6. Rd6+ Kf5 7. Rd5+ Kg4 8. Rb5 Rc1+ 9. Kb6
+  Lesson PV:    4... Rb1+ 5. Kc6 Ke6 6. Rd6+ Kf5 7. Rd5+ Kg4 8. Rb5 Rc1+ 9. Kb6
+  Paired-search difference: 0.00 pawns
+
+  Before 5.Kc6 (White to move)
+  FEN: 8/1P2k3/1K6/8/3R4/8/8/1r6 w - - 8 5
+  Initial Stockfish candidate scan:
+    1. Kc6       eval +14.20 | PV: 5. Kc6 Kf7 6. Rd5 Rc1+ 7. Rc5 Re1 8. b8=Q Re6+
+    2. Kc7       eval +13.03 | PV: 5. Kc7 Ke6 6. b8=Q Rc1+ 7. Kb7 Rb1+ 8. Kc8 Rc1+
+    3. Ka7       eval +12.71 | PV: 5. Ka7 Rb2 6. b8=Q Ra2+ 7. Kb7 Rb2+ 8. Ka8 Re2
+  Preferred move: Kc6 | paired eval: +12.10
+  Lesson move:    Kc6 | paired eval: +12.10
+  Preferred PV: 5. Kc6 Ke6 6. Rd6+ Kf5 7. Rd5+ Ke4 8. Rb5 Rh1 9. b8=Q Rh6+
+  Lesson PV:    5. Kc6 Ke6 6. Rd6+ Kf5 7. Rd5+ Ke4 8. Rb5 Rh1 9. b8=Q Rh6+
+  Paired-search difference: 0.00 pawns
+
+  Before 5...Rc1+ (Black to move)
+  FEN: 8/1P2k3/2K5/8/3R4/8/8/1r6 b - - 9 5
+  Initial Stockfish candidate scan:
+    1. Rc1+      eval -6.57 | PV: 5... Rc1+ 6. Kb5 Rb1+ 7. Rb4 Rxb4+ 8. Kxb4 Kd6 9. b8=Q+
+    2. Ke6       eval -40.19 | PV: 5... Ke6 6. Rd6+ Kf7 7. Rd5 Rc1+ 8. Rc5 Rg1 9. b8=Q
+    3. Re1       eval -48.58 | PV: 5... Re1 6. b8=Q Rc1+ 7. Kb5 Rb1+ 8. Rb4 Rf1 9. Kb6
+  Preferred move: Rc1+ | paired eval: -30.39
+  Lesson move:    Rc1+ | paired eval: -30.39
+  Preferred PV: 5... Rc1+ 6. Kb5 Rh1 7. b8=Q Rh5+ 8. Kc6 Rh6+ 9. Kb7 Kf7 10. Qf4+
+  Lesson PV:    5... Rc1+ 6. Kb5 Rh1 7. b8=Q Rh5+ 8. Kc6 Rh6+ 9. Kb7 Kf7 10. Qf4+
+  Paired-search difference: 0.00 pawns
+
+  Before 6.Kb5 (White to move)
+  FEN: 8/1P2k3/2K5/8/3R4/8/8/2r5 w - - 10 6
+  Initial Stockfish candidate scan:
+    1. Kb5       eval +48.59 | PV: 6. Kb5 Rb1+ 7. Rb4 Rc1 8. b8=Q Re1 9. Kb6 Re6+
+    2. Kd5       eval +47.19 | PV: 6. Kd5 Rb1 7. Kc6 Rc1+ 8. Kb5 Rb1+ 9. Rb4 Rc1
+    3. Kb6       eval +11.81 | PV: 6. Kb6 Rf1 7. Rb4 Rf6+ 8. Kc7 Kf7 9. Rb5 Kg7
+  Preferred move: Kb5 | paired eval: +61.60
+  Lesson move:    Kb5 | paired eval: +61.60
+  Preferred PV: 6. Kb5 Rb1+ 7. Rb4 Rc1 8. b8=Q Re1 9. Kc5 Rc1+ 10. Kb6 Rc4
+  Lesson PV:    6. Kb5 Rb1+ 7. Rb4 Rc1 8. b8=Q Re1 9. Kc5 Rc1+ 10. Kb6 Rc4
+  Paired-search difference: 0.00 pawns
+
+  Before 6...Rb1+ (Black to move)
+  FEN: 8/1P2k3/8/1K6/3R4/8/8/2r5 b - - 11 6
+  Initial Stockfish candidate scan:
+    1. Ke6       eval -14.88 | PV: 6... Ke6 7. Rb4 Kd5 8. b8=Q Rc5+ 9. Ka6 Kc6 10. Qc8+
+    2. Kf6       eval -63.44 | PV: 6... Kf6 7. Rb4 Rg1 8. b8=Q Rg5+ 9. Kc6 Kg7 10. Qd6
+    3. Rb1+      eval -70.03 | PV: 6... Rb1+ 7. Rb4 Rh1 8. b8=Q Rh5+ 9. Kb6 Rh6+ 10. Kb7
+  Preferred move: Ke6 | paired eval: -13.54
+  Lesson move:    Rb1+ | paired eval: -28.07
+  Preferred PV: 6... Ke6 7. Rb4 Kd5 8. b8=Q Rc5+ 9. Kb6 Rc6+ 10. Kb7 Rf6 11. Qd8+
+  Lesson PV:    6... Rb1+ 7. Rb4 Rxb4+ 8. Kxb4 Kf6 9. Kb5 Kg5 10. Kb6 Kh5 11. b8=Q
+  Paired-search difference: 14.53 pawns
+  REVIEW FLAG: Lesson move trails by at least 2.00 pawns in paired search.
+
+  Before 7.Rb4 (White to move)
+  FEN: 8/1P2k3/8/1K6/3R4/8/8/1r6 w - - 12 7
+  Initial Stockfish candidate scan:
+    1. Rb4       eval mate in 15 | PV: 7. Rb4 Rh1 8. b8=Q Rh5+ 9. Kc6 Rh6+ 10. Kb7 Kf7
+    2. Kc6       eval +22.93 | PV: 7. Kc6 Kf6 8. Rd5 Ke6 9. Rb5 Rd1 10. b8=Q Rc1+
+    3. Ka6       eval +5.06 | PV: 7. Ka6 Ke6 8. Ka7 Ke5 9. Ra4 Kd5 10. b8=Q Rxb8
+  Preferred move: Rb4 | paired eval: +44.23
+  Lesson move:    Rb4 | paired eval: +44.23
+  Preferred PV: 7. Rb4 Rh1 8. b8=Q Rh5+ 9. Kb6 Rh6+ 10. Kc7 Rh2 11. Kb7 Rh6
+  Lesson PV:    7. Rb4 Rh1 8. b8=Q Rh5+ 9. Kb6 Rh6+ 10. Kc7 Rh2 11. Kb7 Rh6
+  Paired-search difference: 0.00 pawns
+
+  Final FEN: 8/1P2k3/8/1K6/1R6/8/8/1r6 b - - 13 7
+  Final status: ongoing
+
+LESSON 9: Philidor Defence
+Module: Rook Endgames | Level: Advanced
+
+  Before 1...Rc6 (Black to move)
+  FEN: 4k3/R7/1r6/4PK2/8/8/8/8 b - - 0 1
+  Initial Stockfish candidate scan:
+    1. Kf8       eval -0.32 | PV: 1... Kf8 2. Rd7 Rh6 3. Rd6 Rh2 4. Ke6 Ke8 5. Kd5
+    2. Rc6       eval -0.32 | PV: 1... Rc6 2. Ra8+ Ke7 3. Rb8 Ra6 4. Rh8 Rc6 5. Rh7+
+    3. Rh6       eval -0.33 | PV: 1... Rh6 2. Rg7 Kf8 3. Rg6 Rh1 4. Rc6 Ke8 5. Ke6
+  Preferred move: Kf8 | paired eval: -0.17
+  Lesson move:    Rc6 | paired eval: -0.18
+  Preferred PV: 1... Kf8 2. Rh7 Ke8 3. Ke4 Rb1 4. Rg7 Rb6 5. Kd5 Rh6 6. Rb7
+  Lesson PV:    1... Rc6 2. Rg7 Rh6 3. Rg6 Rh7 4. Rb6 Rh4 5. Ra6 Rh1 6. Ra8+
+  Paired-search difference: 0.01 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 2.e6 (White to move)
+  FEN: 4k3/R7/2r5/4PK2/8/8/8/8 w - - 1 2
+  Initial Stockfish candidate scan:
+    1. Rg7       eval +0.13 | PV: 2. Rg7 Rh6 3. Rg6 Rh7 4. Rb6 Rh1 5. Rb8+ Ke7
+    2. Ra8+      eval +0.13 | PV: 2. Ra8+ Ke7 3. Ra7+ Ke8 4. Rg7 Rh6 5. Rg6 Rh7
+    3. Rb7       eval +0.13 | PV: 2. Rb7 Ra6 3. Rc7 Rb6 4. Rg7 Rh6 5. Rg6 Rh7
+  Preferred move: Rg7 | paired eval: +0.09
+  Lesson move:    e6 | paired eval: +0.00
+  Preferred PV: 2. Rg7 Rh6 3. Rc7 Ra6 4. Rb7 Rc6 5. Ke4 Ra6 6. Rg7 Rb6
+  Lesson PV:    2. e6 Rc1 3. Kf6 Rf1+ 4. Ke5 Rd1 5. Kf6
+  Paired-search difference: 0.09 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 2...Rc1 (Black to move)
+  FEN: 4k3/R7/2r1P3/5K2/8/8/8/8 b - - 0 2
+  Initial Stockfish candidate scan:
+    1. Rc2       eval +0.00 | PV: 2... Rc2 3. Kf6 Rf2+ 4. Ke5 Rf1 5. Rd7 Re1+ 6. Kd6
+    2. Rc1       eval +0.00 | PV: 2... Rc1 3. Kf6 Rf1+ 4. Ke5 Rd1 5. Rd7 Rb1 6. Rg7
+    3. Rc3       eval +0.00 | PV: 2... Rc3 3. Ra1 Ke7 4. Ke4 Rb3 5. Ra7+ Ke8 6. Ra8+
+  Preferred move: Rc2 | paired eval: -0.03
+  Lesson move:    Rc1 | paired eval: +0.00
+  Preferred PV: 2... Rc2 3. Ra1 Ke7 4. Ke5 Rc5+ 5. Kd4 Rc6 6. Kd5 Rd6+ 7. Kc5
+  Lesson PV:    2... Rc1 3. Kf6 Rf1+ 4. Ke5 Rb1 5. Rf7 Re1+ 6. Kd5 Rd1+ 7. Kc5
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 3.Kf6 (White to move)
+  FEN: 4k3/R7/4P3/5K2/8/8/8/2r5 w - - 1 3
+  Initial Stockfish candidate scan:
+    1. Rb7       eval +0.00 | PV: 3. Rb7 Kd8 4. Rd7+ Ke8
+    2. Ra8+      eval +0.00 | PV: 3. Ra8+ Ke7 4. Ra7+ Kd8 5. Rb7 Rf1+ 6. Kg5 Rc1
+    3. Kf6       eval +0.00 | PV: 3. Kf6 Rf1+ 4. Ke5 Re1+ 5. Kf5 Rb1 6. Rh7 Rf1+
+  Preferred move: Rb7 | paired eval: +0.00
+  Lesson move:    Kf6 | paired eval: +0.00
+  Preferred PV: 3. Rb7 Rf1+ 4. Kg5 Rd1 5. Kf6 Rf1+
+  Lesson PV:    3. Kf6 Rf1+ 4. Ke5 Re1+ 5. Kd6 Rd1+ 6. Ke5
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 3...Rf1+ (Black to move)
+  FEN: 4k3/R7/4PK2/8/8/8/8/2r5 b - - 2 3
+  Initial Stockfish candidate scan:
+    1. Rf1+      eval +0.00 | PV: 3... Rf1+ 4. Ke5 Rh1 5. Kd6 Rd1+ 6. Ke5
+    2. Kd8       eval -14.77 | PV: 3... Kd8 4. e7+ Ke8 5. Ra8+ Kd7 6. e8=Q+ Kd6 7. Qe6+
+    3. Rc8       eval -54.95 | PV: 3... Rc8 4. Rg7 Kd8 5. Rg8+ Kc7 6. Rxc8+ Kxc8 7. e7
+  Preferred move: Rf1+ | paired eval: +0.00
+  Lesson move:    Rf1+ | paired eval: +0.00
+  Preferred PV: 3... Rf1+ 4. Ke5 Rh1 5. Kd5 Rd1+ 6. Kc6 Rh1
+  Lesson PV:    3... Rf1+ 4. Ke5 Rh1 5. Kd5 Rd1+ 6. Kc6 Rh1
+  Paired-search difference: 0.00 pawns
+
+  Before 4.Ke5 (White to move)
+  FEN: 4k3/R7/4PK2/8/8/8/8/5r2 w - - 3 4
+  Initial Stockfish candidate scan:
+    1. Kg5       eval +0.00 | PV: 4. Kg5 Rg1+ 5. Kf6 Rf1+ 6. Ke5 Rd1 7. Rd7 Rf1
+    2. Kg6       eval +0.00 | PV: 4. Kg6 Rg1+ 5. Kf6 Rf1+
+    3. Ke5       eval +0.00 | PV: 4. Ke5 Rd1 5. Rd7 Re1+ 6. Kf6 Rf1+ 7. Ke5
+  Preferred move: Kg5 | paired eval: +0.08
+  Lesson move:    Ke5 | paired eval: +0.10
+  Preferred PV: 4. Kg5 Kd8 5. Rg7 Ke8 6. Rd7 Re1 7. Kf6 Rf1+ 8. Ke5 Rh1
+  Lesson PV:    4. Ke5 Rd1 5. Rh7 Rf1 6. Kd4 Rd1+ 7. Kc3 Rc1+ 8. Kd3 Re1
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 4...Re1+ (Black to move)
+  FEN: 4k3/R7/4P3/4K3/8/8/8/5r2 b - - 4 4
+  Initial Stockfish candidate scan:
+    1. Rb1       eval +0.05 | PV: 4... Rb1 5. Rd7 Ra1 6. Ke4 Re1+ 7. Kd5 Rc1 8. Ke4
+    2. Rd1       eval +0.00 | PV: 4... Rd1 5. Rh7 Re1+ 6. Kf6 Rf1+ 7. Kg7 Rg1+ 8. Kf6
+    3. Re1+      eval -0.05 | PV: 4... Re1+ 5. Kd5 Rd1+ 6. Kc4 Re1 7. Kd3 Rxe6 8. Ra4
+  Preferred move: Rb1 | paired eval: +0.00
+  Lesson move:    Re1+ | paired eval: +0.00
+  Preferred PV: 4... Rb1 5. Rd7 Re1+ 6. Kd5 Re2 7. Kd6 Re1 8. Re7+ Kf8 9. Rf7+
+  Lesson PV:    4... Re1+ 5. Kd6 Rd1+ 6. Kc5 Rb1 7. Kd6
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 5.Kd6 (White to move)
+  FEN: 4k3/R7/4P3/4K3/8/8/8/4r3 w - - 5 5
+  Initial Stockfish candidate scan:
+    1. Kd6       eval +0.00 | PV: 5. Kd6 Rd1+ 6. Kc5 Re1 7. Kd5 Rd1+
+    2. Kf6       eval +0.00 | PV: 5. Kf6 Rf1+ 6. Ke5 Re1+
+    3. Kd5       eval +0.00 | PV: 5. Kd5 Rd1+ 6. Kc5 Re1 7. Kd5
+  Preferred move: Kd6 | paired eval: +0.14
+  Lesson move:    Kd6 | paired eval: +0.14
+  Preferred PV: 5. Kd6 Rd1+ 6. Kc5 Rc1+ 7. Kd4 Re1 8. Ra6 Rd1+ 9. Kc3 Ke7
+  Lesson PV:    5. Kd6 Rd1+ 6. Kc5 Rc1+ 7. Kd4 Re1 8. Ra6 Rd1+ 9. Kc3 Ke7
+  Paired-search difference: 0.00 pawns
+
+  Before 5...Rd1+ (Black to move)
+  FEN: 4k3/R7/3KP3/8/8/8/8/4r3 b - - 6 5
+  Initial Stockfish candidate scan:
+    1. Rd1+      eval -0.01 | PV: 5... Rd1+ 6. Kc5 Re1 7. Ra6 Rc1+ 8. Kd5 Rd1+ 9. Kc4
+    2. Kf8       eval -5.96 | PV: 5... Kf8 6. Ra8+ Kg7 7. e7 Rd1+ 8. Kc5 Rc1+ 9. Kd4
+    3. Rxe6+     eval mated in 7 | PV: 5... Rxe6+ 6. Kxe6 Kd8 7. Rd7+ Kc8 8. Kd6 Kb8 9. Kc6
+  Preferred move: Rd1+ | paired eval: +0.00
+  Lesson move:    Rd1+ | paired eval: +0.00
+  Preferred PV: 5... Rd1+ 6. Kc5 Re1 7. Kd5 Rd1+ 8. Ke5 Re1+
+  Lesson PV:    5... Rd1+ 6. Kc5 Re1 7. Kd5 Rd1+ 8. Ke5 Re1+
+  Paired-search difference: 0.00 pawns
+
+  Before 6.Ke5 (White to move)
+  FEN: 4k3/R7/3KP3/8/8/8/8/3r4 w - - 7 6
+  Initial Stockfish candidate scan:
+    1. Kc5       eval +0.00 | PV: 6. Kc5 Re1 7. Kd5 Rd1+ 8. Ke5 Re1+ 9. Kd6 Rd1+
+    2. Ke5       eval +0.00 | PV: 6. Ke5 Re1+ 7. Kd6 Rd1+
+    3. Kc6       eval +0.00 | PV: 6. Kc6 Re1 7. Kd6 Rd1+ 8. Kc5 Re1
+  Preferred move: Kc5 | paired eval: +0.00
+  Lesson move:    Ke5 | paired eval: +0.00
+  Preferred PV: 6. Kc5 Re1 7. Kd6 Rd1+
+  Lesson PV:    6. Ke5 Re1+ 7. Kd5 Rd1+ 8. Kc6 Re1
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 6...Re1+ (Black to move)
+  FEN: 4k3/R7/4P3/4K3/8/8/8/3r4 b - - 8 6
+  Initial Stockfish candidate scan:
+    1. Re1+      eval +0.00 | PV: 6... Re1+ 7. Kd6 Rd1+ 8. Kc5 Re1 9. Kd5 Rd1+ 10. Kc5
+    2. Kf8       eval -0.03 | PV: 6... Kf8 7. Ra4 Ke7 8. Re4 Rd6 9. Kf4 Rc6 10. Re5
+    3. Rh1       eval -0.03 | PV: 6... Rh1 7. Ra4 Ke7 8. Re4 Rd1 9. Re2 Rd6 10. Kf4
+  Preferred move: Re1+ | paired eval: +0.00
+  Lesson move:    Re1+ | paired eval: +0.00
+  Preferred PV: 6... Re1+ 7. Kd6 Rd1+ 8. Kc5 Re1
+  Lesson PV:    6... Re1+ 7. Kd6 Rd1+ 8. Kc5 Re1
+  Paired-search difference: 0.00 pawns
+
+  Final FEN: 4k3/R7/4P3/4K3/8/8/8/4r3 w - - 9 7
+  Final status: ongoing
+
+LESSON 10: Vancura Defence
+Module: Rook Endgames | Level: Advanced
+
+  Before 1.Kd5 (White to move)
+  FEN: R7/6k1/P4r2/8/3K4/8/8/8 w - - 0 1
+  Initial Stockfish candidate scan:
+    1. Ra7+      eval +0.13 | PV: 1. Ra7+ Kg6 2. Kc4 Rf4+ 3. Kd5 Rf6 4. Kd4 Rb6
+    2. Kc5       eval +0.11 | PV: 1. Kc5 Rf5+ 2. Kb6 Rf6+ 3. Kc7 Rf7+ 4. Kc6 Rf6+
+    3. Kc4       eval +0.11 | PV: 1. Kc4 Rf4+ 2. Kd5 Rf5+ 3. Kd4 Rf6 4. Ra7+ Kg6
+  Preferred move: Ra7+ | paired eval: +0.06
+  Lesson move:    Kd5 | paired eval: +0.06
+  Preferred PV: 1. Ra7+ Kg6 2. Kc5 Rf5+ 3. Kd6 Rf6+ 4. Kc7 Rf7+ 5. Kb6 Rf6+
+  Lesson PV:    1. Kd5 Rb6 2. Kc4 Rf6 3. Kd4 Rd6+ 4. Kc5 Rf6 5. Kc4 Rb6
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 1...Rf5+ (Black to move)
+  FEN: R7/6k1/P4r2/3K4/8/8/8/8 b - - 1 1
+  Initial Stockfish candidate scan:
+    1. Rb6       eval +0.00 | PV: 1... Rb6 2. Kc4 Rf6 3. Ra7+ Kg6 4. Kc5 Rf5+ 5. Kd6
+    2. Rf5+      eval +0.00 | PV: 1... Rf5+ 2. Kd4 Rf6 3. Ra7+ Kg6 4. Kc5 Rf5+ 5. Kd6
+    3. Kh7       eval +0.00 | PV: 1... Kh7 2. Kd4 Kg7 3. Ra7+ Kg6 4. Kc5 Rf5+ 5. Kd6
+  Preferred move: Rb6 | paired eval: +0.00
+  Lesson move:    Rf5+ | paired eval: +0.00
+  Preferred PV: 1... Rb6 2. Kc4 Rf6 3. Ra7+ Kg6 4. Kb5 Rf5+ 5. Kc6 Rf6+ 6. Kc7
+  Lesson PV:    1... Rf5+ 2. Kc6 Rf6+ 3. Kc7 Rf7+ 4. Kc8 Rf8+ 5. Kb7 Rf7+ 6. Kb6
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 2.Kc4 (White to move)
+  FEN: R7/6k1/P7/3K1r2/8/8/8/8 w - - 2 2
+  Initial Stockfish candidate scan:
+    1. Kd4       eval +0.00 | PV: 2. Kd4 Rf6 3. Ke5 Rb6 4. Kf5 Rf6+ 5. Ke4 Rb6
+    2. Kc6       eval +0.00 | PV: 2. Kc6 Rf6+ 3. Kc5 Rf5+ 4. Kd4 Rf6
+    3. Ke4       eval +0.00 | PV: 2. Ke4 Rf6 3. Ke5 Rb6 4. Kf5 Rf6+ 5. Ke4 Rb6
+  Preferred move: Kd4 | paired eval: +0.00
+  Lesson move:    Kc4 | paired eval: +0.00
+  Preferred PV: 2. Kd4 Rf6 3. Kc5 Rf5+
+  Lesson PV:    2. Kc4 Rf4+ 3. Kb5 Rf5+ 4. Kb6 Rf6+ 5. Ka5 Rf5+ 6. Kb4 Rf6
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 2...Rf6 (Black to move)
+  FEN: R7/6k1/P7/5r2/2K5/8/8/8 b - - 3 2
+  Initial Stockfish candidate scan:
+    1. Rf4+      eval +0.00 | PV: 2... Rf4+ 3. Kb5 Rf5+ 4. Kb6 Rf6+ 5. Kc5 Rf5+
+    2. Rf6       eval +0.00 | PV: 2... Rf6 3. Kb5 Rf5+ 4. Kb6 Rf6+
+    3. Ra5       eval -3.32 | PV: 2... Ra5 3. Kb4 Ra1 4. Kb5 Kf7 5. Kb6 Rb1+ 6. Kc6
+  Preferred move: Rf4+ | paired eval: +0.00
+  Lesson move:    Rf6 | paired eval: +0.00
+  Preferred PV: 2... Rf4+ 3. Kb5 Rf5+ 4. Kc6 Rf6+ 5. Kb7 Rf7+ 6. Kb6 Rf6+
+  Lesson PV:    2... Rf6 3. Kb5 Rf5+ 4. Kc6 Rf6+ 5. Kb7 Rf7+ 6. Kb6 Rf6+ 7. Ka5
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 3.Kb5 (White to move)
+  FEN: R7/6k1/P4r2/8/2K5/8/8/8 w - - 4 3
+  Initial Stockfish candidate scan:
+    1. Ra7+      eval +0.00 | PV: 3. Ra7+ Kg6 4. Ra8 Kg7 5. Ra7+
+    2. a7        eval +0.00 | PV: 3. a7 Ra6 4. Kb5 Ra1 5. Kb6 Rb1+ 6. Ka6 Ra1+
+    3. Kb5       eval +0.00 | PV: 3. Kb5 Rf5+ 4. Kc6 Rf6+
+  Preferred move: Ra7+ | paired eval: +0.00
+  Lesson move:    Kb5 | paired eval: +0.00
+  Preferred PV: 3. Ra7+ Kg6 4. Ra8 Kg7 5. Kb5 Rf5+ 6. Kc6 Rf6+ 7. Kc5 Rf5+
+  Lesson PV:    3. Kb5 Rf5+ 4. Kc6 Rf6+
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 3...Rf5+ (Black to move)
+  FEN: R7/6k1/P4r2/1K6/8/8/8/8 b - - 5 3
+  Initial Stockfish candidate scan:
+    1. Rf5+      eval +0.00 | PV: 3... Rf5+ 4. Kc6 Rf6+ 5. Kc5 Rf5+
+    2. Rf1       eval -4.67 | PV: 3... Rf1 4. Rd8 Rb1+ 5. Kc6 Ra1 6. Kb6 Rb1+ 7. Ka7
+    3. Rf2       eval -5.21 | PV: 3... Rf2 4. Rd8 Rb2+ 5. Kc6 Ra2 6. Kb6 Rb2+ 7. Ka7
+  Preferred move: Rf5+ | paired eval: +0.00
+  Lesson move:    Rf5+ | paired eval: +0.00
+  Preferred PV: 3... Rf5+ 4. Kc4 Rf6 5. a7 Ra6 6. Kb5 Ra1 7. Kb6 Rb1+ 8. Ka5
+  Lesson PV:    3... Rf5+ 4. Kc4 Rf6 5. a7 Ra6 6. Kb5 Ra1 7. Kb6 Rb1+ 8. Ka5
+  Paired-search difference: 0.00 pawns
+
+  Before 4.Kc6 (White to move)
+  FEN: R7/6k1/P7/1K3r2/8/8/8/8 w - - 6 4
+  Initial Stockfish candidate scan:
+    1. Ka4       eval +0.03 | PV: 4. Ka4 Rf4+ 5. Ka5 Rf5+ 6. Kb6 Rf6+ 7. Kc7 Rf7+
+    2. Kb4       eval +0.01 | PV: 4. Kb4 Rf4+ 5. Kb5 Rf5+ 6. Kc6 Rf6+ 7. Kc5 Rf5+
+    3. Kc6       eval +0.00 | PV: 4. Kc6 Rf6+ 5. Kc5 Rf5+
+  Preferred move: Ka4 | paired eval: +0.00
+  Lesson move:    Kc6 | paired eval: +0.01
+  Preferred PV: 4. Ka4 Rf4+ 5. Kb5 Rf5+ 6. Kc6 Rf6+ 7. Kd5 Rf5+ 8. Ke4 Rf6
+  Lesson PV:    4. Kc6 Rf6+ 5. Kd5 Rf5+ 6. Ke4 Rf6 7. Kd4 Rc6 8. Ra7+ Kg6
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 4...Rf6+ (Black to move)
+  FEN: R7/6k1/P1K5/5r2/8/8/8/8 b - - 7 4
+  Initial Stockfish candidate scan:
+    1. Rf6+      eval -0.07 | PV: 4... Rf6+ 5. Kd5 Rf5+ 6. Ke4 Rf6 7. Kd4 Rc6 8. Ra7+
+    2. Ra5       eval -5.41 | PV: 4... Ra5 5. Kb6 Ra1 6. Rd8 Rb1+ 7. Ka7 Rf1 8. Rd6
+    3. Rf1       eval -5.70 | PV: 4... Rf1 5. Rd8 Rc1+ 6. Kb6 Rb1+ 7. Ka7 Rf1 8. Rd6
+  Preferred move: Rf6+ | paired eval: -0.05
+  Lesson move:    Rf6+ | paired eval: -0.05
+  Preferred PV: 4... Rf6+ 5. Kd5 Rf5+ 6. Ke4 Rf6 7. Kd4 Rc6 8. Ra7+ Kg6 9. Ke5
+  Lesson PV:    4... Rf6+ 5. Kd5 Rf5+ 6. Ke4 Rf6 7. Kd4 Rc6 8. Ra7+ Kg6 9. Ke5
+  Paired-search difference: 0.00 pawns
+
+  Before 5.Kb7 (White to move)
+  FEN: R7/6k1/P1K2r2/8/8/8/8/8 w - - 8 5
+  Initial Stockfish candidate scan:
+    1. Kb7       eval +0.02 | PV: 5. Kb7 Rf7+ 6. Kc6 Rf6+ 7. Kc5 Rf5+ 8. Kd4 Rf6
+    2. Kb5       eval +0.02 | PV: 5. Kb5 Rf5+ 6. Kb6 Rf6+ 7. Ka5 Rf5+ 8. Kb4 Rf4+
+    3. Kc5       eval +0.01 | PV: 5. Kc5 Rf5+ 6. Kd4 Rf6 7. Ra7+ Kg6 8. Kd5 Rf5+
+  Preferred move: Kb7 | paired eval: +0.00
+  Lesson move:    Kb7 | paired eval: +0.00
+  Preferred PV: 5. Kb7 Rf7+ 6. Kc6 Rf6+ 7. Kb5 Rf5+ 8. Kb6 Rf6+
+  Lesson PV:    5. Kb7 Rf7+ 6. Kc6 Rf6+ 7. Kb5 Rf5+ 8. Kb6 Rf6+
+  Paired-search difference: 0.00 pawns
+
+  Before 5...Rf7+ (Black to move)
+  FEN: R7/1K4k1/P4r2/8/8/8/8/8 b - - 9 5
+  Initial Stockfish candidate scan:
+    1. Rf7+      eval +0.00 | PV: 5... Rf7+ 6. Kc6 Rf6+ 7. Kc7 Rf7+ 8. Kd6 Rf6+ 9. Ke5
+    2. Kg6       eval -5.37 | PV: 5... Kg6 6. Rc8 Rf7+ 7. Rc7 Rf1 8. Rc6+ Kg5 9. a7
+    3. Kh6       eval -5.88 | PV: 5... Kh6 6. Rb8 Rf7+ 7. Kb6 Rf6+ 8. Ka5 Rf2 9. a7
+  Preferred move: Rf7+ | paired eval: +0.00
+  Lesson move:    Rf7+ | paired eval: +0.00
+  Preferred PV: 5... Rf7+ 6. Kc8 Rf8+ 7. Kc7 Rf7+
+  Lesson PV:    5... Rf7+ 6. Kc8 Rf8+ 7. Kc7 Rf7+
+  Paired-search difference: 0.00 pawns
+
+  Final FEN: R7/1K3rk1/P7/8/8/8/8/8 w - - 10 6
+  Final status: ongoing
+
+LESSON 11: Rook Cut-Off
+Module: Rook Endgames | Level: Intermediate
+
+  Before 1.Kf2 (White to move)
+  FEN: 8/7p/4k3/4p3/R7/4P3/8/6K1 w - - 0 1
+  Initial Stockfish candidate scan:
+    1. Rh4       eval +7.15 | PV: 1. Rh4 Kf6 2. Rxh7 Kg6 3. Rh4 Kf5 4. Kg2 e4
+    2. Kf2       eval +7.02 | PV: 1. Kf2 Kf5 2. Rh4 Kg6 3. Rh3 h6 4. Kf3 Kg7
+    3. Kg2       eval +7.00 | PV: 1. Kg2 h6 2. Rh4 Kf5 3. Kf3 Kg5 4. Rh3 e4+
+  Preferred move: Rh4 | paired eval: +7.12
+  Lesson move:    Kf2 | paired eval: +7.12
+  Preferred PV: 1. Rh4 Kf6 2. Rxh7 Kg6 3. Rh3 Kf5 4. Kf2 Kg4 5. Kg2 e4
+  Lesson PV:    1. Kf2 Kf5 2. Rh4 Kg5 3. Rxh7 Kg4 4. Rh2 e4 5. Rh1 Kf5
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 1...Kf5 (Black to move)
+  FEN: 8/7p/4k3/4p3/R7/4P3/5K2/8 b - - 1 1
+  Initial Stockfish candidate scan:
+    1. Kf5       eval -7.14 | PV: 1... Kf5 2. Rh4 Kg6 3. Kf3 h6 4. Rh3 Kg5 5. Rh1
+    2. e4        eval -7.14 | PV: 1... e4 2. Rxe4+ Kf6 3. Rh4 Kg7 4. Kg2 h6 5. Kf3
+    3. Kf6       eval -7.14 | PV: 1... Kf6 2. Rh4 Kg6 3. Kf3 h6 4. Rh3 Kg5 5. Ke4
+  Preferred move: Kf5 | paired eval: -7.15
+  Lesson move:    Kf5 | paired eval: -7.15
+  Preferred PV: 1... Kf5 2. Kf3 e4+ 3. Rxe4 Kg5 4. Rg4+ Kf5 5. Rh4 Ke6 6. Ke4
+  Lesson PV:    1... Kf5 2. Kf3 e4+ 3. Rxe4 Kg5 4. Rg4+ Kf5 5. Rh4 Ke6 6. Ke4
+  Paired-search difference: 0.00 pawns
+
+  Before 2.Rh4 (White to move)
+  FEN: 8/7p/8/4pk2/R7/4P3/5K2/8 w - - 2 2
+  Initial Stockfish candidate scan:
+    1. Kf3       eval +7.21 | PV: 2. Kf3 e4+ 3. Rxe4 Kf6 4. Rh4 Kg5 5. Rh2 h6
+    2. Rh4       eval +7.20 | PV: 2. Rh4 Kg5 3. Rxh7 Kg6 4. Rh1 e4 5. Rh4 Kf5
+    3. Kg3       eval +7.20 | PV: 2. Kg3 Kg5 3. Kf3 Kf5 4. Rh4 e4+ 5. Rxe4 Kf6
+  Preferred move: Kf3 | paired eval: +7.20
+  Lesson move:    Rh4 | paired eval: +7.19
+  Preferred PV: 2. Kf3 h6 3. Rh4 Kg5 4. Rh3 Kf5 5. Rh5+ Ke6 6. Ke4 Kd6
+  Lesson PV:    2. Rh4 h6 3. Kf3 Kg5 4. Rh1 Kf5 5. Rxh6 Kg5 6. Rh2 Kf5
+  Paired-search difference: 0.01 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 2...h5 (Black to move)
+  FEN: 8/7p/8/4pk2/7R/4P3/5K2/8 b - - 3 2
+  Initial Stockfish candidate scan:
+    1. Kg5       eval -7.16 | PV: 2... Kg5 3. Rxh7 Kg4 4. Re7 Kf5 5. Kf3 Kf6 6. Rh7
+    2. Kg6       eval -7.18 | PV: 2... Kg6 3. Kg3 Kg5 4. Rxh7 e4 5. Rh2 Kf5 6. Rh4
+    3. e4        eval -7.18 | PV: 2... e4 3. Rxh7 Kf6 4. Rh5 Kf7 5. Re5 Kf8 6. Kg3
+  Preferred move: Kg5 | paired eval: -7.18
+  Lesson move:    h5 | paired eval: -7.18
+  Preferred PV: 2... Kg5 3. Kg3 h5 4. Rh1 h4+ 5. Rxh4 Kg6 6. Kf3 Kf5 7. Rh5+
+  Lesson PV:    2... h5 3. Rxh5+ Kg6 4. Rh3 e4 5. Kg3 Kg5 6. Rh2 Kf5 7. Rh5+
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 3.Kf3 (White to move)
+  FEN: 8/8/8/4pk1p/7R/4P3/5K2/8 w - - 0 3
+  Initial Stockfish candidate scan:
+    1. Kf3       eval +7.20 | PV: 3. Kf3 e4+ 4. Rxe4 Kg5 5. Re5+ Kf6 6. Kf4 Kg6
+    2. Rxh5+     eval +7.19 | PV: 3. Rxh5+ Kg6 4. Rxe5 Kf6 5. Re4 Kg6 6. Kg3 Kf5
+    3. Kg3       eval +7.18 | PV: 3. Kg3 Kg6 4. Rh2 h4+ 5. Kf3 Kf5 6. Rxh4 e4+
+  Preferred move: Kf3 | paired eval: +7.21
+  Lesson move:    Kf3 | paired eval: +7.21
+  Preferred PV: 3. Kf3 Kg5 4. Rh1 h4 5. Ke4 Kf6 6. Rh3 Kf7 7. Rxh4 Ke6
+  Lesson PV:    3. Kf3 Kg5 4. Rh1 h4 5. Ke4 Kf6 6. Rh3 Kf7 7. Rxh4 Ke6
+  Paired-search difference: 0.00 pawns
+
+  Before 3...e4+ (Black to move)
+  FEN: 8/8/8/4pk1p/7R/4PK2/8/8 b - - 1 3
+  Initial Stockfish candidate scan:
+    1. Kg5       eval -36.34 | PV: 3... Kg5 4. Rh1 h4 5. Ke4 Kg4 6. Kxe5 Kf3 7. e4
+    2. e4+       eval -54.02 | PV: 3... e4+ 4. Rxe4 Kg5 5. Re5+ Kh6 6. Kf4 h4 7. Rg5
+    3. Ke6       eval -59.53 | PV: 3... Ke6 4. Ke4 Kd6 5. Kf5 Kd5 6. e4+ Kd4 7. Kf6
+  Preferred move: Kg5 | paired eval: -59.57
+  Lesson move:    e4+ | paired eval: -59.60
+  Preferred PV: 3... Kg5 4. Rh1 h4 5. Ke4 h3 6. Rxh3 Kf6 7. Rh5 Ke6 8. Rxe5+
+  Lesson PV:    3... e4+ 4. Rxe4 Kg5 5. Ra4 Kf5 6. Ra5+ Ke6 7. Kf4 h4 8. Rh5
+  Paired-search difference: 0.03 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 4.Kg3 (White to move)
+  FEN: 8/8/8/5k1p/4p2R/4PK2/8/8 w - - 0 4
+  Initial Stockfish candidate scan:
+    1. Kg2       eval +59.95 | PV: 4. Kg2 Kg6 5. Rxe4 Kg5 6. Kg3 Kg6 7. Rh4 Kg5
+    2. Kg3       eval +59.94 | PV: 4. Kg3 Kg5 5. Rxe4 Kg6 6. Rh4 Kg5 7. Rh1 Kg6
+    3. Rxe4      eval +59.93 | PV: 4. Rxe4 Kg5 5. Kg3 Kg6 6. Rh4 Kg5 7. Rh1 Kg6
+  Preferred move: Kg2 | paired eval: +60.19
+  Lesson move:    Kg3 | paired eval: +60.18
+  Preferred PV: 4. Kg2 Kg5 5. Kg3 Kf5 6. Rxh5+ Kg6 7. Re5 Kh7 8. Kf4 Kg8
+  Lesson PV:    4. Kg3 Kg5 5. Rh3 Kg6 6. Kf4 Kh6 7. Rh1 h4 8. Rxh4+ Kg6
+  Paired-search difference: 0.01 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 4...Kg5 (Black to move)
+  FEN: 8/8/8/5k1p/4p2R/4P1K1/8/8 b - - 1 4
+  Initial Stockfish candidate scan:
+    1. Ke5       eval -60.23 | PV: 4... Ke5 5. Rh2 Kf6 6. Kf4 h4 7. Rxh4 Kg6 8. Rh3
+    2. Kg6       eval -60.24 | PV: 4... Kg6 5. Rxe4 Kf7 6. Rh4 Ke8 7. Kf3 Ke7 8. Kf4
+    3. Kf6       eval -60.25 | PV: 4... Kf6 5. Kf4 Kg6 6. Rh2 h4 7. Rxh4 Kf6 8. Kxe4
+  Preferred move: Ke5 | paired eval: -60.87
+  Lesson move:    Kg5 | paired eval: -60.86
+  Preferred PV: 4... Ke5 5. Rxh5+ Kf6 6. Kf4 Ke6 7. Kxe4 Kf6 8. Kf4 Kg7 9. e4
+  Lesson PV:    4... Kg5 5. Rh2 h4+ 6. Rxh4 Kf5 7. Rh5+ Kg6 8. Re5 Kh6 9. Kf4
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 5.Rh2 (White to move)
+  FEN: 8/8/8/6kp/4p2R/4P1K1/8/8 w - - 2 5
+  Initial Stockfish candidate scan:
+    1. Rh1       eval +60.98 | PV: 5. Rh1 Kf5 6. Rxh5+ Ke6 7. Kf4 Kd6 8. Kxe4 Kd7
+    2. Rh2       eval +60.98 | PV: 5. Rh2 Kf5 6. Rh4 Kg5 7. Rh1 Kf5 8. Rxh5+ Ke6
+    3. Rxe4      eval +60.98 | PV: 5. Rxe4 Kf5 6. Rd4 h4+ 7. Rxh4 Ke5 8. Rh5+ Ke4
+  Preferred move: Rh1 | paired eval: +71.62
+  Lesson move:    Rh2 | paired eval: +71.62
+  Preferred PV: 5. Rh1 Kh6 6. Kf4 h4 7. Rxh4+ Kg6 8. Kxe4 Kg5 9. Rh3 Kg4
+  Lesson PV:    5. Rh2 Kg6 6. Kf4 Kh6 7. Rh4 Kg6 8. Rh1 h4 9. Rxh4 Kf6
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 5...h4+ (Black to move)
+  FEN: 8/8/8/6kp/4p3/4P1K1/7R/8 b - - 3 5
+  Initial Stockfish candidate scan:
+    1. Kh6       eval -69.14 | PV: 5... Kh6 6. Kf4 Kg6 7. Rh3 Kf6 8. Rh4 Ke7 9. Kxe4
+    2. h4+       eval -69.38 | PV: 5... h4+ 6. Rxh4 Kf5 7. Rh5+ Kf6 8. Kf4 Ke7 9. Kf5
+    3. Kg6       eval -69.86 | PV: 5... Kg6 6. Kf4 Kf7 7. Rxh5 Kf6 8. Kxe4 Ke7 9. Kf5
+  Preferred move: Kh6 | paired eval: -59.96
+  Lesson move:    h4+ | paired eval: mated in 20
+  Preferred PV: 5... Kh6 6. Kf4 Kg6 7. Rh3 h4 8. Rxh4 Kf6 9. Rh3 Ke7 10. Kxe4
+  Lesson PV:    5... h4+ 6. Rxh4 Kf5 7. Rh5+ Kf6 8. Kf4 Ke6 9. Kxe4 Kf6 10. Kf4
+  Lesson move allows forced mate in 20.
+  REVIEW FLAG: Inspect forced-mate implications and the full line.
+
+  Before 6.Rxh4 (White to move)
+  FEN: 8/8/8/6k1/4p2p/4P1K1/7R/8 w - - 0 6
+  Initial Stockfish candidate scan:
+    1. Kh3       eval +63.83 | PV: 6. Kh3 Kf5 7. Kxh4 Kg6 8. Kg3 Kg5 9. Rh3 Kf5
+    2. Rxh4      eval +63.83 | PV: 6. Rxh4 Kf5 7. Rh6 Ke5 8. Rh1 Ke6 9. Kf4 Kd5
+    3. Kf2       eval +39.15 | PV: 6. Kf2 Kg4 7. Rh1 Kg5 8. Ra1 Kg4 9. Rg1+ Kf5
+  Preferred move: Kh3 | paired eval: +63.29
+  Lesson move:    Rxh4 | paired eval: +63.43
+  Preferred PV: 6. Kh3 Kf5 7. Rh1 Kg5 8. Rg1+ Kf5 9. Kxh4 Ke6 10. Rh1 Kd5
+  Lesson PV:    6. Rxh4 Kf5 7. Rh1 Kg5 8. Rh8 Kf5 9. Rh5+ Ke6 10. Kf4 Kd6
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 6...Kf6 (Black to move)
+  FEN: 8/8/8/6k1/4p2R/4P1K1/8/8 b - - 0 6
+  Initial Stockfish candidate scan:
+    1. Kf6       eval -64.10 | PV: 6... Kf6 7. Kg4 Ke6 8. Rh1 Kd6 9. Kf5 Kd5 10. Rh4
+    2. Kf5       eval -64.12 | PV: 6... Kf5 7. Rh8 Kg5 8. Rh3 Kf5 9. Rh5+ Ke6 10. Kf4
+    3. Kg6       eval -64.21 | PV: 6... Kg6 7. Rh1 Kf5 8. Rh5+ Ke6 9. Kf4 Kd6 10. Kf5
+  Preferred move: Kf6 | paired eval: -64.49
+  Lesson move:    Kf6 | paired eval: -64.49
+  Preferred PV: 6... Kf6 7. Rh7 Kg6 8. Rh2 Kg5 9. Rh3 Kf5 10. Rh5+ Ke6 11. Kg4
+  Lesson PV:    6... Kf6 7. Rh7 Kg6 8. Rh2 Kg5 9. Rh3 Kf5 10. Rh5+ Ke6 11. Kg4
+  Paired-search difference: 0.00 pawns
+
+  Final FEN: 8/8/5k2/8/4p2R/4P1K1/8/8 w - - 1 7
+  Final status: ongoing
+
+LESSON 12: Rook on Seventh
+Module: Rook Endgames | Level: Intermediate
+
+  Before 1.Rxb7 (White to move)
+  FEN: 4k3/Rp5p/8/8/8/8/8/6K1 w - - 0 1
+  Initial Stockfish candidate scan:
+    1. Rxb7      eval +7.34 | PV: 1. Rxb7 h6 2. Kh2 Kd8 3. Kg3 Kc8 4. Rh7 Kd8
+    2. Kg2       eval +5.21 | PV: 1. Kg2 Kd7 2. Rxb7+ Kc6 3. Rg7 Kd5 4. Kf2 Ke4
+    3. Kh2       eval +5.11 | PV: 1. Kh2 Kd7 2. Rxb7+ Kc6 3. Rb4 Kd5 4. Rh4 h5
+  Preferred move: Rxb7 | paired eval: +28.72
+  Lesson move:    Rxb7 | paired eval: +28.72
+  Preferred PV: 1. Rxb7 h6 2. Kf2 Kd8 3. Kf3 Ke8 4. Kg3 Kf8 5. Ra7 Ke8
+  Lesson PV:    1. Rxb7 h6 2. Kf2 Kd8 3. Kf3 Ke8 4. Kg3 Kf8 5. Ra7 Ke8
+  Paired-search difference: 0.00 pawns
+
+  Before 1...h6 (Black to move)
+  FEN: 4k3/1R5p/8/8/8/8/8/6K1 b - - 0 1
+  Initial Stockfish candidate scan:
+    1. h6        eval -61.04 | PV: 1... h6 2. Kf2 Kd8 3. Kf3 Kc8 4. Rh7 Kb8 5. Ke4
+    2. Kf8       eval -61.88 | PV: 1... Kf8 2. Kh2 Kg8 3. Ra7 Kf8 4. Kg3 Kg8 5. Kf4
+    3. h5        eval -63.90 | PV: 1... h5 2. Kh2 Kf8 3. Kg2 h4 4. Kh3 Ke8 5. Kxh4
+  Preferred move: h6 | paired eval: -64.03
+  Lesson move:    h6 | paired eval: -64.03
+  Preferred PV: 1... h6 2. Kf2 Kf8 3. Kf3 Kg8 4. Ra7 h5 5. Ke4 Kf8 6. Kf4
+  Lesson PV:    1... h6 2. Kf2 Kf8 3. Kf3 Kg8 4. Ra7 h5 5. Ke4 Kf8 6. Kf4
+  Paired-search difference: 0.00 pawns
+
+  Before 2.Kf2 (White to move)
+  FEN: 4k3/1R6/7p/8/8/8/8/6K1 w - - 0 2
+  Initial Stockfish candidate scan:
+    1. Kg2       eval mate in 17 | PV: 2. Kg2 Kd8 3. Kg3 h5 4. Rh7 Ke8 5. Kf4 Kd8
+    2. Rh7       eval +60.86 | PV: 2. Rh7 Kf8 3. Ra7 h5 4. Kg2 Ke8 5. Kg3 Kf8
+    3. Kf2       eval +60.49 | PV: 2. Kf2 Kd8 3. Ra7 Ke8 4. Rh7 Kf8 5. Kg2 Ke8
+  Preferred move: Kg2 | paired eval: mate in 18
+  Lesson move:    Kf2 | paired eval: mate in 17
+  Preferred PV: 2. Kg2 Kd8 3. Rh7 Ke8 4. Kh3 Kf8 5. Ra7 Ke8 6. Kg4 Kf8
+  Lesson PV:    2. Kf2 Kd8 3. Kg3 Ke8 4. Kf4 h5 5. Kg3 Kd8 6. Kh4 Ke8
+  Both moves retain a forced mate in this search.
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 2...Kd8 (Black to move)
+  FEN: 4k3/1R6/7p/8/8/8/5K2/8 b - - 1 2
+  Initial Stockfish candidate scan:
+    1. Kf8       eval mated in 16 | PV: 2... Kf8 3. Kf3 Ke8 4. Kf4 h5 5. Kg3 Kd8 6. Kh4
+    2. Kd8       eval -62.71 | PV: 2... Kd8 3. Kf3 Kc8 4. Rh7 Kd8 5. Ke4 Ke8 6. Kf5
+    3. h5        eval -63.29 | PV: 2... h5 3. Rh7 h4 4. Kg2 Kd8 5. Kh3 Kc8 6. Rg7
+  Preferred move: Kf8 | paired eval: -63.74
+  Lesson move:    Kd8 | paired eval: -63.84
+  Preferred PV: 2... Kf8 3. Ra7 Ke8 4. Rg7 Kd8 5. Kg2 Kc8 6. Kf3 Kd8 7. Ra7
+  Lesson PV:    2... Kd8 3. Kg3 Kc8 4. Rg7 Kd8 5. Rh7 Kc8 6. Kf3 Kd8 7. Ra7
+  Paired-search difference: 0.10 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 3.Kf3 (White to move)
+  FEN: 3k4/1R6/7p/8/8/8/5K2/8 w - - 2 3
+  Initial Stockfish candidate scan:
+    1. Kg3       eval mate in 15 | PV: 3. Kg3 Kc8 4. Rh7 h5 5. Kf4 Kd8 6. Kf5 Kc8
+    2. Rh7       eval +59.16 | PV: 3. Rh7 Ke8 4. Ra7 Kd8 5. Ke3 Ke8 6. Kf4 Kd8
+    3. Kf1       eval +59.16 | PV: 3. Kf1 Kc8 4. Rg7 Kd8 5. Kg2 Kc8 6. Kf3 Kd8
+  Preferred move: Kg3 | paired eval: +59.30
+  Lesson move:    Kf3 | paired eval: +59.81
+  Preferred PV: 3. Kg3 Kc8 4. Rg7 Kd8 5. Kh4 Ke8 6. Rb7 Kf8 7. Ra7 Ke8
+  Lesson PV:    3. Kf3 Kc8 4. Ra7 Kd8 5. Ke4 h5 6. Kf4 Ke8 7. Rb7 Kf8
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 3...Kc8 (Black to move)
+  FEN: 3k4/1R6/7p/8/8/5K2/8/8 b - - 3 3
+  Initial Stockfish candidate scan:
+    1. h5        eval -61.38 | PV: 3... h5 4. Kg2 Ke8 5. Kh3 Kd8 6. Rf7 Kc8 7. Rh7
+    2. Kc8       eval -61.54 | PV: 3... Kc8 4. Ra7 h5 5. Rh7 h4 6. Rg7 h3 7. Kg3
+    3. Ke8       eval -61.54 | PV: 3... Ke8 4. Kg4 Kd8 5. Rh7 Kc8 6. Kf4 Kd8 7. Kf3
+  Preferred move: h5 | paired eval: -91.65
+  Lesson move:    Kc8 | paired eval: -62.91
+  Preferred PV: 3... h5 4. Rh7 Ke8 5. Kg3 Kd8 6. Rg7 Ke8 7. Kh4 Kd8 8. Ra7
+  Lesson PV:    3... Kc8 4. Rh7 Kd8 5. Rg7 Ke8 6. Kf4 Kf8 7. Ra7 Ke8 8. Kf5
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 4.Rf7 (White to move)
+  FEN: 2k5/1R6/7p/8/8/5K2/8/8 w - - 4 4
+  Initial Stockfish candidate scan:
+    1. Rh7       eval mate in 12 | PV: 4. Rh7 Kd8 5. Kg3 Ke8 6. Kg4 Kd8 7. Kh5 Ke8
+    2. Rg7       eval mate in 13 | PV: 4. Rg7 h5 5. Kg3 Kd8 6. Kh4 Ke8 7. Rh7 Kf8
+    3. Rf7       eval mate in 14 | PV: 4. Rf7 h5 5. Kg3 Kd8 6. Kh4 Ke8 7. Rh7 Kf8
+  Preferred move: Rh7 | paired eval: mate in 12
+  Lesson move:    Rf7 | paired eval: mate in 13
+  Preferred PV: 4. Rh7 Kd8 5. Kg3 Ke8 6. Kg4 Kd8 7. Kh5 Ke8 8. Kxh6 Kf8
+  Lesson PV:    4. Rf7 h5 5. Kg3 Kd8 6. Kh4 Ke8 7. Rh7 Kf8 8. Kxh5 Ke8
+  Both retain mate; lesson move is slower (mate in 13 vs 12).
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 4...Kd8 (Black to move)
+  FEN: 2k5/5R2/7p/8/8/5K2/8/8 b - - 5 4
+  Initial Stockfish candidate scan:
+    1. h5        eval mated in 12 | PV: 4... h5 5. Kg3 Kd8 6. Kh4 Ke8 7. Rh7 Kf8 8. Kxh5
+    2. Kb8       eval mated in 14 | PV: 4... Kb8 5. Kg4 Kc8 6. Kh5 Kd8 7. Rh7 Ke8 8. Kg6
+    3. Kd8       eval mated in 14 | PV: 4... Kd8 5. Rb7 Kc8 6. Rh7 Kd8 7. Kg3 Ke8 8. Kg4
+  Preferred move: h5 | paired eval: mated in 13
+  Lesson move:    Kd8 | paired eval: mated in 13
+  Preferred PV: 4... h5 5. Kg3 Kd8 6. Kh4 Ke8 7. Rb7 Kd8 8. Kxh5 Kc8 9. Rh7
+  Lesson PV:    4... Kd8 5. Kg4 Ke8 6. Rb7 Kd8 7. Kh5 Ke8 8. Kxh6 Kf8 9. Kg6
+  Both moves remain in a forced-mate-losing position.
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 5.Rh7 (White to move)
+  FEN: 3k4/5R2/7p/8/8/5K2/8/8 w - - 6 5
+  Initial Stockfish candidate scan:
+    1. Kg4       eval mate in 13 | PV: 5. Kg4 Ke8 6. Rb7 Kd8 7. Kh5 Ke8 8. Kxh6 Kf8
+    2. Rb7       eval mate in 15 | PV: 5. Rb7 Ke8 6. Kg4 Kd8 7. Rh7 Ke8 8. Kf5 h5
+    3. Rh7       eval mate in 15 | PV: 5. Rh7 h5 6. Ke4 h4 7. Rxh4 Kc7 8. Rh6 Kb7
+  Preferred move: Kg4 | paired eval: mate in 11
+  Lesson move:    Rh7 | paired eval: mate in 12
+  Preferred PV: 5. Kg4 Ke8 6. Rh7 Kd8 7. Kh5 Ke8 8. Kxh6 Kd8 9. Kg6 Ke8
+  Lesson PV:    5. Rh7 h5 6. Kg3 Ke8 7. Kh4 Kd8 8. Kxh5 Ke8 9. Kg6 Kf8
+  Both retain mate; lesson move is slower (mate in 12 vs 11).
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 5...Ke8 (Black to move)
+  FEN: 3k4/7R/7p/8/8/5K2/8/8 b - - 7 5
+  Initial Stockfish candidate scan:
+    1. h5        eval mated in 11 | PV: 5... h5 6. Kg3 Ke8 7. Kh4 Kd8 8. Kxh5 Ke8 9. Kg6
+    2. Ke8       eval mated in 10 | PV: 5... Ke8 6. Kg4 Kd8 7. Kh5 Ke8 8. Kxh6 Kd8 9. Kg6
+    3. Kc8       eval mated in 10 | PV: 5... Kc8 6. Kg4 Kd8 7. Kh5 Ke8 8. Kxh6 Kd8 9. Kg6
+  Preferred move: h5 | paired eval: mated in 11
+  Lesson move:    Ke8 | paired eval: mated in 10
+  Preferred PV: 5... h5 6. Kg3 Ke8 7. Kh4 Kd8 8. Kxh5 Ke8 9. Kg6 Kf8 10. Kf5
+  Lesson PV:    5... Ke8 6. Kg4 Kd8 7. Kh5 Ke8 8. Kxh6 Kd8 9. Kg6 Ke8 10. Kf6
+  Both moves remain in a forced-mate-losing position.
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 6.Kf4 (White to move)
+  FEN: 4k3/7R/7p/8/8/5K2/8/8 w - - 8 6
+  Initial Stockfish candidate scan:
+    1. Kg4       eval mate in 10 | PV: 6. Kg4 Kd8 7. Kh5 Ke8 8. Kxh6 Kf8 9. Kg6 Ke8
+    2. Kf4       eval mate in 14 | PV: 6. Kf4 h5 7. Ke5 h4 8. Ke6 Kd8 9. Kd6 Ke8
+    3. Ke4       eval mate in 14 | PV: 6. Ke4 h5 7. Kd5 Kd8 8. Ke6 h4 9. Kd6 Ke8
+  Preferred move: Kg4 | paired eval: mate in 10
+  Lesson move:    Kf4 | paired eval: mate in 14
+  Preferred PV: 6. Kg4 Kd8 7. Kh5 Ke8 8. Kxh6 Kd8 9. Kg6 Ke8 10. Kf6 Kd8
+  Lesson PV:    6. Kf4 h5 7. Ke5 h4 8. Ke6 Kd8 9. Kd6 Ke8 10. Rxh4 Kf7
+  Both retain mate; lesson move is slower (mate in 14 vs 10).
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 6...Kd8 (Black to move)
+  FEN: 4k3/7R/7p/8/5K2/8/8/8 b - - 9 6
+  Initial Stockfish candidate scan:
+    1. h5        eval mated in 13 | PV: 6... h5 7. Ke5 h4 8. Ke6 Kd8 9. Kd6 Ke8 10. Rxh4
+    2. Kd8       eval mated in 11 | PV: 6... Kd8 7. Kg4 Ke8 8. Kh5 Kd8 9. Kxh6 Kc8 10. Kg6
+    3. Kf8       eval mated in 11 | PV: 6... Kf8 7. Kf5 Ke8 8. Kg4 Kd8 9. Kh5 Kc8 10. Kxh6
+  Preferred move: h5 | paired eval: mated in 11
+  Lesson move:    Kd8 | paired eval: mated in 11
+  Preferred PV: 6... h5 7. Kg5 h4 8. Kxh4 Kd8 9. Kh5 Kc8 10. Kg6 Kd8 11. Kf5
+  Lesson PV:    6... Kd8 7. Kg4 Ke8 8. Kh5 Kd8 9. Kxh6 Kc8 10. Kg6 Kd8 11. Kf5
+  Both moves remain in a forced-mate-losing position.
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Final FEN: 3k4/7R/7p/8/5K2/8/8/8 w - - 10 7
+  Final status: ongoing
+
+LESSON 13: Wrong-Coloured Bishop
+Module: Queen and Minor-Piece Endgames | Level: Advanced
+
+  Before 1.h7 (White to move)
+  FEN: 7k/8/6KP/8/8/8/8/1B6 w - - 0 1
+  Initial Stockfish candidate scan:
+    1. Kf6       eval +0.86 | PV: 1. Kf6 Kg8 2. Ke5 Kh8 3. Kf4 Kg8 4. Bc2 Kh8
+    2. Bd3       eval +0.66 | PV: 1. Bd3 Kg8 2. Kh5 Kh8 3. Bb1 Kg8 4. Kg6 Kh8
+    3. Kh5       eval +0.66 | PV: 1. Kh5 Kg8 2. Kg6 Kh8 3. Kf6 Kg8 4. Ke5 Kh8
+  Preferred move: Kf6 | paired eval: +0.90
+  Lesson move:    h7 | paired eval: +0.00
+  Preferred PV: 1. Kf6 Kg8 2. Ke5 Kh8 3. Kf4 Kg8 4. Bc2 Kh8 5. Be4 Kg8
+  Lesson PV:    1. h7
+  Paired-search difference: 0.90 pawns
+  REVIEW FLAG: Lesson move trails by at least 0.80 pawns; inspect alternatives.
+  Result after move: STALEMATE.
+
+  Final FEN: 7k/7P/6K1/8/8/8/8/1B6 b - - 0 1
+  Final status: stalemate
+
+LESSON 14: Bishop vs Knight
+Module: Queen and Minor-Piece Endgames | Level: Intermediate
+
+  Before 1.Bd2 (White to move)
+  FEN: 8/8/2n1k3/4p3/P3K3/8/8/2B5 w - - 0 1
+  Initial Stockfish candidate scan:
+    1. Bb2       eval +0.01 | PV: 1. Bb2 Kd6 2. Bc3 Kc5 3. Kf5 Kd5 4. Kf6 e4
+    2. Ba3       eval +0.00 | PV: 1. Ba3 Na5 2. Bb4 Nb3 3. Kd3 Kd5 4. Ke2 Nc1+
+    3. Bd2       eval +0.00 | PV: 1. Bd2 Kd6 2. Be3 Na5 3. Ba7 Nb3 4. Bf2 Na5
+  Preferred move: Bb2 | paired eval: +0.01
+  Lesson move:    Bd2 | paired eval: +0.00
+  Preferred PV: 1. Bb2 Kd6 2. Ba3+ Ke6 3. Bf8 Na5 4. Bc5 Nc6 5. Bf2 Na5
+  Lesson PV:    1. Bd2 Kd6 2. Be3 Na5 3. Ba7 Nb3 4. Ke3 Na5
+  Paired-search difference: 0.01 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 1...Nd4 (Black to move)
+  FEN: 8/8/2n1k3/4p3/P3K3/8/3B4/8 b - - 1 1
+  Initial Stockfish candidate scan:
+    1. Nd8       eval +0.00 | PV: 1... Nd8 2. Be3 Nb7 3. Bg1 Na5 4. Bc5 Nc4 5. Bb4
+    2. Kd6       eval +0.00 | PV: 1... Kd6 2. Be3 Ke6 3. Bb6 Kd6
+    3. Nb8       eval +0.00 | PV: 1... Nb8 2. Kd3 Kd5 3. Kc3 Nc6 4. Be3 Na5 5. Bf2
+  Preferred move: Nd8 | paired eval: +0.00
+  Lesson move:    Nd4 | paired eval: +0.00
+  Preferred PV: 1... Nd8 2. Ba5 Nb7 3. Bb4 Nd6+ 4. Bxd6 Kxd6 5. a5 Kc6 6. Kxe5
+  Lesson PV:    1... Nd4 2. Ba5 Kd6 3. Bb4+ Kc6 4. Be7 Ne2 5. Kxe5 Nc1 6. Kd4
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 2.Kd3 (White to move)
+  FEN: 8/8/4k3/4p3/P2nK3/8/3B4/8 w - - 2 2
+  Initial Stockfish candidate scan:
+    1. Bc3       eval +0.00 | PV: 2. Bc3 Nc6 3. Bb2 Kd6 4. Ba3+ Ke6 5. Bb2
+    2. Ba5       eval +0.00 | PV: 2. Ba5 Kd6 3. Bb4+ Kc6 4. Kxe5 Nb3 5. Bd6 Nc5
+    3. Bb4       eval +0.00 | PV: 2. Bb4 Nb3 3. Bf8 Nd2+ 4. Kd3 Nb3
+  Preferred move: Bc3 | paired eval: +0.00
+  Lesson move:    Kd3 | paired eval: +0.00
+  Preferred PV: 2. Bc3 Nc6 3. Be1 Kd6 4. Bf2 Nb4 5. Ba7 Na6 6. Bb6 Nc5+
+  Lesson PV:    2. Kd3 Kd5 3. Kc3 Nf5 4. Kb4 Nd4
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 2...Kd5 (Black to move)
+  FEN: 8/8/4k3/4p3/P2n4/3K4/3B4/8 b - - 3 2
+  Initial Stockfish candidate scan:
+    1. Nb3       eval +0.00 | PV: 2... Nb3 3. Be3 Kd5 4. Kc3 Nd4 5. Kd3
+    2. Kd5       eval +0.00 | PV: 2... Kd5 3. Kc3 Nf5 4. Kb4 Nd4
+    3. Kd6       eval +0.00 | PV: 2... Kd6 3. Kc4 Kc6 4. Bb4 Kb6 5. Bc3 Nc6 6. Kd5
+  Preferred move: Nb3 | paired eval: +0.00
+  Lesson move:    Kd5 | paired eval: +0.00
+  Preferred PV: 2... Nb3 3. Be3 Kd5 4. Kc3 Nd4 5. Bd2 Kc5 6. Be3 Kd5
+  Lesson PV:    2... Kd5 3. Kc3 Kc5 4. Be3 Kb6 5. Bxd4+ exd4+ 6. Kc4 Ka6 7. Kxd4
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 3.Be3 (White to move)
+  FEN: 8/8/8/3kp3/P2n4/3K4/3B4/8 w - - 4 3
+  Initial Stockfish candidate scan:
+    1. Kc3       eval +0.00 | PV: 3. Kc3 Nc6 4. Bh6 Kc5 5. Be3+ Nd4 6. Bf2 Kb6
+    2. Be3       eval +0.00 | PV: 3. Be3 e4+ 4. Kc3 Nf5 5. Bf2 e3 6. Bxe3 Nxe3
+    3. Bh6       eval -0.04 | PV: 3. Bh6 Nf5 4. Bc1 e4+ 5. Kc3 Kc5 6. Bd2 e3
+  Preferred move: Kc3 | paired eval: +0.00
+  Lesson move:    Be3 | paired eval: +0.00
+  Preferred PV: 3. Kc3 Nf5 4. Be1 Ne3 5. Bd2
+  Lesson PV:    3. Be3 Nf5 4. Bf2 Kc6 5. Kc3 Kb7 6. Bc5 Ka6 7. Kb4 e4
+  Paired-search difference: 0.00 pawns
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Final FEN: 8/8/8/3kp3/P2n4/3KB3/8/8 b - - 5 3
+  Final status: ongoing
+
+LESSON 15: Queen & King Mate
+Module: Essential Checkmates | Level: Beginner
+
+  Before 1.Qg5+ (White to move)
+  FEN: 6k1/8/5K2/5Q2/8/8/8/8 w - - 0 1
+  Initial Stockfish candidate scan:
+    1. Qg6+      eval mate in 2 | PV: 1. Qg6+ Kf8 2. Qf7#
+    2. Qh5       eval mate in 2 | PV: 1. Qh5 Kf8 2. Qh8#
+    3. Qh3       eval mate in 2 | PV: 1. Qh3 Kf8 2. Qh8#
+  Preferred move: Qg6+ | paired eval: mate in 2
+  Lesson move:    Qg5+ | paired eval: mate in 3
+  Preferred PV: 1. Qg6+ Kf8 2. Qf7#
+  Lesson PV:    1. Qg5+ Kf8 2. Qg7+ Ke8 3. Qe7#
+  Both retain mate; lesson move is slower (mate in 3 vs 2).
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 1...Kh8 (Black to move)
+  FEN: 6k1/8/5K2/6Q1/8/8/8/8 b - - 1 1
+  Initial Stockfish candidate scan:
+    1. Kf8       eval mated in 2 | PV: 1... Kf8 2. Qg7+ Ke8 3. Qe7#
+    2. Kh8       eval mated in 1 | PV: 1... Kh8 2. Qg7#
+    3. Kh7       eval mated in 1 | PV: 1... Kh7 2. Qg7#
+  Preferred move: Kf8 | paired eval: mated in 2
+  Lesson move:    Kh8 | paired eval: mated in 1
+  Preferred PV: 1... Kf8 2. Qg7+ Ke8 3. Qe7#
+  Lesson PV:    1... Kh8 2. Qg7#
+  Both moves remain in a forced-mate-losing position.
+  NOTE: Preferred move differs, but the score gap is small or mate-aware.
+
+  Before 2.Qg7# (White to move)
+  FEN: 7k/8/5K2/6Q1/8/8/8/8 w - - 2 2
+  Initial Stockfish candidate scan:
+    1. Qg7#      eval mate in 1 | PV: 2. Qg7#
+    2. Qg4       eval mate in 2 | PV: 2. Qg4 Kh7 3. Qg7#
+    3. Kf7       eval mate in 2 | PV: 2. Kf7 Kh7 3. Qg7#
+  Preferred move: Qg7# | paired eval: mate in 1
+  Lesson move:    Qg7# | paired eval: mate in 1
+  Preferred PV: 2. Qg7#
+  Lesson PV:    2. Qg7#
+  Both moves retain a forced mate in this search.
+  Result after move: CHECKMATE.
+
+  Final FEN: 7k/6Q1/5K2/8/8/8/8/8 b - - 3 2
+  Final status: checkmate
+
+========================================================================================
+AUDIT COMPLETE | Lessons: 15 | Errors: 0 | Review flags: 6 | Notes: 65
+This checks legal scripted moves and engine preferences. It does NOT certify explanations or teaching quality.

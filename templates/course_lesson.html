@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+{% include '_course_head.html' %}
+<title>{{ lesson.title }} | {{ course.title }} | ChessArenaX</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/chessboard-js/1.0.0/chessboard-1.0.0.min.css">
+<link rel="stylesheet" href="{{ url_for('static', filename='click_move.css') }}">
+<style>
+  .lesson-grid { display:grid; grid-template-columns: minmax(0, 1fr) minmax(300px, 460px); gap:22px; align-items:start; }
+  @media (max-width: 860px) { .lesson-grid { grid-template-columns: 1fr; } }
+  #board { width:100%; }
+  .prompt { font-weight:700; margin:0 0 8px; }
+  #ex-status { min-height:1.4em; font-weight:700; margin:8px 0; }
+  #ex-status.bad { color:#b42318; } #ex-status.good { color:#067647; }
+  .steps { font-size:0.92rem; line-height:1.5; }
+  .steps li { margin-bottom:6px; }
+  .steps .label { font-weight:800; color:var(--muted); }
+  .hl { box-shadow: inset 0 0 0 4px rgba(247, 214, 111, 0.9); }
+  .ex-meta { font-size:0.85rem; color:var(--muted); }
+  .para { line-height:1.6; }
+</style>
+</head>
+<body>
+{% include '_rooms_nav.html' %}
+<main class="wrap">
+  <div class="crumbs"><a href="{{ url_for('courses.courses_home') }}">Courses</a> / <a href="{{ url_for('courses.course_overview', slug=course.slug) }}">{{ course.title }}</a> / Lesson {{ lesson.number }}</div>
+  <div class="lesson-grid">
+    <section>
+      <div class="card">
+        <h1>Lesson {{ lesson.number }}: {{ lesson.title }}</h1>
+        {% for p in lesson.paragraphs %}<p class="para">{{ p }}</p>{% endfor %}
+        <div id="completionSlot"></div>
+      </div>
+      <div class="card lesson-list">
+        <h2>All lessons</h2>
+        {% for l in lessons %}
+        <a class="{{ 'current' if l.number == lesson.number else '' }}" href="{{ url_for('courses.course_lesson', slug=course.slug, number=l.number) }}">
+          <span><span class="num">{{ l.number }}.</span>{{ l.title }}</span>
+          {% if l.free %}<span class="badge free">Free</span>{% endif %}
+        </a>
+        {% endfor %}
+      </div>
+    </section>
+    <section>
+      <div class="card">
+        <h2>Exercises</h2>
+        <p class="prompt" id="ex-prompt"></p>
+        <div class="ex-meta" id="ex-meta"></div>
+        <div id="board"></div>
+        <p id="ex-status"></p>
+        <div class="row" style="display:flex;gap:8px;flex-wrap:wrap">
+          <button class="btn secondary" id="ex-hint" type="button">Hint</button>
+          <button class="btn secondary" id="ex-show" type="button">Show answer</button>
+          <button class="btn" id="ex-next" type="button" hidden>Next exercise</button>
+        </div>
+        <ol class="steps" id="ex-steps" hidden></ol>
+      </div>
+    </section>
+  </div>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/chessboard-js/1.0.0/chessboard-1.0.0.min.js"></script>
+<script src="{{ url_for('static', filename='click_move.js') }}"></script>
+<script src="{{ url_for('static', filename='progress.js') }}"></script>
+<script>
+  window.COURSE_LESSON = {
+    key: {{ ('course:' ~ course.slug ~ ':' ~ lesson.number) | tojson }},
+    exercises: {{ lesson.exercises | tojson }}
+  };
+</script>
+<script src="{{ url_for('static', filename='course_lesson.js') }}"></script>
+</body></html>

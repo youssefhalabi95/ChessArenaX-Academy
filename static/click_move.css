@@ -1,0 +1,20 @@
+/* Highlights for click-to-move on chessboard.js boards. */
+[data-square] { position: relative; }
+.cm-selected { box-shadow: inset 0 0 0 4px rgba(247, 214, 111, 0.95); }
+.cm-target::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 26%;
+  height: 26%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: rgba(23, 32, 51, 0.35);
+  pointer-events: none;
+}
+
+.completion-box { display:inline-flex; align-items:center; gap:6px; font:600 0.95rem Arial,Helvetica,sans-serif; color:#172033; cursor:pointer; margin:8px 0; }
+.completion-box input { width:18px; height:18px; }
+.completion-note { font-size:0.85rem; color:#667085; min-height:1em; }
+.completion-note a { color:#172033; }

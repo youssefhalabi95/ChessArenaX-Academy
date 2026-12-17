@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+{% include '_course_head.html' %}
+<title>Courses | ChessArenaX</title>
+</head>
+<body>
+{% include '_rooms_nav.html' %}
+<main class="wrap">
+  <h1>Courses</h1>
+  <p class="muted">One-hour courses on a single chess skill. Each course has a free first lesson.</p>
+  {% for course in courses %}
+  <section class="card">
+    <h2>{{ course.title }}</h2>
+    <p class="muted">{{ course.subtitle }}</p>
+    <p><span class="badge free">Lesson 1 free</span> &nbsp; {{ course.lessons|length }} lessons</p>
+    <a class="btn" href="{{ url_for('courses.course_overview', slug=course.slug) }}">Open course</a>
+  </section>
+  {% endfor %}
+</main>
+</body></html>

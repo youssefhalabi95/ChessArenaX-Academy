@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="csrf-token" content="{{ csrf_token() }}">
+  <meta name="description" content="Study practical chess endgames with guided lessons and computer practice.">
+  <title>ChessArenaX | Endgame Mastery</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/chessboard-js/1.0.0/chessboard-1.0.0.min.css">
+  <link rel="stylesheet" href="{{ url_for('static', filename='endgame.css') }}">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/chessboard-js/1.0.0/chessboard-1.0.0.min.js"></script>
+<link rel="stylesheet" href="{{ url_for('static', filename='click_move.css') }}">
+</head>
+<body>
+  {% include '_rooms_nav.html' %}
+  <header>
+    <div class="header-inner">
+      <div><div class="brand">ChessArena<span>X</span> Academy</div><div class="sub-brand">Endgame Mastery</div></div>
+      <a class="back" href="{{ url_for('endgame.endgame_home') }}">Endgame Home</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="intro">
+      <div class="eyebrow">15 guided lessons</div>
+      <h1>Endgame Mastery</h1>
+      <p>Master king activity, opposition, pawn technique, rook endgames, and essential checkmates with in-board walkthroughs and computer practice.</p>
+      <div class="mode-switch">
+        <button class="mode-button active" id="guidedModeButton" type="button">Guided lessons</button>
+        <button class="mode-button" id="computerModeButton" type="button">Play the computer</button>
+      </div>
+    </section>
+
+    <section class="workspace" id="guidedPanel">
+      <aside class="panel lesson-panel">
+        <h2>Lesson library <span id="completedCount">0/15 completed</span></h2>
+        <button class="small-button" id="resetAllProgressButton" type="button">Reset all progress</button>
+        <div id="moduleList" class="module-list">
+          {% for module in modules %}
+          <div class="module-heading">{{ module.name }} <span>{{ module.count }}</span></div>
+          <div class="lesson-list" data-module="{{ module.name }}"></div>
+          {% endfor %}
+        </div>
+      </aside>
+
+      <section class="panel lesson-content">
+        <div class="lesson-meta"><span id="lessonModule">Select a lesson</span><span id="lessonLevel"></span></div>
+        <h2 id="lessonTitle">Choose your first lesson</h2>
+        <p id="lessonObjective" class="objective">Your 15-lesson endgame course starts here.</p>
+        <div class="lesson-copy" id="lessonText">Select a lesson from the library to see its explanation and practice position.</div>
+
+        <div class="concept-grid">
+          <div class="concept-card">
+            <strong>Strategic idea</strong>
+            <p id="lessonStrategicIdea">Select a lesson to view the core strategic principle.</p>
+          </div>
+          <div class="concept-card">
+            <strong>Best move &amp; purpose</strong>
+            <p id="lessonBestMove">Select a lesson to inspect the key move and purpose.</p>
+          </div>
+          <div class="concept-card">
+            <strong>Opponent replies &amp; alternatives</strong>
+            <p id="lessonAlternatives">Select a lesson to compare defenses and alternatives.</p>
+          </div>
+          <div class="concept-card">
+            <strong>Endgame conclusion</strong>
+            <p id="lessonConclusion">Select a lesson to see the practical evaluation.</p>
+          </div>
+        </div>
+
+        <div class="task-box"><strong>Guided exercise</strong><p id="lessonTask">Choose a lesson to begin.</p></div>
+
+        <div class="board-area">
+          <div class="board-topline">
+            <span id="boardStatus">White to move</span>
+            <div class="topline-actions">
+              <button class="small-button" id="toggleCuesButton" type="button">Visual cues: On</button>
+              <button class="small-button" id="resetLessonButton" type="button">Reset position</button>
+            </div>
+          </div>
+
+          <!-- Integrated Board Stage: keeps the board central while showing in-board explanations & visual overlays -->
+          <div class="board-stage" id="guidedStage">
+            <div class="inboard-hud inboard-top" id="inboardTopBar" aria-live="polite">
+              <span class="hud-badge" id="boardModeBadge">Attempt mode</span>
+              <span class="hud-move" id="inboardMoveLabel">Interactive position</span>
+              <span class="hud-counter" id="solutionCounter"></span>
+            </div>
+
+            <div class="board-canvas-wrap">
+              <div id="chessBoard" class="chess-board" aria-label="Interactive chessboard"></div>
+              <svg id="guidedOverlaySvg" class="board-overlay-svg" viewBox="0 0 800 800" aria-hidden="true"></svg>
+            </div>
+
+            <div class="inboard-hud inboard-bottom" id="inboardExplanationPanel" aria-live="polite">
+              <div class="inboard-purpose" id="inboardPurposeText">Play on the board or launch the model line to step through move-by-move explanations inside the board area.</div>
+              <div class="inboard-explanation" id="solutionStepText">Press “Study model line” to walk through the complete solution with visual highlights and arrows.</div>
+              <div class="inboard-controls">
+                <div id="solutionVariationWrap" class="variation-picker hidden"><label for="solutionVariationSelect">Line</label><select id="solutionVariationSelect" aria-label="Choose model line"></select></div>
+                <button class="small-button primary" id="startSolutionButton" type="button">Study model line</button>
+                <button class="small-button hidden" id="solutionPrevButton" type="button">Previous</button>
+                <button class="small-button hidden" id="solutionPlayButton" type="button">Auto-play</button>
+                <button class="small-button hidden" id="solutionNextButton" type="button">Next</button>
+                <button class="small-button hidden" id="returnToExerciseButton" type="button">Attempt position</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="board-controls">
+            <button class="small-button" id="undoButton" type="button">Undo move</button>
+            <div id="completionSlot"></div>
+          </div>
+          <p class="board-help">Drag or tap pieces to play in Attempt mode, or use “Study model line” to step through the solution inside the board area.</p>
+        </div>
+      </section>
+    </section>
+
+    <section class="panel computer-panel hidden" id="computerPanel">
+      <div class="computer-intro">
+        <div>
+          <h2>Play against the computer</h2>
+          <p>Choose your side and difficulty level to play a legal game from the starting position.</p>
+        </div>
+        <div class="computer-options">
+          <label for="playerColor">Play as</label>
+          <select id="playerColor"><option value="w">White</option><option value="b">Black</option></select>
+          <label for="computerLevel">Level</label>
+          <select id="computerLevel">
+            <option value="beginner">Beginner</option>
+            <option value="intermediate" selected>Intermediate</option>
+            <option value="advanced">Advanced</option>
+          </select>
+          <button class="small-button" id="newGameButton" type="button">New game</button>
+        </div>
+      </div>
+      <div class="computer-layout">
+        <div class="board-area">
+          <div class="board-topline"><span id="computerStatus">Your turn</span></div>
+          <div id="computerBoard" class="chess-board" aria-label="Chessboard against computer"></div>
+          <div class="board-controls"><button class="small-button" id="computerUndoButton" type="button">Undo last turn</button></div>
+        </div>
+        <div class="panel side-panel">
+          <h3>Game moves</h3>
+          <ol id="moveList" class="move-list"></ol>
+          <p class="board-help">Choose a difficulty and play a full game against the ChessArenaX computer opponent.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="{{ url_for('static', filename='click_move.js') }}"></script>
+  <script src="{{ url_for('static', filename='progress.js') }}"></script>
+  <script src="{{ url_for('static', filename='endgame.js') }}"></script>
+<script src="{{ url_for('static', filename='learning.js') }}"></script>
+</body>
+</html>

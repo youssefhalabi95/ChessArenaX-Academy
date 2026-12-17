@@ -1,0 +1,12288 @@
+{
+ "trompowsky": {
+  "0": [
+   {
+    "ply": 1,
+    "played": "d4",
+    "best": "e4",
+    "loss": 0.27
+   },
+   {
+    "ply": 2,
+    "played": "Nf6",
+    "best": "d5",
+    "loss": 0.04
+   },
+   {
+    "ply": 3,
+    "played": "Bg5",
+    "best": "c4",
+    "loss": 0.12
+   },
+   {
+    "ply": 4,
+    "played": "Ne4",
+    "best": "c5",
+    "loss": 0.16
+   },
+   {
+    "ply": 5,
+    "played": "Bf4",
+    "best": "Bf4",
+    "loss": 0.0
+   },
+   {
+    "ply": 6,
+    "played": "d5",
+    "best": "d5",
+    "loss": 0.0
+   },
+   {
+    "ply": 7,
+    "played": "e3",
+    "best": "Nd2",
+    "loss": 0.0
+   },
+   {
+    "ply": 8,
+    "played": "c5",
+    "best": "c5",
+    "loss": 0.25
+   },
+   {
+    "ply": 9,
+    "played": "Nd2",
+    "best": "Bd3",
+    "loss": 0.07
+   },
+   {
+    "ply": 10,
+    "played": "Nxd2",
+    "best": "Nxd2",
+    "loss": 0.0
+   },
+   {
+    "ply": 11,
+    "played": "Qxd2",
+    "best": "Qxd2",
+    "loss": 0.0
+   },
+   {
+    "ply": 12,
+    "played": "Nc6",
+    "best": "cxd4",
+    "loss": 0.09
+   },
+   {
+    "ply": 13,
+    "played": "Nf3",
+    "best": "Nf3",
+    "loss": 0.0
+   },
+   {
+    "ply": 14,
+    "played": "e6",
+    "best": "cxd4",
+    "loss": 0.23
+   },
+   {
+    "ply": 15,
+    "played": "c3",
+    "best": "c3",
+    "loss": 0.06
+   },
+   {
+    "ply": 16,
+    "played": "Bd6",
+    "best": "c4",
+    "loss": 0.0
+   },
+   {
+    "ply": 17,
+    "played": "Bb5",
+    "best": "h4",
+    "loss": 0.01
+   },
+   {
+    "ply": 18,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.09
+   },
+   {
+    "ply": 19,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.06
+   },
+   {
+    "ply": 20,
+    "played": "c4",
+    "best": "f6",
+    "loss": 0.0
+   },
+   {
+    "ply": 21,
+    "played": "Rfe1",
+    "best": "Rfe1",
+    "loss": 0.1
+   },
+   {
+    "ply": 22,
+    "played": "Ne7",
+    "best": "Ne7",
+    "loss": 0.0
+   },
+   {
+    "ply": 23,
+    "played": "Ba4",
+    "best": "Ba4",
+    "loss": 0.0
+   },
+   {
+    "ply": 24,
+    "played": "a5",
+    "best": "Rb8",
+    "loss": 0.21
+   },
+   {
+    "ply": 25,
+    "played": "Bxd6",
+    "best": "h4",
+    "loss": 0.01
+   },
+   {
+    "ply": 26,
+    "played": "Qxd6",
+    "best": "Qxd6",
+    "loss": 0.15
+   },
+   {
+    "ply": 27,
+    "played": "e4",
+    "best": "e4",
+    "loss": 0.09
+   },
+   {
+    "ply": 28,
+    "played": "dxe4",
+    "best": "dxe4",
+    "loss": 0.03
+   },
+   {
+    "ply": 29,
+    "played": "Rxe4",
+    "best": "Ne5",
+    "loss": 0.0
+   },
+   {
+    "ply": 30,
+    "played": "b6",
+    "best": "b6",
+    "loss": 0.25
+   },
+   {
+    "ply": 31,
+    "played": "Bc2",
+    "best": "Rg4",
+    "loss": 0.3
+   },
+   {
+    "ply": 32,
+    "played": "Bb7",
+    "best": "Bb7",
+    "loss": 0.0
+   },
+   {
+    "ply": 33,
+    "played": "Rh4",
+    "best": "Rh4",
+    "loss": 0.04
+   },
+   {
+    "ply": 34,
+    "played": "f5",
+    "best": "Nf5",
+    "loss": 0.0
+   },
+   {
+    "ply": 35,
+    "played": "Ne5",
+    "best": "Ne5",
+    "loss": 0.07
+   },
+   {
+    "ply": 36,
+    "played": "b5",
+    "best": "b5",
+    "loss": 0.07
+   },
+   {
+    "ply": 37,
+    "played": "Re1",
+    "best": "Re1",
+    "loss": 0.0
+   },
+   {
+    "ply": 38,
+    "played": "Nc6",
+    "best": "Bd5",
+    "loss": 0.12
+   },
+   {
+    "ply": 39,
+    "played": "Rh3",
+    "best": "Rh3",
+    "loss": 0.08
+   },
+   {
+    "ply": 40,
+    "played": "Nxe5",
+    "best": "Nxe5",
+    "loss": null
+   }
+  ],
+  "1": [
+   {
+    "ply": 1,
+    "played": "d4",
+    "best": "e4",
+    "loss": 0.31
+   },
+   {
+    "ply": 2,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.19
+   },
+   {
+    "ply": 3,
+    "played": "Bg5",
+    "best": "Nf3",
+    "loss": 0.17
+   },
+   {
+    "ply": 4,
+    "played": "d5",
+    "best": "d5",
+    "loss": 0.0
+   },
+   {
+    "ply": 5,
+    "played": "Bxf6",
+    "best": "e3",
+    "loss": 0.06
+   },
+   {
+    "ply": 6,
+    "played": "exf6",
+    "best": "gxf6",
+    "loss": 0.0
+   },
+   {
+    "ply": 7,
+    "played": "e3",
+    "best": "e3",
+    "loss": 0.0
+   },
+   {
+    "ply": 8,
+    "played": "Bd6",
+    "best": "Be6",
+    "loss": 0.05
+   },
+   {
+    "ply": 9,
+    "played": "c4",
+    "best": "c4",
+    "loss": 0.21
+   },
+   {
+    "ply": 10,
+    "played": "dxc4",
+    "best": "dxc4",
+    "loss": 0.04
+   },
+   {
+    "ply": 11,
+    "played": "Bxc4",
+    "best": "Bxc4",
+    "loss": 0.0
+   },
+   {
+    "ply": 12,
+    "played": "O-O",
+    "best": "Nd7",
+    "loss": 0.0
+   },
+   {
+    "ply": 13,
+    "played": "Nc3",
+    "best": "Nf3",
+    "loss": 0.12
+   },
+   {
+    "ply": 14,
+    "played": "Nd7",
+    "best": "Nd7",
+    "loss": 0.0
+   },
+   {
+    "ply": 15,
+    "played": "Qc2",
+    "best": "Nf3",
+    "loss": 0.06
+   },
+   {
+    "ply": 16,
+    "played": "f5",
+    "best": "f5",
+    "loss": 0.0
+   },
+   {
+    "ply": 17,
+    "played": "h4",
+    "best": "Nf3",
+    "loss": 0.16
+   },
+   {
+    "ply": 18,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.0
+   },
+   {
+    "ply": 19,
+    "played": "h5",
+    "best": "Nf3",
+    "loss": 0.11
+   },
+   {
+    "ply": 20,
+    "played": "g6",
+    "best": "c6",
+    "loss": 0.06
+   },
+   {
+    "ply": 21,
+    "played": "hxg6",
+    "best": "hxg6",
+    "loss": 0.0
+   },
+   {
+    "ply": 22,
+    "played": "hxg6",
+    "best": "hxg6",
+    "loss": 0.17
+   },
+   {
+    "ply": 23,
+    "played": "Nf3",
+    "best": "Qd2",
+    "loss": 0.07
+   },
+   {
+    "ply": 24,
+    "played": "Kg7",
+    "best": "Kg7",
+    "loss": 0.16
+   },
+   {
+    "ply": 25,
+    "played": "O-O-O",
+    "best": "O-O-O",
+    "loss": 0.0
+   },
+   {
+    "ply": 26,
+    "played": "c6",
+    "best": "Qe7",
+    "loss": 0.9
+   },
+   {
+    "ply": 27,
+    "played": "Qd2",
+    "best": "d5",
+    "loss": 0.06
+   },
+   {
+    "ply": 28,
+    "played": "Ne4",
+    "best": "Ne4",
+    "loss": 0.04
+   },
+   {
+    "ply": 29,
+    "played": "Qc2",
+    "best": "Qc2",
+    "loss": 0.0
+   },
+   {
+    "ply": 30,
+    "played": "b5",
+    "best": "Nf6",
+    "loss": 0.1
+   },
+   {
+    "ply": 31,
+    "played": "Bb3",
+    "best": "Bb3",
+    "loss": 0.02
+   },
+   {
+    "ply": 32,
+    "played": "Qe7",
+    "best": "Qe7",
+    "loss": 0.04
+   },
+   {
+    "ply": 33,
+    "played": "Rh4",
+    "best": "Rh4",
+    "loss": 0.49
+   },
+   {
+    "ply": 34,
+    "played": "a5",
+    "best": "Nf6",
+    "loss": 1.14
+   },
+   {
+    "ply": 35,
+    "played": "Rdh1",
+    "best": "Rdh1",
+    "loss": 0.38
+   },
+   {
+    "ply": 36,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.03
+   },
+   {
+    "ply": 37,
+    "played": "Qd2",
+    "best": "Qd2",
+    "loss": null
+   }
+  ],
+  "2": [
+   {
+    "ply": 1,
+    "played": "d4",
+    "best": "e4",
+    "loss": 0.4
+   },
+   {
+    "ply": 2,
+    "played": "Nf6",
+    "best": "d5",
+    "loss": 0.25
+   },
+   {
+    "ply": 3,
+    "played": "Bg5",
+    "best": "c4",
+    "loss": 0.34
+   },
+   {
+    "ply": 4,
+    "played": "Ne4",
+    "best": "d5",
+    "loss": 0.08
+   },
+   {
+    "ply": 5,
+    "played": "Bh4",
+    "best": "Bf4",
+    "loss": 0.49
+   },
+   {
+    "ply": 6,
+    "played": "c5",
+    "best": "g5",
+    "loss": 0.24
+   },
+   {
+    "ply": 7,
+    "played": "f3",
+    "best": "f3",
+    "loss": 0.0
+   },
+   {
+    "ply": 8,
+    "played": "Qa5+",
+    "best": "g5",
+    "loss": 0.69
+   },
+   {
+    "ply": 9,
+    "played": "c3",
+    "best": "c3",
+    "loss": 0.0
+   },
+   {
+    "ply": 10,
+    "played": "Nf6",
+    "best": "g5",
+    "loss": 0.01
+   },
+   {
+    "ply": 11,
+    "played": "Nd2",
+    "best": "d5",
+    "loss": 0.53
+   },
+   {
+    "ply": 12,
+    "played": "cxd4",
+    "best": "cxd4",
+    "loss": 0.0
+   },
+   {
+    "ply": 13,
+    "played": "Nb3",
+    "best": "Nb3",
+    "loss": 0.0
+   },
+   {
+    "ply": 14,
+    "played": "Qh5",
+    "best": "Qh5",
+    "loss": 0.2
+   },
+   {
+    "ply": 15,
+    "played": "Bf2",
+    "best": "Bxf6",
+    "loss": 1.22
+   },
+   {
+    "ply": 16,
+    "played": "dxc3",
+    "best": "dxc3",
+    "loss": null
+   }
+  ]
+ },
+ "kings-gambit": {
+  "0": [
+   {
+    "ply": 1,
+    "played": "e4",
+    "best": "e4",
+    "loss": 0.0
+   },
+   {
+    "ply": 2,
+    "played": "e5",
+    "best": "e5",
+    "loss": 0.04
+   },
+   {
+    "ply": 3,
+    "played": "f4",
+    "best": "Nf3",
+    "loss": 0.94
+   },
+   {
+    "ply": 4,
+    "played": "exf4",
+    "best": "exf4",
+    "loss": 0.27
+   },
+   {
+    "ply": 5,
+    "played": "Nf3",
+    "best": "Nf3",
+    "loss": 0.04
+   },
+   {
+    "ply": 6,
+    "played": "g5",
+    "best": "g5",
+    "loss": 0.0
+   },
+   {
+    "ply": 7,
+    "played": "h4",
+    "best": "h3",
+    "loss": 0.32
+   },
+   {
+    "ply": 8,
+    "played": "g4",
+    "best": "g4",
+    "loss": 0.0
+   },
+   {
+    "ply": 9,
+    "played": "Ne5",
+    "best": "Ne5",
+    "loss": 0.19
+   },
+   {
+    "ply": 10,
+    "played": "Nf6",
+    "best": "Qe7",
+    "loss": 0.0
+   },
+   {
+    "ply": 11,
+    "played": "d4",
+    "best": "d4",
+    "loss": 0.0
+   },
+   {
+    "ply": 12,
+    "played": "d6",
+    "best": "d6",
+    "loss": 0.31
+   },
+   {
+    "ply": 13,
+    "played": "Nd3",
+    "best": "Nd3",
+    "loss": 0.02
+   },
+   {
+    "ply": 14,
+    "played": "Nxe4",
+    "best": "Nxe4",
+    "loss": 0.0
+   },
+   {
+    "ply": 15,
+    "played": "Bxf4",
+    "best": "Bxf4",
+    "loss": 0.0
+   },
+   {
+    "ply": 16,
+    "played": "Bg7",
+    "best": "Bg7",
+    "loss": 0.0
+   },
+   {
+    "ply": 17,
+    "played": "Nc3",
+    "best": "Nc3",
+    "loss": 0.1
+   },
+   {
+    "ply": 18,
+    "played": "Nxc3",
+    "best": "Nxc3",
+    "loss": 0.06
+   },
+   {
+    "ply": 19,
+    "played": "bxc3",
+    "best": "bxc3",
+    "loss": 0.0
+   },
+   {
+    "ply": 20,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.21
+   },
+   {
+    "ply": 21,
+    "played": "h5",
+    "best": "h5",
+    "loss": 0.04
+   },
+   {
+    "ply": 22,
+    "played": "c5",
+    "best": "Re8+",
+    "loss": 0.34
+   },
+   {
+    "ply": 23,
+    "played": "h6",
+    "best": "Be2",
+    "loss": 0.0
+   },
+   {
+    "ply": 24,
+    "played": "Bf6",
+    "best": "Bf6",
+    "loss": 0.24
+   },
+   {
+    "ply": 25,
+    "played": "Be2",
+    "best": "Nf2",
+    "loss": 0.15
+   },
+   {
+    "ply": 26,
+    "played": "cxd4",
+    "best": "cxd4",
+    "loss": 0.0
+   },
+   {
+    "ply": 27,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.1
+   },
+   {
+    "ply": 28,
+    "played": "dxc3",
+    "best": "dxc3",
+    "loss": 0.0
+   },
+   {
+    "ply": 29,
+    "played": "Nf2",
+    "best": "Bxg4",
+    "loss": 0.11
+   },
+   {
+    "ply": 30,
+    "played": "Nc6",
+    "best": "Nc6",
+    "loss": 0.0
+   },
+   {
+    "ply": 31,
+    "played": "Nxg4",
+    "best": "Nxg4",
+    "loss": 0.24
+   },
+   {
+    "ply": 32,
+    "played": "Bxg4",
+    "best": "Bxg4",
+    "loss": 0.0
+   },
+   {
+    "ply": 33,
+    "played": "Bxg4",
+    "best": "Bxg4",
+    "loss": 0.06
+   },
+   {
+    "ply": 34,
+    "played": "Bd4+",
+    "best": "Bd4+",
+    "loss": 0.0
+   },
+   {
+    "ply": 35,
+    "played": "Kh1",
+    "best": "Kh1",
+    "loss": 0.13
+   },
+   {
+    "ply": 36,
+    "played": "Qh4+",
+    "best": "Be5",
+    "loss": 0.28
+   },
+   {
+    "ply": 37,
+    "played": "Bh3",
+    "best": "Bh3",
+    "loss": null
+   }
+  ],
+  "1": [
+   {
+    "ply": 1,
+    "played": "e4",
+    "best": "e4",
+    "loss": 0.12
+   },
+   {
+    "ply": 2,
+    "played": "e5",
+    "best": "e5",
+    "loss": 0.0
+   },
+   {
+    "ply": 3,
+    "played": "f4",
+    "best": "Nf3",
+    "loss": 0.7
+   },
+   {
+    "ply": 4,
+    "played": "d5",
+    "best": "exf4",
+    "loss": 0.39
+   },
+   {
+    "ply": 5,
+    "played": "exd5",
+    "best": "exd5",
+    "loss": 0.0
+   },
+   {
+    "ply": 6,
+    "played": "e4",
+    "best": "exf4",
+    "loss": 0.56
+   },
+   {
+    "ply": 7,
+    "played": "d3",
+    "best": "d3",
+    "loss": 0.0
+   },
+   {
+    "ply": 8,
+    "played": "Nf6",
+    "best": "Qxd5",
+    "loss": 0.24
+   },
+   {
+    "ply": 9,
+    "played": "dxe4",
+    "best": "dxe4",
+    "loss": 0.17
+   },
+   {
+    "ply": 10,
+    "played": "Nxe4",
+    "best": "Nxe4",
+    "loss": 0.07
+   },
+   {
+    "ply": 11,
+    "played": "Nf3",
+    "best": "Nf3",
+    "loss": 0.0
+   },
+   {
+    "ply": 12,
+    "played": "Bc5",
+    "best": "Bc5",
+    "loss": 0.31
+   },
+   {
+    "ply": 13,
+    "played": "Qe2",
+    "best": "Qe2",
+    "loss": 0.0
+   },
+   {
+    "ply": 14,
+    "played": "Bf5",
+    "best": "Bf5",
+    "loss": 0.22
+   },
+   {
+    "ply": 15,
+    "played": "Nc3",
+    "best": "Nc3",
+    "loss": 0.0
+   },
+   {
+    "ply": 16,
+    "played": "Qe7",
+    "best": "Qe7",
+    "loss": 0.19
+   },
+   {
+    "ply": 17,
+    "played": "Be3",
+    "best": "d6",
+    "loss": 0.0
+   },
+   {
+    "ply": 18,
+    "played": "Nxc3",
+    "best": "Nxc3",
+    "loss": 0.13
+   },
+   {
+    "ply": 19,
+    "played": "Bxc5",
+    "best": "Bxc5",
+    "loss": 0.0
+   },
+   {
+    "ply": 20,
+    "played": "Qxe2+",
+    "best": "Qxe2+",
+    "loss": 0.22
+   },
+   {
+    "ply": 21,
+    "played": "Bxe2",
+    "best": "Bxe2",
+    "loss": 0.0
+   },
+   {
+    "ply": 22,
+    "played": "Nxe2",
+    "best": "Nxe2",
+    "loss": 0.25
+   },
+   {
+    "ply": 23,
+    "played": "Kxe2",
+    "best": "Kxe2",
+    "loss": 0.12
+   },
+   {
+    "ply": 24,
+    "played": "Nd7",
+    "best": "Nd7",
+    "loss": 0.13
+   },
+   {
+    "ply": 25,
+    "played": "Bd4",
+    "best": "Bd4",
+    "loss": 0.0
+   },
+   {
+    "ply": 26,
+    "played": "O-O-O",
+    "best": "O-O-O",
+    "loss": 0.01
+   },
+   {
+    "ply": 27,
+    "played": "Rac1",
+    "best": "Kf2",
+    "loss": 0.0
+   },
+   {
+    "ply": 28,
+    "played": "Rhe8+",
+    "best": "Rhe8+",
+    "loss": 0.0
+   },
+   {
+    "ply": 29,
+    "played": "Kf2",
+    "best": "Kf2",
+    "loss": 0.0
+   },
+   {
+    "ply": 30,
+    "played": "Re4",
+    "best": "Re4",
+    "loss": null
+   }
+  ],
+  "2": [
+   {
+    "ply": 1,
+    "played": "e4",
+    "best": "e4",
+    "loss": 0.0
+   },
+   {
+    "ply": 2,
+    "played": "e5",
+    "best": "e5",
+    "loss": 0.0
+   },
+   {
+    "ply": 3,
+    "played": "f4",
+    "best": "Nf3",
+    "loss": 0.72
+   },
+   {
+    "ply": 4,
+    "played": "Bc5",
+    "best": "exf4",
+    "loss": 0.43
+   },
+   {
+    "ply": 5,
+    "played": "Nf3",
+    "best": "Nc3",
+    "loss": 0.21
+   },
+   {
+    "ply": 6,
+    "played": "d6",
+    "best": "d6",
+    "loss": 0.0
+   },
+   {
+    "ply": 7,
+    "played": "Nc3",
+    "best": "c3",
+    "loss": 0.0
+   },
+   {
+    "ply": 8,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.23
+   },
+   {
+    "ply": 9,
+    "played": "Bc4",
+    "best": "Bc4",
+    "loss": 0.0
+   },
+   {
+    "ply": 10,
+    "played": "Nc6",
+    "best": "Nc6",
+    "loss": 0.01
+   },
+   {
+    "ply": 11,
+    "played": "d3",
+    "best": "d3",
+    "loss": 0.0
+   },
+   {
+    "ply": 12,
+    "played": "O-O",
+    "best": "Ng4",
+    "loss": 0.5
+   },
+   {
+    "ply": 13,
+    "played": "Qe2",
+    "best": "Na4",
+    "loss": 1.24
+   },
+   {
+    "ply": 14,
+    "played": "Bg4",
+    "best": "Bg4",
+    "loss": null
+   }
+  ]
+ },
+ "danish-gambit": {
+  "0": [
+   {
+    "ply": 1,
+    "played": "e4",
+    "best": "e4",
+    "loss": 0.0
+   },
+   {
+    "ply": 2,
+    "played": "e5",
+    "best": "e5",
+    "loss": 0.01
+   },
+   {
+    "ply": 3,
+    "played": "d4",
+    "best": "Nf3",
+    "loss": 0.41
+   },
+   {
+    "ply": 4,
+    "played": "exd4",
+    "best": "exd4",
+    "loss": 0.0
+   },
+   {
+    "ply": 5,
+    "played": "c3",
+    "best": "c3",
+    "loss": 0.45
+   },
+   {
+    "ply": 6,
+    "played": "dxc3",
+    "best": "Qe7",
+    "loss": 0.86
+   },
+   {
+    "ply": 7,
+    "played": "Bc4",
+    "best": "Nxc3",
+    "loss": 0.63
+   },
+   {
+    "ply": 8,
+    "played": "cxb2",
+    "best": "cxb2",
+    "loss": 0.06
+   },
+   {
+    "ply": 9,
+    "played": "Bxb2",
+    "best": "Bxb2",
+    "loss": 0.12
+   },
+   {
+    "ply": 10,
+    "played": "Nf6",
+    "best": "d5",
+    "loss": 0.0
+   },
+   {
+    "ply": 11,
+    "played": "Nc3",
+    "best": "e5",
+    "loss": 0.25
+   },
+   {
+    "ply": 12,
+    "played": "Bb4",
+    "best": "Bb4",
+    "loss": 0.32
+   },
+   {
+    "ply": 13,
+    "played": "Qb3",
+    "best": "Qb3",
+    "loss": 0.0
+   },
+   {
+    "ply": 14,
+    "played": "Bxc3+",
+    "best": "Bxc3+",
+    "loss": 0.06
+   },
+   {
+    "ply": 15,
+    "played": "Qxc3",
+    "best": "Qxc3",
+    "loss": 0.09
+   },
+   {
+    "ply": 16,
+    "played": "d6",
+    "best": "O-O",
+    "loss": 0.3
+   },
+   {
+    "ply": 17,
+    "played": "Nf3",
+    "best": "e5",
+    "loss": 0.07
+   },
+   {
+    "ply": 18,
+    "played": "Nc6",
+    "best": "Nc6",
+    "loss": 0.04
+   },
+   {
+    "ply": 19,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.0
+   },
+   {
+    "ply": 20,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.08
+   },
+   {
+    "ply": 21,
+    "played": "Rae1",
+    "best": "Rac1",
+    "loss": 0.06
+   },
+   {
+    "ply": 22,
+    "played": "Be6",
+    "best": "Be6",
+    "loss": 0.26
+   },
+   {
+    "ply": 23,
+    "played": "Bxe6",
+    "best": "Bb5",
+    "loss": 0.0
+   },
+   {
+    "ply": 24,
+    "played": "fxe6",
+    "best": "fxe6",
+    "loss": 0.09
+   },
+   {
+    "ply": 25,
+    "played": "Qb3",
+    "best": "Qb3",
+    "loss": 0.0
+   },
+   {
+    "ply": 26,
+    "played": "Qd7",
+    "best": "Qd7",
+    "loss": 0.0
+   },
+   {
+    "ply": 27,
+    "played": "Bxf6",
+    "best": "e5",
+    "loss": 0.21
+   },
+   {
+    "ply": 28,
+    "played": "Rxf6",
+    "best": "Rxf6",
+    "loss": 0.13
+   },
+   {
+    "ply": 29,
+    "played": "e5",
+    "best": "e5",
+    "loss": 0.0
+   },
+   {
+    "ply": 30,
+    "played": "Rxf3",
+    "best": "Rg6",
+    "loss": 0.3
+   },
+   {
+    "ply": 31,
+    "played": "Qxf3",
+    "best": "Qxf3",
+    "loss": 0.54
+   },
+   {
+    "ply": 32,
+    "played": "d5",
+    "best": "d5",
+    "loss": 0.0
+   },
+   {
+    "ply": 33,
+    "played": "Qe3",
+    "best": "Qc3",
+    "loss": 0.24
+   },
+   {
+    "ply": 34,
+    "played": "Ne7",
+    "best": "d4",
+    "loss": 0.0
+   },
+   {
+    "ply": 35,
+    "played": "f4",
+    "best": "f4",
+    "loss": 0.34
+   },
+   {
+    "ply": 36,
+    "played": "d4",
+    "best": "b6",
+    "loss": 0.0
+   },
+   {
+    "ply": 37,
+    "played": "Qb3",
+    "best": "Qb3",
+    "loss": 0.11
+   },
+   {
+    "ply": 38,
+    "played": "Qd5",
+    "best": "Qd5",
+    "loss": 0.0
+   },
+   {
+    "ply": 39,
+    "played": "g4",
+    "best": "g4",
+    "loss": 0.22
+   },
+   {
+    "ply": 40,
+    "played": "Qxb3",
+    "best": "c5",
+    "loss": 0.14
+   },
+   {
+    "ply": 41,
+    "played": "axb3",
+    "best": "axb3",
+    "loss": 0.04
+   },
+   {
+    "ply": 42,
+    "played": "Nd5",
+    "best": "Nd5",
+    "loss": 0.0
+   },
+   {
+    "ply": 43,
+    "played": "Kf2",
+    "best": "f5",
+    "loss": 0.0
+   },
+   {
+    "ply": 44,
+    "played": "c5",
+    "best": "a5",
+    "loss": 0.0
+   },
+   {
+    "ply": 45,
+    "played": "Ke2",
+    "best": "Ke2",
+    "loss": 0.06
+   },
+   {
+    "ply": 46,
+    "played": "b6",
+    "best": "b6",
+    "loss": 0.0
+   },
+   {
+    "ply": 47,
+    "played": "Kd3",
+    "best": "Kd3",
+    "loss": 0.0
+   },
+   {
+    "ply": 48,
+    "played": "a5",
+    "best": "a5",
+    "loss": 0.15
+   },
+   {
+    "ply": 49,
+    "played": "Ke4",
+    "best": "f5",
+    "loss": 0.0
+   },
+   {
+    "ply": 50,
+    "played": "Nb4",
+    "best": "Rd8",
+    "loss": 0.2
+   },
+   {
+    "ply": 51,
+    "played": "Rc1",
+    "best": "f5",
+    "loss": 0.19
+   },
+   {
+    "ply": 52,
+    "played": "d3",
+    "best": "Rd8",
+    "loss": 0.0
+   },
+   {
+    "ply": 53,
+    "played": "f5",
+    "best": "Rc4",
+    "loss": 0.22
+   },
+   {
+    "ply": 54,
+    "played": "Kf7",
+    "best": "Kf7",
+    "loss": null
+   }
+  ],
+  "1": [
+   {
+    "ply": 1,
+    "played": "e4",
+    "best": "e4",
+    "loss": 0.08
+   },
+   {
+    "ply": 2,
+    "played": "e5",
+    "best": "e6",
+    "loss": 0.03
+   },
+   {
+    "ply": 3,
+    "played": "d4",
+    "best": "Nf3",
+    "loss": 0.57
+   },
+   {
+    "ply": 4,
+    "played": "exd4",
+    "best": "exd4",
+    "loss": 0.0
+   },
+   {
+    "ply": 5,
+    "played": "c3",
+    "best": "Nf3",
+    "loss": 0.63
+   },
+   {
+    "ply": 6,
+    "played": "d5",
+    "best": "Qe7",
+    "loss": 0.32
+   },
+   {
+    "ply": 7,
+    "played": "exd5",
+    "best": "exd5",
+    "loss": 0.06
+   },
+   {
+    "ply": 8,
+    "played": "Qxd5",
+    "best": "Nf6",
+    "loss": 0.0
+   },
+   {
+    "ply": 9,
+    "played": "cxd4",
+    "best": "cxd4",
+    "loss": 0.13
+   },
+   {
+    "ply": 10,
+    "played": "Nc6",
+    "best": "Nc6",
+    "loss": 0.0
+   },
+   {
+    "ply": 11,
+    "played": "Nf3",
+    "best": "Nf3",
+    "loss": 0.35
+   },
+   {
+    "ply": 12,
+    "played": "Bg4",
+    "best": "Bg4",
+    "loss": 0.0
+   },
+   {
+    "ply": 13,
+    "played": "Be2",
+    "best": "Be2",
+    "loss": 0.13
+   },
+   {
+    "ply": 14,
+    "played": "Bb4+",
+    "best": "Bxf3",
+    "loss": 0.0
+   },
+   {
+    "ply": 15,
+    "played": "Nc3",
+    "best": "Nc3",
+    "loss": 0.0
+   },
+   {
+    "ply": 16,
+    "played": "Bxf3",
+    "best": "Bxf3",
+    "loss": 0.16
+   },
+   {
+    "ply": 17,
+    "played": "Bxf3",
+    "best": "Bxf3",
+    "loss": 0.0
+   },
+   {
+    "ply": 18,
+    "played": "Qc4",
+    "best": "Qc4",
+    "loss": 0.17
+   },
+   {
+    "ply": 19,
+    "played": "Qb3",
+    "best": "Qb3",
+    "loss": 0.0
+   },
+   {
+    "ply": 20,
+    "played": "Qxb3",
+    "best": "Qxb3",
+    "loss": 0.01
+   },
+   {
+    "ply": 21,
+    "played": "axb3",
+    "best": "axb3",
+    "loss": 0.0
+   },
+   {
+    "ply": 22,
+    "played": "Nge7",
+    "best": "Nge7",
+    "loss": 0.0
+   },
+   {
+    "ply": 23,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.02
+   },
+   {
+    "ply": 24,
+    "played": "O-O-O",
+    "best": "O-O-O",
+    "loss": 0.0
+   },
+   {
+    "ply": 25,
+    "played": "Be3",
+    "best": "Be3",
+    "loss": 0.03
+   },
+   {
+    "ply": 26,
+    "played": "a6",
+    "best": "a6",
+    "loss": 0.0
+   },
+   {
+    "ply": 27,
+    "played": "Ra4",
+    "best": "Ra4",
+    "loss": 0.03
+   },
+   {
+    "ply": 28,
+    "played": "a5",
+    "best": "a5",
+    "loss": 0.05
+   },
+   {
+    "ply": 29,
+    "played": "Rd1",
+    "best": "Rd1",
+    "loss": 0.0
+   },
+   {
+    "ply": 30,
+    "played": "Rhe8",
+    "best": "Rhe8",
+    "loss": 0.17
+   },
+   {
+    "ply": 31,
+    "played": "g3",
+    "best": "g3",
+    "loss": 0.0
+   },
+   {
+    "ply": 32,
+    "played": "Nf5",
+    "best": "Nf5",
+    "loss": 0.12
+   },
+   {
+    "ply": 33,
+    "played": "Bg4",
+    "best": "Bg4",
+    "loss": 0.11
+   },
+   {
+    "ply": 34,
+    "played": "g6",
+    "best": "g6",
+    "loss": 0.0
+   },
+   {
+    "ply": 35,
+    "played": "Na2",
+    "best": "Raa1",
+    "loss": null
+   }
+  ],
+  "2": [
+   {
+    "ply": 1,
+    "played": "e4",
+    "best": "e4",
+    "loss": 0.01
+   },
+   {
+    "ply": 2,
+    "played": "e5",
+    "best": "e5",
+    "loss": 0.02
+   },
+   {
+    "ply": 3,
+    "played": "d4",
+    "best": "Nf3",
+    "loss": 0.31
+   },
+   {
+    "ply": 4,
+    "played": "exd4",
+    "best": "exd4",
+    "loss": 0.0
+   },
+   {
+    "ply": 5,
+    "played": "c3",
+    "best": "Nf3",
+    "loss": 0.39
+   },
+   {
+    "ply": 6,
+    "played": "d5",
+    "best": "Qe7",
+    "loss": 0.4
+   },
+   {
+    "ply": 7,
+    "played": "exd5",
+    "best": "exd5",
+    "loss": 0.01
+   },
+   {
+    "ply": 8,
+    "played": "Qxd5",
+    "best": "Qxd5",
+    "loss": 0.0
+   },
+   {
+    "ply": 9,
+    "played": "cxd4",
+    "best": "Nf3",
+    "loss": 0.04
+   },
+   {
+    "ply": 10,
+    "played": "Nc6",
+    "best": "Nc6",
+    "loss": 0.0
+   },
+   {
+    "ply": 11,
+    "played": "Nf3",
+    "best": "Nf3",
+    "loss": 0.05
+   },
+   {
+    "ply": 12,
+    "played": "Bg4",
+    "best": "Bg4",
+    "loss": 0.02
+   },
+   {
+    "ply": 13,
+    "played": "Nc3",
+    "best": "Be2",
+    "loss": 0.75
+   },
+   {
+    "ply": 14,
+    "played": "Bb4",
+    "best": "Bxf3",
+    "loss": 0.74
+   },
+   {
+    "ply": 15,
+    "played": "Be2",
+    "best": "Be2",
+    "loss": 0.0
+   },
+   {
+    "ply": 16,
+    "played": "Bxf3",
+    "best": "Bxf3",
+    "loss": 0.16
+   },
+   {
+    "ply": 17,
+    "played": "Bxf3",
+    "best": "Bxf3",
+    "loss": 0.0
+   },
+   {
+    "ply": 18,
+    "played": "Qc4",
+    "best": "Qc4",
+    "loss": 0.1
+   },
+   {
+    "ply": 19,
+    "played": "Qb3",
+    "best": "Qb3",
+    "loss": 0.0
+   },
+   {
+    "ply": 20,
+    "played": "Qxb3",
+    "best": "Qxb3",
+    "loss": 0.17
+   },
+   {
+    "ply": 21,
+    "played": "axb3",
+    "best": "axb3",
+    "loss": 0.0
+   },
+   {
+    "ply": 22,
+    "played": "Nge7",
+    "best": "Nge7",
+    "loss": 0.17
+   },
+   {
+    "ply": 23,
+    "played": "O-O",
+    "best": "Be3",
+    "loss": 0.0
+   },
+   {
+    "ply": 24,
+    "played": "O-O-O",
+    "best": "O-O-O",
+    "loss": 0.17
+   },
+   {
+    "ply": 25,
+    "played": "Be3",
+    "best": "Be3",
+    "loss": 0.0
+   },
+   {
+    "ply": 26,
+    "played": "a6",
+    "best": "a6",
+    "loss": 0.17
+   },
+   {
+    "ply": 27,
+    "played": "Ra4",
+    "best": "Ra4",
+    "loss": 0.0
+   },
+   {
+    "ply": 28,
+    "played": "a5",
+    "best": "a5",
+    "loss": 0.15
+   },
+   {
+    "ply": 29,
+    "played": "Rd1",
+    "best": "Rd1",
+    "loss": 0.0
+   },
+   {
+    "ply": 30,
+    "played": "Rhe8",
+    "best": "Rhe8",
+    "loss": 0.03
+   },
+   {
+    "ply": 31,
+    "played": "g3",
+    "best": "g3",
+    "loss": 0.0
+   },
+   {
+    "ply": 32,
+    "played": "Nf5",
+    "best": "Nf5",
+    "loss": 0.01
+   },
+   {
+    "ply": 33,
+    "played": "Bg4",
+    "best": "Bg4",
+    "loss": 0.0
+   },
+   {
+    "ply": 34,
+    "played": "g6",
+    "best": "g6",
+    "loss": 0.03
+   },
+   {
+    "ply": 35,
+    "played": "d5",
+    "best": "Na2",
+    "loss": 0.26
+   },
+   {
+    "ply": 36,
+    "played": "Ne5",
+    "best": "Ne5",
+    "loss": 0.29
+   },
+   {
+    "ply": 37,
+    "played": "Bxf5+",
+    "best": "Bh3",
+    "loss": 0.04
+   },
+   {
+    "ply": 38,
+    "played": "gxf5",
+    "best": "gxf5",
+    "loss": null
+   }
+  ]
+ },
+ "italian-game": {
+  "0": [
+   {
+    "ply": 1,
+    "played": "e4",
+    "best": "e4",
+    "loss": 0.02
+   },
+   {
+    "ply": 2,
+    "played": "e5",
+    "best": "e5",
+    "loss": 0.02
+   },
+   {
+    "ply": 3,
+    "played": "Nf3",
+    "best": "Nf3",
+    "loss": 0.0
+   },
+   {
+    "ply": 4,
+    "played": "Nc6",
+    "best": "Nf6",
+    "loss": 0.05
+   },
+   {
+    "ply": 5,
+    "played": "Bc4",
+    "best": "Bb5",
+    "loss": 0.06
+   },
+   {
+    "ply": 6,
+    "played": "Bc5",
+    "best": "Nf6",
+    "loss": 0.0
+   },
+   {
+    "ply": 7,
+    "played": "c3",
+    "best": "c3",
+    "loss": 0.46
+   },
+   {
+    "ply": 8,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.0
+   },
+   {
+    "ply": 9,
+    "played": "d3",
+    "best": "d3",
+    "loss": 0.0
+   },
+   {
+    "ply": 10,
+    "played": "d6",
+    "best": "d6",
+    "loss": 0.12
+   },
+   {
+    "ply": 11,
+    "played": "O-O",
+    "best": "a4",
+    "loss": 0.08
+   },
+   {
+    "ply": 12,
+    "played": "O-O",
+    "best": "h6",
+    "loss": 0.06
+   },
+   {
+    "ply": 13,
+    "played": "b4",
+    "best": "h3",
+    "loss": 0.18
+   },
+   {
+    "ply": 14,
+    "played": "Bb6",
+    "best": "Bb6",
+    "loss": 0.19
+   },
+   {
+    "ply": 15,
+    "played": "a4",
+    "best": "Nbd2",
+    "loss": 0.0
+   },
+   {
+    "ply": 16,
+    "played": "a6",
+    "best": "a5",
+    "loss": 0.19
+   },
+   {
+    "ply": 17,
+    "played": "Nbd2",
+    "best": "Nbd2",
+    "loss": 0.01
+   },
+   {
+    "ply": 18,
+    "played": "h6",
+    "best": "h6",
+    "loss": 0.0
+   },
+   {
+    "ply": 19,
+    "played": "h3",
+    "best": "h3",
+    "loss": 0.0
+   },
+   {
+    "ply": 20,
+    "played": "Be6",
+    "best": "Be6",
+    "loss": 0.05
+   },
+   {
+    "ply": 21,
+    "played": "Re1",
+    "best": "Re1",
+    "loss": 0.0
+   },
+   {
+    "ply": 22,
+    "played": "Ba7",
+    "best": "Ba7",
+    "loss": 0.11
+   },
+   {
+    "ply": 23,
+    "played": "Bxe6",
+    "best": "Rb1",
+    "loss": 0.0
+   },
+   {
+    "ply": 24,
+    "played": "fxe6",
+    "best": "fxe6",
+    "loss": 0.09
+   },
+   {
+    "ply": 25,
+    "played": "Nf1",
+    "best": "Nf1",
+    "loss": 0.0
+   },
+   {
+    "ply": 26,
+    "played": "Qe8",
+    "best": "Qe8",
+    "loss": 0.0
+   },
+   {
+    "ply": 27,
+    "played": "Ra2",
+    "best": "Ra2",
+    "loss": 0.0
+   },
+   {
+    "ply": 28,
+    "played": "Rd8",
+    "best": "Qf7",
+    "loss": 0.02
+   },
+   {
+    "ply": 29,
+    "played": "N1h2",
+    "best": "Ng3",
+    "loss": 0.25
+   },
+   {
+    "ply": 30,
+    "played": "Bb6",
+    "best": "Ne7",
+    "loss": 0.0
+   },
+   {
+    "ply": 31,
+    "played": "Qb3",
+    "best": "Ng4",
+    "loss": 0.0
+   },
+   {
+    "ply": 32,
+    "played": "Nh5",
+    "best": "Nh5",
+    "loss": 0.0
+   },
+   {
+    "ply": 33,
+    "played": "a5",
+    "best": "a5",
+    "loss": 0.12
+   },
+   {
+    "ply": 34,
+    "played": "Ba7",
+    "best": "Ba7",
+    "loss": 0.0
+   },
+   {
+    "ply": 35,
+    "played": "Kh1",
+    "best": "Be3",
+    "loss": 0.06
+   },
+   {
+    "ply": 36,
+    "played": "Qd7",
+    "best": "Nf6",
+    "loss": null
+   }
+  ],
+  "1": [
+   {
+    "ply": 1,
+    "played": "e4",
+    "best": "e4",
+    "loss": 0.0
+   },
+   {
+    "ply": 2,
+    "played": "e5",
+    "best": "e5",
+    "loss": 0.08
+   },
+   {
+    "ply": 3,
+    "played": "Nf3",
+    "best": "Nf3",
+    "loss": 0.0
+   },
+   {
+    "ply": 4,
+    "played": "Nc6",
+    "best": "Nc6",
+    "loss": 0.07
+   },
+   {
+    "ply": 5,
+    "played": "Bc4",
+    "best": "Bb5",
+    "loss": 0.27
+   },
+   {
+    "ply": 6,
+    "played": "Nf6",
+    "best": "Bc5",
+    "loss": 0.0
+   },
+   {
+    "ply": 7,
+    "played": "d3",
+    "best": "d4",
+    "loss": 0.1
+   },
+   {
+    "ply": 8,
+    "played": "Bc5",
+    "best": "Bc5",
+    "loss": 0.0
+   },
+   {
+    "ply": 9,
+    "played": "O-O",
+    "best": "a4",
+    "loss": 0.0
+   },
+   {
+    "ply": 10,
+    "played": "d6",
+    "best": "d6",
+    "loss": 0.01
+   },
+   {
+    "ply": 11,
+    "played": "c3",
+    "best": "a4",
+    "loss": 0.0
+   },
+   {
+    "ply": 12,
+    "played": "O-O",
+    "best": "a5",
+    "loss": 0.01
+   },
+   {
+    "ply": 13,
+    "played": "b4",
+    "best": "a4",
+    "loss": 0.11
+   },
+   {
+    "ply": 14,
+    "played": "Bb6",
+    "best": "Bb6",
+    "loss": 0.02
+   },
+   {
+    "ply": 15,
+    "played": "a4",
+    "best": "a4",
+    "loss": 0.0
+   },
+   {
+    "ply": 16,
+    "played": "a6",
+    "best": "a5",
+    "loss": 0.13
+   },
+   {
+    "ply": 17,
+    "played": "h3",
+    "best": "h3",
+    "loss": 0.01
+   },
+   {
+    "ply": 18,
+    "played": "h6",
+    "best": "h6",
+    "loss": 0.0
+   },
+   {
+    "ply": 19,
+    "played": "Nbd2",
+    "best": "Re1",
+    "loss": 0.0
+   },
+   {
+    "ply": 20,
+    "played": "Ba7",
+    "best": "Be6",
+    "loss": 0.09
+   },
+   {
+    "ply": 21,
+    "played": "Re1",
+    "best": "Re1",
+    "loss": 0.0
+   },
+   {
+    "ply": 22,
+    "played": "Be6",
+    "best": "Be6",
+    "loss": 0.0
+   },
+   {
+    "ply": 23,
+    "played": "Bxe6",
+    "best": "Bxe6",
+    "loss": 0.0
+   },
+   {
+    "ply": 24,
+    "played": "fxe6",
+    "best": "fxe6",
+    "loss": 0.0
+   },
+   {
+    "ply": 25,
+    "played": "Ra2",
+    "best": "Nf1",
+    "loss": 0.02
+   },
+   {
+    "ply": 26,
+    "played": "Qd7",
+    "best": "Qe8",
+    "loss": 0.05
+   },
+   {
+    "ply": 27,
+    "played": "Nf1",
+    "best": "Nf1",
+    "loss": 0.0
+   },
+   {
+    "ply": 28,
+    "played": "Qe8",
+    "best": "Rf7",
+    "loss": 0.12
+   },
+   {
+    "ply": 29,
+    "played": "N1h2",
+    "best": "Ng3",
+    "loss": 0.05
+   },
+   {
+    "ply": 30,
+    "played": "Ne7",
+    "best": "Ne7",
+    "loss": 0.04
+   },
+   {
+    "ply": 31,
+    "played": "Qb3",
+    "best": "Qb3",
+    "loss": 0.0
+   },
+   {
+    "ply": 32,
+    "played": "Qf7",
+    "best": "Nc6",
+    "loss": 0.05
+   },
+   {
+    "ply": 33,
+    "played": "Rc2",
+    "best": "g3",
+    "loss": 0.0
+   },
+   {
+    "ply": 34,
+    "played": "Nc6",
+    "best": "Nc6",
+    "loss": 0.12
+   },
+   {
+    "ply": 35,
+    "played": "Kh1",
+    "best": "g3",
+    "loss": 0.0
+   },
+   {
+    "ply": 36,
+    "played": "Ne7",
+    "best": "Ne7",
+    "loss": null
+   }
+  ],
+  "2": [
+   {
+    "ply": 1,
+    "played": "e4",
+    "best": "e4",
+    "loss": 0.0
+   },
+   {
+    "ply": 2,
+    "played": "e5",
+    "best": "e5",
+    "loss": 0.11
+   },
+   {
+    "ply": 3,
+    "played": "Nf3",
+    "best": "Nf3",
+    "loss": 0.0
+   },
+   {
+    "ply": 4,
+    "played": "Nc6",
+    "best": "Nc6",
+    "loss": 0.0
+   },
+   {
+    "ply": 5,
+    "played": "Bc4",
+    "best": "Bb5",
+    "loss": 0.39
+   },
+   {
+    "ply": 6,
+    "played": "Bc5",
+    "best": "Nf6",
+    "loss": 0.0
+   },
+   {
+    "ply": 7,
+    "played": "b4",
+    "best": "O-O",
+    "loss": 0.64
+   },
+   {
+    "ply": 8,
+    "played": "Bxb4",
+    "best": "Bxb4",
+    "loss": 0.02
+   },
+   {
+    "ply": 9,
+    "played": "c3",
+    "best": "c3",
+    "loss": 0.0
+   },
+   {
+    "ply": 10,
+    "played": "Ba5",
+    "best": "Be7",
+    "loss": 0.19
+   },
+   {
+    "ply": 11,
+    "played": "d4",
+    "best": "d4",
+    "loss": 0.01
+   },
+   {
+    "ply": 12,
+    "played": "exd4",
+    "best": "d6",
+    "loss": 0.19
+   },
+   {
+    "ply": 13,
+    "played": "O-O",
+    "best": "Qb3",
+    "loss": 0.0
+   },
+   {
+    "ply": 14,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.03
+   },
+   {
+    "ply": 15,
+    "played": "e5",
+    "best": "e5",
+    "loss": 0.56
+   },
+   {
+    "ply": 16,
+    "played": "d5",
+    "best": "d5",
+    "loss": 0.68
+   },
+   {
+    "ply": 17,
+    "played": "exf6",
+    "best": "exf6",
+    "loss": 0.4
+   },
+   {
+    "ply": 18,
+    "played": "dxc4",
+    "best": "dxc4",
+    "loss": 0.0
+   },
+   {
+    "ply": 19,
+    "played": "Re1+",
+    "best": "fxg7",
+    "loss": 0.06
+   },
+   {
+    "ply": 20,
+    "played": "Be6",
+    "best": "Be6",
+    "loss": 0.0
+   },
+   {
+    "ply": 21,
+    "played": "fxg7",
+    "best": "fxg7",
+    "loss": 0.43
+   },
+   {
+    "ply": 22,
+    "played": "Rg8",
+    "best": "Rg8",
+    "loss": 0.0
+   },
+   {
+    "ply": 23,
+    "played": "Bg5",
+    "best": "Bg5",
+    "loss": 0.83
+   },
+   {
+    "ply": 24,
+    "played": "Qd5",
+    "best": "Qd5",
+    "loss": 0.0
+   },
+   {
+    "ply": 25,
+    "played": "Nbd2",
+    "best": "Nbd2",
+    "loss": 0.83
+   },
+   {
+    "ply": 26,
+    "played": "Rxg7",
+    "best": "Rxg7",
+    "loss": 0.0
+   },
+   {
+    "ply": 27,
+    "played": "Ne4",
+    "best": "Ne4",
+    "loss": 0.82
+   },
+   {
+    "ply": 28,
+    "played": "Rg6",
+    "best": "Rg6",
+    "loss": 0.0
+   },
+   {
+    "ply": 29,
+    "played": "Nh4",
+    "best": "Nh4",
+    "loss": 0.52
+   },
+   {
+    "ply": 30,
+    "played": "Rxg5",
+    "best": "Rxg5",
+    "loss": 0.0
+   },
+   {
+    "ply": 31,
+    "played": "Nf6+",
+    "best": "Nf6+",
+    "loss": 0.0
+   },
+   {
+    "ply": 32,
+    "played": "Kd8",
+    "best": "Ke7",
+    "loss": 0.16
+   },
+   {
+    "ply": 33,
+    "played": "Nxd5",
+    "best": "Nxd5",
+    "loss": 0.0
+   },
+   {
+    "ply": 34,
+    "played": "Rxd5",
+    "best": "Rxd5",
+    "loss": 0.43
+   },
+   {
+    "ply": 35,
+    "played": "cxd4",
+    "best": "cxd4",
+    "loss": 0.4
+   },
+   {
+    "ply": 36,
+    "played": "Bxe1",
+    "best": "Kd7",
+    "loss": 0.0
+   },
+   {
+    "ply": 37,
+    "played": "Qxe1",
+    "best": "Qxe1",
+    "loss": 0.07
+   },
+   {
+    "ply": 38,
+    "played": "Kd7",
+    "best": "Kd7",
+    "loss": 0.0
+   },
+   {
+    "ply": 39,
+    "played": "Nf3",
+    "best": "f4",
+    "loss": 0.0
+   },
+   {
+    "ply": 40,
+    "played": "Rd8",
+    "best": "Rd8",
+    "loss": 0.37
+   },
+   {
+    "ply": 41,
+    "played": "Qc3",
+    "best": "Qc3",
+    "loss": 0.0
+   },
+   {
+    "ply": 42,
+    "played": "Rd6",
+    "best": "Rd6",
+    "loss": 0.01
+   },
+   {
+    "ply": 43,
+    "played": "h3",
+    "best": "h3",
+    "loss": 0.07
+   },
+   {
+    "ply": 44,
+    "played": "Kc8",
+    "best": "Kc8",
+    "loss": 0.16
+   },
+   {
+    "ply": 45,
+    "played": "Kh2",
+    "best": "Kh2",
+    "loss": null
+   }
+  ]
+ },
+ "london-system": {
+  "0": [
+   {
+    "ply": 1,
+    "played": "d4",
+    "best": "e4",
+    "loss": 0.16
+   },
+   {
+    "ply": 2,
+    "played": "d5",
+    "best": "d5",
+    "loss": 0.17
+   },
+   {
+    "ply": 3,
+    "played": "Bf4",
+    "best": "c4",
+    "loss": 0.15
+   },
+   {
+    "ply": 4,
+    "played": "Nf6",
+    "best": "c5",
+    "loss": 0.0
+   },
+   {
+    "ply": 5,
+    "played": "e3",
+    "best": "e3",
+    "loss": 0.01
+   },
+   {
+    "ply": 6,
+    "played": "e6",
+    "best": "c5",
+    "loss": 0.1
+   },
+   {
+    "ply": 7,
+    "played": "Nf3",
+    "best": "Nd2",
+    "loss": 0.04
+   },
+   {
+    "ply": 8,
+    "played": "Bd6",
+    "best": "c5",
+    "loss": 0.09
+   },
+   {
+    "ply": 9,
+    "played": "Bg3",
+    "best": "Bd3",
+    "loss": 0.17
+   },
+   {
+    "ply": 10,
+    "played": "O-O",
+    "best": "c5",
+    "loss": 0.0
+   },
+   {
+    "ply": 11,
+    "played": "Bd3",
+    "best": "Bd3",
+    "loss": 0.18
+   },
+   {
+    "ply": 12,
+    "played": "c5",
+    "best": "c5",
+    "loss": 0.0
+   },
+   {
+    "ply": 13,
+    "played": "c3",
+    "best": "c3",
+    "loss": 0.0
+   },
+   {
+    "ply": 14,
+    "played": "Qc7",
+    "best": "Qc7",
+    "loss": 0.21
+   },
+   {
+    "ply": 15,
+    "played": "Nbd2",
+    "best": "Bxd6",
+    "loss": 0.08
+   },
+   {
+    "ply": 16,
+    "played": "Nbd7",
+    "best": "Nbd7",
+    "loss": 0.0
+   },
+   {
+    "ply": 17,
+    "played": "Bxd6",
+    "best": "Bxd6",
+    "loss": 0.0
+   },
+   {
+    "ply": 18,
+    "played": "Qxd6",
+    "best": "Qxd6",
+    "loss": 0.0
+   },
+   {
+    "ply": 19,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.0
+   },
+   {
+    "ply": 20,
+    "played": "b6",
+    "best": "e5",
+    "loss": 0.07
+   },
+   {
+    "ply": 21,
+    "played": "Qe2",
+    "best": "e4",
+    "loss": 0.23
+   },
+   {
+    "ply": 22,
+    "played": "Bb7",
+    "best": "Bb7",
+    "loss": 0.02
+   },
+   {
+    "ply": 23,
+    "played": "Rfd1",
+    "best": "Rfd1",
+    "loss": 0.0
+   },
+   {
+    "ply": 24,
+    "played": "Rfd8",
+    "best": "e5",
+    "loss": 0.13
+   },
+   {
+    "ply": 25,
+    "played": "a4",
+    "best": "a4",
+    "loss": 0.06
+   },
+   {
+    "ply": 26,
+    "played": "Qc7",
+    "best": "a6",
+    "loss": 0.0
+   },
+   {
+    "ply": 27,
+    "played": "h3",
+    "best": "h3",
+    "loss": 0.0
+   },
+   {
+    "ply": 28,
+    "played": "h6",
+    "best": "Rac8",
+    "loss": 0.02
+   },
+   {
+    "ply": 29,
+    "played": "Nf1",
+    "best": "Qe1",
+    "loss": 0.0
+   },
+   {
+    "ply": 30,
+    "played": "a6",
+    "best": "g6",
+    "loss": 0.12
+   },
+   {
+    "ply": 31,
+    "played": "Bc2",
+    "best": "Ng3",
+    "loss": 0.11
+   },
+   {
+    "ply": 32,
+    "played": "Re8",
+    "best": "Re8",
+    "loss": 0.0
+   },
+   {
+    "ply": 33,
+    "played": "N3h2",
+    "best": "Re1",
+    "loss": 0.01
+   },
+   {
+    "ply": 34,
+    "played": "a5",
+    "best": "e5",
+    "loss": 0.0
+   },
+   {
+    "ply": 35,
+    "played": "Ng4",
+    "best": "Bd3",
+    "loss": 0.06
+   },
+   {
+    "ply": 36,
+    "played": "Ba6",
+    "best": "Ba6",
+    "loss": null
+   }
+  ],
+  "1": [
+   {
+    "ply": 1,
+    "played": "d4",
+    "best": "e4",
+    "loss": 0.11
+   },
+   {
+    "ply": 2,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.0
+   },
+   {
+    "ply": 3,
+    "played": "Bf4",
+    "best": "c4",
+    "loss": 0.16
+   },
+   {
+    "ply": 4,
+    "played": "g6",
+    "best": "d5",
+    "loss": 0.13
+   },
+   {
+    "ply": 5,
+    "played": "e3",
+    "best": "Nf3",
+    "loss": 0.15
+   },
+   {
+    "ply": 6,
+    "played": "Bg7",
+    "best": "Bg7",
+    "loss": 0.04
+   },
+   {
+    "ply": 7,
+    "played": "Nf3",
+    "best": "Nf3",
+    "loss": 0.01
+   },
+   {
+    "ply": 8,
+    "played": "O-O",
+    "best": "c5",
+    "loss": 0.02
+   },
+   {
+    "ply": 9,
+    "played": "Be2",
+    "best": "Be2",
+    "loss": 0.1
+   },
+   {
+    "ply": 10,
+    "played": "d6",
+    "best": "d6",
+    "loss": 0.0
+   },
+   {
+    "ply": 11,
+    "played": "O-O",
+    "best": "h3",
+    "loss": 0.05
+   },
+   {
+    "ply": 12,
+    "played": "c5",
+    "best": "Nh5",
+    "loss": 0.05
+   },
+   {
+    "ply": 13,
+    "played": "Nbd2",
+    "best": "c3",
+    "loss": 0.11
+   },
+   {
+    "ply": 14,
+    "played": "Nc6",
+    "best": "Nh5",
+    "loss": 0.39
+   },
+   {
+    "ply": 15,
+    "played": "c3",
+    "best": "c3",
+    "loss": 0.0
+   },
+   {
+    "ply": 16,
+    "played": "Nh5",
+    "best": "Nh5",
+    "loss": 0.12
+   },
+   {
+    "ply": 17,
+    "played": "d5",
+    "best": "Bg5",
+    "loss": 0.0
+   },
+   {
+    "ply": 18,
+    "played": "Nxf4",
+    "best": "Nxf4",
+    "loss": 0.19
+   },
+   {
+    "ply": 19,
+    "played": "exf4",
+    "best": "exf4",
+    "loss": 0.0
+   },
+   {
+    "ply": 20,
+    "played": "Nb8",
+    "best": "Nb8",
+    "loss": 0.02
+   },
+   {
+    "ply": 21,
+    "played": "Re1",
+    "best": "a4",
+    "loss": 0.02
+   },
+   {
+    "ply": 22,
+    "played": "Nd7",
+    "best": "Nd7",
+    "loss": 0.03
+   },
+   {
+    "ply": 23,
+    "played": "a4",
+    "best": "a4",
+    "loss": 0.04
+   },
+   {
+    "ply": 24,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.07
+   },
+   {
+    "ply": 25,
+    "played": "Nc4",
+    "best": "Nc4",
+    "loss": 0.0
+   },
+   {
+    "ply": 26,
+    "played": "Rb8",
+    "best": "Rb8",
+    "loss": 0.12
+   },
+   {
+    "ply": 27,
+    "played": "h4",
+    "best": "Ne3",
+    "loss": 0.0
+   },
+   {
+    "ply": 28,
+    "played": "Qc7",
+    "best": "b6",
+    "loss": 0.06
+   },
+   {
+    "ply": 29,
+    "played": "g3",
+    "best": "g3",
+    "loss": 0.02
+   },
+   {
+    "ply": 30,
+    "played": "b6",
+    "best": "b6",
+    "loss": 0.17
+   },
+   {
+    "ply": 31,
+    "played": "Ne3",
+    "best": "Ne3",
+    "loss": 0.0
+   },
+   {
+    "ply": 32,
+    "played": "a6",
+    "best": "a6",
+    "loss": 0.01
+   },
+   {
+    "ply": 33,
+    "played": "Nd2",
+    "best": "Nd2",
+    "loss": 0.0
+   },
+   {
+    "ply": 34,
+    "played": "b5",
+    "best": "b5",
+    "loss": 0.03
+   },
+   {
+    "ply": 35,
+    "played": "h5",
+    "best": "h5",
+    "loss": null
+   }
+  ],
+  "2": [
+   {
+    "ply": 1,
+    "played": "d4",
+    "best": "e4",
+    "loss": 0.17
+   },
+   {
+    "ply": 2,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.06
+   },
+   {
+    "ply": 3,
+    "played": "Bf4",
+    "best": "c4",
+    "loss": 0.17
+   },
+   {
+    "ply": 4,
+    "played": "g6",
+    "best": "d5",
+    "loss": 0.13
+   },
+   {
+    "ply": 5,
+    "played": "e3",
+    "best": "Nf3",
+    "loss": 0.02
+   },
+   {
+    "ply": 6,
+    "played": "Bg7",
+    "best": "Bg7",
+    "loss": 0.09
+   },
+   {
+    "ply": 7,
+    "played": "h3",
+    "best": "Nf3",
+    "loss": 0.13
+   },
+   {
+    "ply": 8,
+    "played": "O-O",
+    "best": "c5",
+    "loss": 0.05
+   },
+   {
+    "ply": 9,
+    "played": "Nf3",
+    "best": "c3",
+    "loss": 0.07
+   },
+   {
+    "ply": 10,
+    "played": "d6",
+    "best": "c5",
+    "loss": 0.21
+   },
+   {
+    "ply": 11,
+    "played": "Be2",
+    "best": "c3",
+    "loss": 0.23
+   },
+   {
+    "ply": 12,
+    "played": "c5",
+    "best": "c5",
+    "loss": 0.01
+   },
+   {
+    "ply": 13,
+    "played": "c3",
+    "best": "c3",
+    "loss": 0.0
+   },
+   {
+    "ply": 14,
+    "played": "Qb6",
+    "best": "cxd4",
+    "loss": 0.05
+   },
+   {
+    "ply": 15,
+    "played": "Qc1",
+    "best": "Qb3",
+    "loss": 0.0
+   },
+   {
+    "ply": 16,
+    "played": "cxd4",
+    "best": "cxd4",
+    "loss": 0.0
+   },
+   {
+    "ply": 17,
+    "played": "exd4",
+    "best": "exd4",
+    "loss": 0.13
+   },
+   {
+    "ply": 18,
+    "played": "e5",
+    "best": "e5",
+    "loss": 0.0
+   },
+   {
+    "ply": 19,
+    "played": "dxe5",
+    "best": "dxe5",
+    "loss": 0.0
+   },
+   {
+    "ply": 20,
+    "played": "Nd5",
+    "best": "Nd5",
+    "loss": 0.13
+   },
+   {
+    "ply": 21,
+    "played": "Bh2",
+    "best": "Bg3",
+    "loss": 0.0
+   },
+   {
+    "ply": 22,
+    "played": "dxe5",
+    "best": "dxe5",
+    "loss": 0.12
+   },
+   {
+    "ply": 23,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.0
+   },
+   {
+    "ply": 24,
+    "played": "Nc6",
+    "best": "Nc6",
+    "loss": 0.02
+   },
+   {
+    "ply": 25,
+    "played": "Nbd2",
+    "best": "Na3",
+    "loss": 0.33
+   },
+   {
+    "ply": 26,
+    "played": "Qc7",
+    "best": "Nf4",
+    "loss": 0.15
+   },
+   {
+    "ply": 27,
+    "played": "Re1",
+    "best": "Re1",
+    "loss": 0.16
+   },
+   {
+    "ply": 28,
+    "played": "Nf4",
+    "best": "Bf5",
+    "loss": 0.0
+   },
+   {
+    "ply": 29,
+    "played": "Bxf4",
+    "best": "Bf1",
+    "loss": 0.16
+   },
+   {
+    "ply": 30,
+    "played": "exf4",
+    "best": "exf4",
+    "loss": 0.0
+   },
+   {
+    "ply": 31,
+    "played": "Bc4",
+    "best": "Bd3",
+    "loss": 0.12
+   },
+   {
+    "ply": 32,
+    "played": "Bd7",
+    "best": "Rd8",
+    "loss": 0.0
+   },
+   {
+    "ply": 33,
+    "played": "Bd3",
+    "best": "Bd5",
+    "loss": 0.21
+   },
+   {
+    "ply": 34,
+    "played": "Rad8",
+    "best": "Rad8",
+    "loss": 0.0
+   },
+   {
+    "ply": 35,
+    "played": "Qc2",
+    "best": "Qc2",
+    "loss": 0.03
+   },
+   {
+    "ply": 36,
+    "played": "Ne5",
+    "best": "Ne5",
+    "loss": 0.02
+   },
+   {
+    "ply": 37,
+    "played": "Be4",
+    "best": "Be4",
+    "loss": null
+   }
+  ]
+ },
+ "ruy-lopez": {
+  "0": [
+   {
+    "ply": 1,
+    "played": "e4",
+    "best": "Nf3",
+    "loss": 0.0
+   },
+   {
+    "ply": 2,
+    "played": "e5",
+    "best": "c5",
+    "loss": 0.0
+   },
+   {
+    "ply": 3,
+    "played": "Nf3",
+    "best": "Nf3",
+    "loss": 0.06
+   },
+   {
+    "ply": 4,
+    "played": "Nc6",
+    "best": "Nc6",
+    "loss": 0.01
+   },
+   {
+    "ply": 5,
+    "played": "Bb5",
+    "best": "d4",
+    "loss": 0.0
+   },
+   {
+    "ply": 6,
+    "played": "a6",
+    "best": "a6",
+    "loss": 0.0
+   },
+   {
+    "ply": 7,
+    "played": "Ba4",
+    "best": "Ba4",
+    "loss": 0.15
+   },
+   {
+    "ply": 8,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.0
+   },
+   {
+    "ply": 9,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.17
+   },
+   {
+    "ply": 10,
+    "played": "Be7",
+    "best": "Nxe4",
+    "loss": 0.02
+   },
+   {
+    "ply": 11,
+    "played": "Re1",
+    "best": "Re1",
+    "loss": 0.06
+   },
+   {
+    "ply": 12,
+    "played": "b5",
+    "best": "b5",
+    "loss": 0.02
+   },
+   {
+    "ply": 13,
+    "played": "Bb3",
+    "best": "Bb3",
+    "loss": 0.0
+   },
+   {
+    "ply": 14,
+    "played": "d6",
+    "best": "d6",
+    "loss": 0.06
+   },
+   {
+    "ply": 15,
+    "played": "c3",
+    "best": "c3",
+    "loss": 0.0
+   },
+   {
+    "ply": 16,
+    "played": "Na5",
+    "best": "Bg4",
+    "loss": 0.02
+   },
+   {
+    "ply": 17,
+    "played": "Bc2",
+    "best": "Bc2",
+    "loss": 0.03
+   },
+   {
+    "ply": 18,
+    "played": "c5",
+    "best": "c5",
+    "loss": 0.0
+   },
+   {
+    "ply": 19,
+    "played": "h3",
+    "best": "d4",
+    "loss": 0.0
+   },
+   {
+    "ply": 20,
+    "played": "O-O",
+    "best": "c4",
+    "loss": 0.31
+   },
+   {
+    "ply": 21,
+    "played": "d4",
+    "best": "d4",
+    "loss": 0.0
+   },
+   {
+    "ply": 22,
+    "played": "Qc7",
+    "best": "cxd4",
+    "loss": 0.12
+   },
+   {
+    "ply": 23,
+    "played": "d5",
+    "best": "d5",
+    "loss": 0.0
+   },
+   {
+    "ply": 24,
+    "played": "Nc4",
+    "best": "Nc4",
+    "loss": 0.0
+   },
+   {
+    "ply": 25,
+    "played": "b3",
+    "best": "b3",
+    "loss": 0.01
+   },
+   {
+    "ply": 26,
+    "played": "Nb6",
+    "best": "Nb6",
+    "loss": 0.11
+   },
+   {
+    "ply": 27,
+    "played": "a4",
+    "best": "Be3",
+    "loss": 0.0
+   },
+   {
+    "ply": 28,
+    "played": "c4",
+    "best": "c4",
+    "loss": 0.02
+   },
+   {
+    "ply": 29,
+    "played": "axb5",
+    "best": "bxc4",
+    "loss": 0.15
+   },
+   {
+    "ply": 30,
+    "played": "cxb3",
+    "best": "cxb3",
+    "loss": 0.0
+   },
+   {
+    "ply": 31,
+    "played": "Bd3",
+    "best": "Bd3",
+    "loss": 0.21
+   },
+   {
+    "ply": 32,
+    "played": "Nfd7",
+    "best": "Nfd7",
+    "loss": 0.01
+   },
+   {
+    "ply": 33,
+    "played": "Qxb3",
+    "best": "Nfd2",
+    "loss": 0.37
+   },
+   {
+    "ply": 34,
+    "played": "Nc5",
+    "best": "Nc5",
+    "loss": 0.0
+   },
+   {
+    "ply": 35,
+    "played": "Qc2",
+    "best": "Qc2",
+    "loss": 0.24
+   },
+   {
+    "ply": 36,
+    "played": "Nxd3",
+    "best": "f5",
+    "loss": 0.17
+   },
+   {
+    "ply": 37,
+    "played": "Qxd3",
+    "best": "Qxd3",
+    "loss": 0.21
+   },
+   {
+    "ply": 38,
+    "played": "f5",
+    "best": "f5",
+    "loss": 0.17
+   },
+   {
+    "ply": 39,
+    "played": "Nbd2",
+    "best": "Nfd2",
+    "loss": 0.16
+   },
+   {
+    "ply": 40,
+    "played": "Qb7",
+    "best": "axb5",
+    "loss": 0.65
+   },
+   {
+    "ply": 41,
+    "played": "Ba3",
+    "best": "Ba3",
+    "loss": 0.38
+   },
+   {
+    "ply": 42,
+    "played": "axb5",
+    "best": "fxe4",
+    "loss": 0.22
+   },
+   {
+    "ply": 43,
+    "played": "Qxb5",
+    "best": "Qxb5",
+    "loss": 0.17
+   },
+   {
+    "ply": 44,
+    "played": "fxe4",
+    "best": "Rd8",
+    "loss": 0.0
+   },
+   {
+    "ply": 45,
+    "played": "Nxe4",
+    "best": "Nxe4",
+    "loss": 0.0
+   },
+   {
+    "ply": 46,
+    "played": "Nxd5",
+    "best": "Nxd5",
+    "loss": 0.32
+   },
+   {
+    "ply": 47,
+    "played": "Qxb7",
+    "best": "Qxb7",
+    "loss": null
+   }
+  ],
+  "1": [
+   {
+    "ply": 1,
+    "played": "e4",
+    "best": "e4",
+    "loss": 0.07
+   },
+   {
+    "ply": 2,
+    "played": "e5",
+    "best": "e5",
+    "loss": 0.0
+   },
+   {
+    "ply": 3,
+    "played": "Nf3",
+    "best": "Nf3",
+    "loss": 0.11
+   },
+   {
+    "ply": 4,
+    "played": "Nc6",
+    "best": "Nc6",
+    "loss": 0.0
+   },
+   {
+    "ply": 5,
+    "played": "Bb5",
+    "best": "Bb5",
+    "loss": 0.06
+   },
+   {
+    "ply": 6,
+    "played": "a6",
+    "best": "a6",
+    "loss": 0.02
+   },
+   {
+    "ply": 7,
+    "played": "Bxc6",
+    "best": "Ba4",
+    "loss": 0.43
+   },
+   {
+    "ply": 8,
+    "played": "dxc6",
+    "best": "dxc6",
+    "loss": 0.0
+   },
+   {
+    "ply": 9,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.0
+   },
+   {
+    "ply": 10,
+    "played": "f6",
+    "best": "Qd6",
+    "loss": 0.44
+   },
+   {
+    "ply": 11,
+    "played": "d4",
+    "best": "d4",
+    "loss": 0.0
+   },
+   {
+    "ply": 12,
+    "played": "exd4",
+    "best": "Bg4",
+    "loss": 0.15
+   },
+   {
+    "ply": 13,
+    "played": "Nxd4",
+    "best": "Nxd4",
+    "loss": 0.17
+   },
+   {
+    "ply": 14,
+    "played": "c5",
+    "best": "c5",
+    "loss": 0.09
+   },
+   {
+    "ply": 15,
+    "played": "Nb3",
+    "best": "Nb3",
+    "loss": 0.13
+   },
+   {
+    "ply": 16,
+    "played": "Qxd1",
+    "best": "Qxd1",
+    "loss": 0.0
+   },
+   {
+    "ply": 17,
+    "played": "Rxd1",
+    "best": "Rxd1",
+    "loss": 0.11
+   },
+   {
+    "ply": 18,
+    "played": "Bd7",
+    "best": "Bg4",
+    "loss": 0.03
+   },
+   {
+    "ply": 19,
+    "played": "Bf4",
+    "best": "a4",
+    "loss": 0.35
+   },
+   {
+    "ply": 20,
+    "played": "O-O-O",
+    "best": "O-O-O",
+    "loss": 0.04
+   },
+   {
+    "ply": 21,
+    "played": "Nc3",
+    "best": "Nc3",
+    "loss": 0.0
+   },
+   {
+    "ply": 22,
+    "played": "Be6",
+    "best": "Be6",
+    "loss": 0.07
+   },
+   {
+    "ply": 23,
+    "played": "Rxd8+",
+    "best": "Rxd8+",
+    "loss": 0.16
+   },
+   {
+    "ply": 24,
+    "played": "Kxd8",
+    "best": "Kxd8",
+    "loss": 0.0
+   },
+   {
+    "ply": 25,
+    "played": "Rd1+",
+    "best": "a4",
+    "loss": 0.09
+   },
+   {
+    "ply": 26,
+    "played": "Kc8",
+    "best": "Kc8",
+    "loss": 0.0
+   },
+   {
+    "ply": 27,
+    "played": "a4",
+    "best": "a4",
+    "loss": 0.05
+   },
+   {
+    "ply": 28,
+    "played": "Bxb3",
+    "best": "Bxb3",
+    "loss": 0.0
+   },
+   {
+    "ply": 29,
+    "played": "cxb3",
+    "best": "cxb3",
+    "loss": 0.09
+   },
+   {
+    "ply": 30,
+    "played": "Ne7",
+    "best": "Ne7",
+    "loss": 0.06
+   },
+   {
+    "ply": 31,
+    "played": "h4",
+    "best": "h4",
+    "loss": 0.0
+   },
+   {
+    "ply": 32,
+    "played": "Nc6",
+    "best": "Nc6",
+    "loss": 0.06
+   },
+   {
+    "ply": 33,
+    "played": "Kf1",
+    "best": "Nd5",
+    "loss": 0.04
+   },
+   {
+    "ply": 34,
+    "played": "Be7",
+    "best": "Nb4",
+    "loss": 0.0
+   },
+   {
+    "ply": 35,
+    "played": "Nd5",
+    "best": "Nd5",
+    "loss": null
+   }
+  ],
+  "2": [
+   {
+    "ply": 1,
+    "played": "e4",
+    "best": "e4",
+    "loss": 0.01
+   },
+   {
+    "ply": 2,
+    "played": "e5",
+    "best": "e5",
+    "loss": 0.0
+   },
+   {
+    "ply": 3,
+    "played": "Nf3",
+    "best": "Nf3",
+    "loss": 0.06
+   },
+   {
+    "ply": 4,
+    "played": "Nc6",
+    "best": "Nc6",
+    "loss": 0.01
+   },
+   {
+    "ply": 5,
+    "played": "Bb5",
+    "best": "Bb5",
+    "loss": 0.04
+   },
+   {
+    "ply": 6,
+    "played": "Nf6",
+    "best": "a6",
+    "loss": 0.21
+   },
+   {
+    "ply": 7,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.0
+   },
+   {
+    "ply": 8,
+    "played": "Nxe4",
+    "best": "Bc5",
+    "loss": 0.21
+   },
+   {
+    "ply": 9,
+    "played": "d4",
+    "best": "Re1",
+    "loss": 0.35
+   },
+   {
+    "ply": 10,
+    "played": "Nd6",
+    "best": "Nd6",
+    "loss": 0.0
+   },
+   {
+    "ply": 11,
+    "played": "Bxc6",
+    "best": "Bxc6",
+    "loss": 0.03
+   },
+   {
+    "ply": 12,
+    "played": "dxc6",
+    "best": "dxc6",
+    "loss": 0.23
+   },
+   {
+    "ply": 13,
+    "played": "dxe5",
+    "best": "dxe5",
+    "loss": 0.0
+   },
+   {
+    "ply": 14,
+    "played": "Nf5",
+    "best": "Nf5",
+    "loss": 0.0
+   },
+   {
+    "ply": 15,
+    "played": "Qxd8+",
+    "best": "Qxd8+",
+    "loss": 0.05
+   },
+   {
+    "ply": 16,
+    "played": "Kxd8",
+    "best": "Kxd8",
+    "loss": 0.0
+   },
+   {
+    "ply": 17,
+    "played": "Nc3",
+    "best": "h3",
+    "loss": 0.02
+   },
+   {
+    "ply": 18,
+    "played": "Ke8",
+    "best": "h6",
+    "loss": 0.02
+   },
+   {
+    "ply": 19,
+    "played": "h3",
+    "best": "h3",
+    "loss": 0.0
+   },
+   {
+    "ply": 20,
+    "played": "Be6",
+    "best": "a5",
+    "loss": 0.12
+   },
+   {
+    "ply": 21,
+    "played": "g4",
+    "best": "g4",
+    "loss": 0.0
+   },
+   {
+    "ply": 22,
+    "played": "Ne7",
+    "best": "Ne7",
+    "loss": 0.04
+   },
+   {
+    "ply": 23,
+    "played": "Nd4",
+    "best": "Ng5",
+    "loss": 0.0
+   },
+   {
+    "ply": 24,
+    "played": "Bd7",
+    "best": "Bd7",
+    "loss": 0.15
+   },
+   {
+    "ply": 25,
+    "played": "f4",
+    "best": "f4",
+    "loss": 0.0
+   },
+   {
+    "ply": 26,
+    "played": "Nd5",
+    "best": "Nd5",
+    "loss": 0.52
+   },
+   {
+    "ply": 27,
+    "played": "Nxd5",
+    "best": "Nxd5",
+    "loss": 0.0
+   },
+   {
+    "ply": 28,
+    "played": "cxd5",
+    "best": "cxd5",
+    "loss": 0.04
+   },
+   {
+    "ply": 29,
+    "played": "f5",
+    "best": "f5",
+    "loss": 0.0
+   },
+   {
+    "ply": 30,
+    "played": "c5",
+    "best": "c5",
+    "loss": 0.22
+   },
+   {
+    "ply": 31,
+    "played": "Nf3",
+    "best": "Nf3",
+    "loss": 0.0
+   },
+   {
+    "ply": 32,
+    "played": "Bc6",
+    "best": "h5",
+    "loss": 0.25
+   },
+   {
+    "ply": 33,
+    "played": "Bf4",
+    "best": "c3",
+    "loss": 0.13
+   },
+   {
+    "ply": 34,
+    "played": "d4",
+    "best": "d4",
+    "loss": 0.09
+   },
+   {
+    "ply": 35,
+    "played": "Rae1",
+    "best": "Rae1",
+    "loss": 0.0
+   },
+   {
+    "ply": 36,
+    "played": "Rd8",
+    "best": "g6",
+    "loss": 0.24
+   },
+   {
+    "ply": 37,
+    "played": "Kh2",
+    "best": "Kh2",
+    "loss": null
+   }
+  ]
+ },
+ "queens-gambit": {
+  "0": [
+   {
+    "ply": 1,
+    "played": "d4",
+    "best": "d4",
+    "loss": 0.0
+   },
+   {
+    "ply": 2,
+    "played": "d5",
+    "best": "Nf6",
+    "loss": 0.0
+   },
+   {
+    "ply": 3,
+    "played": "c4",
+    "best": "c4",
+    "loss": 0.0
+   },
+   {
+    "ply": 4,
+    "played": "e6",
+    "best": "c5",
+    "loss": 0.04
+   },
+   {
+    "ply": 5,
+    "played": "Nc3",
+    "best": "Nf3",
+    "loss": 0.07
+   },
+   {
+    "ply": 6,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.1
+   },
+   {
+    "ply": 7,
+    "played": "Bg5",
+    "best": "Nf3",
+    "loss": 0.0
+   },
+   {
+    "ply": 8,
+    "played": "Be7",
+    "best": "dxc4",
+    "loss": 0.13
+   },
+   {
+    "ply": 9,
+    "played": "e3",
+    "best": "e3",
+    "loss": 0.13
+   },
+   {
+    "ply": 10,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.0
+   },
+   {
+    "ply": 11,
+    "played": "Nf3",
+    "best": "Nf3",
+    "loss": 0.0
+   },
+   {
+    "ply": 12,
+    "played": "b6",
+    "best": "h6",
+    "loss": 0.0
+   },
+   {
+    "ply": 13,
+    "played": "cxd5",
+    "best": "Bd3",
+    "loss": 0.07
+   },
+   {
+    "ply": 14,
+    "played": "Nxd5",
+    "best": "Nxd5",
+    "loss": 0.0
+   },
+   {
+    "ply": 15,
+    "played": "Nxd5",
+    "best": "Bxe7",
+    "loss": 0.0
+   },
+   {
+    "ply": 16,
+    "played": "exd5",
+    "best": "exd5",
+    "loss": 0.0
+   },
+   {
+    "ply": 17,
+    "played": "Bxe7",
+    "best": "Bxe7",
+    "loss": 0.0
+   },
+   {
+    "ply": 18,
+    "played": "Qxe7",
+    "best": "Qxe7",
+    "loss": 0.0
+   },
+   {
+    "ply": 19,
+    "played": "Rc1",
+    "best": "Rc1",
+    "loss": 0.07
+   },
+   {
+    "ply": 20,
+    "played": "Bb7",
+    "best": "Bb7",
+    "loss": 0.0
+   },
+   {
+    "ply": 21,
+    "played": "Bd3",
+    "best": "Qa4",
+    "loss": 0.02
+   },
+   {
+    "ply": 22,
+    "played": "g6",
+    "best": "g6",
+    "loss": 0.03
+   },
+   {
+    "ply": 23,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.07
+   },
+   {
+    "ply": 24,
+    "played": "c5",
+    "best": "c5",
+    "loss": 0.0
+   },
+   {
+    "ply": 25,
+    "played": "b3",
+    "best": "b3",
+    "loss": 0.06
+   },
+   {
+    "ply": 26,
+    "played": "Nd7",
+    "best": "Rc8",
+    "loss": 0.0
+   },
+   {
+    "ply": 27,
+    "played": "Qd2",
+    "best": "Rc2",
+    "loss": 0.03
+   },
+   {
+    "ply": 28,
+    "played": "Rfc8",
+    "best": "Rfc8",
+    "loss": 0.0
+   },
+   {
+    "ply": 29,
+    "played": "Qb2",
+    "best": "h3",
+    "loss": 0.04
+   },
+   {
+    "ply": 30,
+    "played": "a5",
+    "best": "Rc7",
+    "loss": 0.0
+   },
+   {
+    "ply": 31,
+    "played": "Bb5",
+    "best": "Bb5",
+    "loss": 0.02
+   },
+   {
+    "ply": 32,
+    "played": "Bc6",
+    "best": "Bc6",
+    "loss": 0.01
+   },
+   {
+    "ply": 33,
+    "played": "Bxc6",
+    "best": "Bxc6",
+    "loss": 0.0
+   },
+   {
+    "ply": 34,
+    "played": "Rxc6",
+    "best": "Rxc6",
+    "loss": 0.0
+   },
+   {
+    "ply": 35,
+    "played": "Rfd1",
+    "best": "Rfd1",
+    "loss": null
+   }
+  ],
+  "1": [
+   {
+    "ply": 1,
+    "played": "d4",
+    "best": "d4",
+    "loss": 0.0
+   },
+   {
+    "ply": 2,
+    "played": "d5",
+    "best": "Nf6",
+    "loss": 0.04
+   },
+   {
+    "ply": 3,
+    "played": "c4",
+    "best": "c4",
+    "loss": 0.01
+   },
+   {
+    "ply": 4,
+    "played": "dxc4",
+    "best": "e6",
+    "loss": 0.0
+   },
+   {
+    "ply": 5,
+    "played": "e3",
+    "best": "e3",
+    "loss": 0.24
+   },
+   {
+    "ply": 6,
+    "played": "Nf6",
+    "best": "e5",
+    "loss": 0.0
+   },
+   {
+    "ply": 7,
+    "played": "Bxc4",
+    "best": "Bxc4",
+    "loss": 0.0
+   },
+   {
+    "ply": 8,
+    "played": "e6",
+    "best": "e6",
+    "loss": 0.07
+   },
+   {
+    "ply": 9,
+    "played": "Nf3",
+    "best": "Nf3",
+    "loss": 0.0
+   },
+   {
+    "ply": 10,
+    "played": "c5",
+    "best": "a6",
+    "loss": 0.12
+   },
+   {
+    "ply": 11,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.02
+   },
+   {
+    "ply": 12,
+    "played": "a6",
+    "best": "a6",
+    "loss": 0.0
+   },
+   {
+    "ply": 13,
+    "played": "dxc5",
+    "best": "dxc5",
+    "loss": 0.01
+   },
+   {
+    "ply": 14,
+    "played": "Qxd1",
+    "best": "Qxd1",
+    "loss": 0.07
+   },
+   {
+    "ply": 15,
+    "played": "Rxd1",
+    "best": "Rxd1",
+    "loss": 0.09
+   },
+   {
+    "ply": 16,
+    "played": "Bxc5",
+    "best": "Bxc5",
+    "loss": 0.08
+   },
+   {
+    "ply": 17,
+    "played": "Be2",
+    "best": "Be2",
+    "loss": 0.0
+   },
+   {
+    "ply": 18,
+    "played": "b6",
+    "best": "b6",
+    "loss": 0.18
+   },
+   {
+    "ply": 19,
+    "played": "Nd4",
+    "best": "Ne5",
+    "loss": 0.28
+   },
+   {
+    "ply": 20,
+    "played": "Bb7",
+    "best": "Bb7",
+    "loss": 0.0
+   },
+   {
+    "ply": 21,
+    "played": "Nc3",
+    "best": "Nc3",
+    "loss": 0.13
+   },
+   {
+    "ply": 22,
+    "played": "Nbd7",
+    "best": "Nbd7",
+    "loss": 0.09
+   },
+   {
+    "ply": 23,
+    "played": "a3",
+    "best": "Bd2",
+    "loss": 0.24
+   },
+   {
+    "ply": 24,
+    "played": "Rc8",
+    "best": "Rc8",
+    "loss": 0.0
+   },
+   {
+    "ply": 25,
+    "played": "Bd2",
+    "best": "Nb3",
+    "loss": 0.09
+   },
+   {
+    "ply": 26,
+    "played": "g5",
+    "best": "g5",
+    "loss": 0.03
+   },
+   {
+    "ply": 27,
+    "played": "b4",
+    "best": "Rac1",
+    "loss": 0.28
+   },
+   {
+    "ply": 28,
+    "played": "Bd6",
+    "best": "Bd6",
+    "loss": 0.0
+   },
+   {
+    "ply": 29,
+    "played": "Rac1",
+    "best": "Rac1",
+    "loss": 0.03
+   },
+   {
+    "ply": 30,
+    "played": "Ke7",
+    "best": "Ke7",
+    "loss": 0.0
+   },
+   {
+    "ply": 31,
+    "played": "Be1",
+    "best": "Be1",
+    "loss": 0.04
+   },
+   {
+    "ply": 32,
+    "played": "Rhd8",
+    "best": "Rhd8",
+    "loss": 0.02
+   },
+   {
+    "ply": 33,
+    "played": "b5",
+    "best": "b5",
+    "loss": 0.31
+   },
+   {
+    "ply": 34,
+    "played": "a5",
+    "best": "a5",
+    "loss": 0.27
+   },
+   {
+    "ply": 35,
+    "played": "Nc6+",
+    "best": "Nc6+",
+    "loss": null
+   }
+  ],
+  "2": [
+   {
+    "ply": 1,
+    "played": "d4",
+    "best": "e4",
+    "loss": 0.06
+   },
+   {
+    "ply": 2,
+    "played": "d5",
+    "best": "d5",
+    "loss": 0.04
+   },
+   {
+    "ply": 3,
+    "played": "c4",
+    "best": "c4",
+    "loss": 0.0
+   },
+   {
+    "ply": 4,
+    "played": "c6",
+    "best": "dxc4",
+    "loss": 0.09
+   },
+   {
+    "ply": 5,
+    "played": "Nf3",
+    "best": "e3",
+    "loss": 0.13
+   },
+   {
+    "ply": 6,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.04
+   },
+   {
+    "ply": 7,
+    "played": "Nc3",
+    "best": "e3",
+    "loss": 0.06
+   },
+   {
+    "ply": 8,
+    "played": "e6",
+    "best": "dxc4",
+    "loss": 0.05
+   },
+   {
+    "ply": 9,
+    "played": "Bg5",
+    "best": "Bg5",
+    "loss": 0.0
+   },
+   {
+    "ply": 10,
+    "played": "Be7",
+    "best": "Nbd7",
+    "loss": 0.0
+   },
+   {
+    "ply": 11,
+    "played": "e3",
+    "best": "e3",
+    "loss": 0.04
+   },
+   {
+    "ply": 12,
+    "played": "O-O",
+    "best": "Nbd7",
+    "loss": 0.0
+   },
+   {
+    "ply": 13,
+    "played": "a3",
+    "best": "a3",
+    "loss": 0.08
+   },
+   {
+    "ply": 14,
+    "played": "Nbd7",
+    "best": "h6",
+    "loss": 0.0
+   },
+   {
+    "ply": 15,
+    "played": "Qc2",
+    "best": "Qc2",
+    "loss": 0.21
+   },
+   {
+    "ply": 16,
+    "played": "b6",
+    "best": "b6",
+    "loss": 0.0
+   },
+   {
+    "ply": 17,
+    "played": "cxd5",
+    "best": "cxd5",
+    "loss": 0.03
+   },
+   {
+    "ply": 18,
+    "played": "cxd5",
+    "best": "cxd5",
+    "loss": 0.0
+   },
+   {
+    "ply": 19,
+    "played": "Bd3",
+    "best": "Bd3",
+    "loss": 0.0
+   },
+   {
+    "ply": 20,
+    "played": "Bb7",
+    "best": "Bb7",
+    "loss": 0.09
+   },
+   {
+    "ply": 21,
+    "played": "h3",
+    "best": "Bh4",
+    "loss": 0.08
+   },
+   {
+    "ply": 22,
+    "played": "Rc8",
+    "best": "Rc8",
+    "loss": 0.01
+   },
+   {
+    "ply": 23,
+    "played": "Qb3",
+    "best": "Nd2",
+    "loss": 0.0
+   },
+   {
+    "ply": 24,
+    "played": "Ne4",
+    "best": "a6",
+    "loss": 0.09
+   },
+   {
+    "ply": 25,
+    "played": "Bxe7",
+    "best": "Bxe7",
+    "loss": 0.09
+   },
+   {
+    "ply": 26,
+    "played": "Qxe7",
+    "best": "Qxe7",
+    "loss": 0.0
+   },
+   {
+    "ply": 27,
+    "played": "Ne2",
+    "best": "Ne2",
+    "loss": 0.03
+   },
+   {
+    "ply": 28,
+    "played": "Nd6",
+    "best": "e5",
+    "loss": 0.02
+   },
+   {
+    "ply": 29,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.0
+   },
+   {
+    "ply": 30,
+    "played": "Nb8",
+    "best": "Nb8",
+    "loss": 0.0
+   },
+   {
+    "ply": 31,
+    "played": "Rfc1",
+    "best": "Rfc1",
+    "loss": 0.08
+   },
+   {
+    "ply": 32,
+    "played": "h6",
+    "best": "Ba6",
+    "loss": 0.15
+   },
+   {
+    "ply": 33,
+    "played": "Qd1",
+    "best": "Rc3",
+    "loss": 0.07
+   },
+   {
+    "ply": 34,
+    "played": "Nc4",
+    "best": "Nc6",
+    "loss": 0.05
+   },
+   {
+    "ply": 35,
+    "played": "Rab1",
+    "best": "Qb3",
+    "loss": 0.0
+   },
+   {
+    "ply": 36,
+    "played": "Ba6",
+    "best": "Rc7",
+    "loss": null
+   }
+  ]
+ },
+ "vienna-game": {
+  "0": [
+   {
+    "ply": 1,
+    "played": "e4",
+    "best": "e4",
+    "loss": 0.02
+   },
+   {
+    "ply": 2,
+    "played": "e5",
+    "best": "e5",
+    "loss": 0.1
+   },
+   {
+    "ply": 3,
+    "played": "Nc3",
+    "best": "Nf3",
+    "loss": 0.15
+   },
+   {
+    "ply": 4,
+    "played": "Nf6",
+    "best": "Nc6",
+    "loss": 0.0
+   },
+   {
+    "ply": 5,
+    "played": "g3",
+    "best": "Nf3",
+    "loss": 0.39
+   },
+   {
+    "ply": 6,
+    "played": "d5",
+    "best": "d5",
+    "loss": 0.05
+   },
+   {
+    "ply": 7,
+    "played": "exd5",
+    "best": "exd5",
+    "loss": 0.1
+   },
+   {
+    "ply": 8,
+    "played": "Nxd5",
+    "best": "Nxd5",
+    "loss": 0.09
+   },
+   {
+    "ply": 9,
+    "played": "Bg2",
+    "best": "Bg2",
+    "loss": 0.0
+   },
+   {
+    "ply": 10,
+    "played": "Be6",
+    "best": "Nxc3",
+    "loss": 0.29
+   },
+   {
+    "ply": 11,
+    "played": "Nf3",
+    "best": "Nf3",
+    "loss": 0.0
+   },
+   {
+    "ply": 12,
+    "played": "Nc6",
+    "best": "Nxc3",
+    "loss": 0.15
+   },
+   {
+    "ply": 13,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.1
+   },
+   {
+    "ply": 14,
+    "played": "Nxc3",
+    "best": "Nxc3",
+    "loss": 0.0
+   },
+   {
+    "ply": 15,
+    "played": "bxc3",
+    "best": "bxc3",
+    "loss": 0.4
+   },
+   {
+    "ply": 16,
+    "played": "e4",
+    "best": "e4",
+    "loss": 0.0
+   },
+   {
+    "ply": 17,
+    "played": "Ne1",
+    "best": "Ne1",
+    "loss": 0.12
+   },
+   {
+    "ply": 18,
+    "played": "f5",
+    "best": "f5",
+    "loss": 0.0
+   },
+   {
+    "ply": 19,
+    "played": "d3",
+    "best": "d3",
+    "loss": 0.0
+   },
+   {
+    "ply": 20,
+    "played": "Qd7",
+    "best": "Qd7",
+    "loss": 0.1
+   },
+   {
+    "ply": 21,
+    "played": "Qe2",
+    "best": "Qe2",
+    "loss": 0.03
+   },
+   {
+    "ply": 22,
+    "played": "O-O-O",
+    "best": "O-O-O",
+    "loss": 0.0
+   },
+   {
+    "ply": 23,
+    "played": "dxe4",
+    "best": "dxe4",
+    "loss": 0.09
+   },
+   {
+    "ply": 24,
+    "played": "fxe4",
+    "best": "fxe4",
+    "loss": 0.0
+   },
+   {
+    "ply": 25,
+    "played": "Bxe4",
+    "best": "Bf4",
+    "loss": 0.0
+   },
+   {
+    "ply": 26,
+    "played": "Re8",
+    "best": "Bg4",
+    "loss": 0.2
+   },
+   {
+    "ply": 27,
+    "played": "Qd3",
+    "best": "Qd3",
+    "loss": 0.11
+   },
+   {
+    "ply": 28,
+    "played": "Bc5",
+    "best": "Bh3",
+    "loss": 0.14
+   },
+   {
+    "ply": 29,
+    "played": "Bf4",
+    "best": "Nf3",
+    "loss": 0.0
+   },
+   {
+    "ply": 30,
+    "played": "Bg4",
+    "best": "Bh3",
+    "loss": 0.0
+   },
+   {
+    "ply": 31,
+    "played": "Qc4",
+    "best": "Bg2",
+    "loss": 0.15
+   },
+   {
+    "ply": 32,
+    "played": "Bb6",
+    "best": "Bh3",
+    "loss": 0.08
+   },
+   {
+    "ply": 33,
+    "played": "Nd3",
+    "best": "Nd3",
+    "loss": 0.0
+   },
+   {
+    "ply": 34,
+    "played": "Na5",
+    "best": "Be6",
+    "loss": 0.08
+   },
+   {
+    "ply": 35,
+    "played": "Qb4",
+    "best": "Qb4",
+    "loss": null
+   }
+  ],
+  "1": [
+   {
+    "ply": 1,
+    "played": "e4",
+    "best": "e4",
+    "loss": 0.0
+   },
+   {
+    "ply": 2,
+    "played": "e5",
+    "best": "e5",
+    "loss": 0.01
+   },
+   {
+    "ply": 3,
+    "played": "Nc3",
+    "best": "Nf3",
+    "loss": 0.27
+   },
+   {
+    "ply": 4,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.0
+   },
+   {
+    "ply": 5,
+    "played": "f4",
+    "best": "Nf3",
+    "loss": 0.29
+   },
+   {
+    "ply": 6,
+    "played": "d5",
+    "best": "d5",
+    "loss": 0.02
+   },
+   {
+    "ply": 7,
+    "played": "fxe5",
+    "best": "exd5",
+    "loss": 0.0
+   },
+   {
+    "ply": 8,
+    "played": "Nxe4",
+    "best": "Nxe4",
+    "loss": 0.0
+   },
+   {
+    "ply": 9,
+    "played": "Nf3",
+    "best": "Nf3",
+    "loss": 0.07
+   },
+   {
+    "ply": 10,
+    "played": "Be7",
+    "best": "Be7",
+    "loss": 0.12
+   },
+   {
+    "ply": 11,
+    "played": "d3",
+    "best": "Be2",
+    "loss": 0.09
+   },
+   {
+    "ply": 12,
+    "played": "Nxc3",
+    "best": "Nxc3",
+    "loss": 0.0
+   },
+   {
+    "ply": 13,
+    "played": "bxc3",
+    "best": "bxc3",
+    "loss": 0.08
+   },
+   {
+    "ply": 14,
+    "played": "O-O",
+    "best": "f6",
+    "loss": 0.01
+   },
+   {
+    "ply": 15,
+    "played": "Be2",
+    "best": "d4",
+    "loss": 0.0
+   },
+   {
+    "ply": 16,
+    "played": "f6",
+    "best": "f6",
+    "loss": 0.07
+   },
+   {
+    "ply": 17,
+    "played": "exf6",
+    "best": "exf6",
+    "loss": 0.17
+   },
+   {
+    "ply": 18,
+    "played": "Bxf6",
+    "best": "Bxf6",
+    "loss": 0.0
+   },
+   {
+    "ply": 19,
+    "played": "d4",
+    "best": "d4",
+    "loss": 0.03
+   },
+   {
+    "ply": 20,
+    "played": "Bh4+",
+    "best": "Bh4+",
+    "loss": 0.0
+   },
+   {
+    "ply": 21,
+    "played": "g3",
+    "best": "g3",
+    "loss": 0.04
+   },
+   {
+    "ply": 22,
+    "played": "Be7",
+    "best": "Bf6",
+    "loss": 0.12
+   },
+   {
+    "ply": 23,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.0
+   },
+   {
+    "ply": 24,
+    "played": "Bh3",
+    "best": "Nd7",
+    "loss": 0.15
+   },
+   {
+    "ply": 25,
+    "played": "Re1",
+    "best": "Re1",
+    "loss": 0.0
+   },
+   {
+    "ply": 26,
+    "played": "Nc6",
+    "best": "Nd7",
+    "loss": 0.0
+   },
+   {
+    "ply": 27,
+    "played": "Bf1",
+    "best": "Rb1",
+    "loss": 0.31
+   },
+   {
+    "ply": 28,
+    "played": "Bxf1",
+    "best": "Qd7",
+    "loss": 0.09
+   },
+   {
+    "ply": 29,
+    "played": "Rxf1",
+    "best": "Rxf1",
+    "loss": 0.07
+   },
+   {
+    "ply": 30,
+    "played": "Na5",
+    "best": "Qd7",
+    "loss": 0.2
+   },
+   {
+    "ply": 31,
+    "played": "Qe2",
+    "best": "Qe2",
+    "loss": 0.0
+   },
+   {
+    "ply": 32,
+    "played": "Qe8",
+    "best": "Qe8",
+    "loss": 0.11
+   },
+   {
+    "ply": 33,
+    "played": "Bf4",
+    "best": "Qe6+",
+    "loss": 0.18
+   },
+   {
+    "ply": 34,
+    "played": "Bd6",
+    "best": "Bd6",
+    "loss": 0.02
+   },
+   {
+    "ply": 35,
+    "played": "Be5",
+    "best": "Be5",
+    "loss": null
+   }
+  ],
+  "2": [
+   {
+    "ply": 1,
+    "played": "e4",
+    "best": "e4",
+    "loss": 0.18
+   },
+   {
+    "ply": 2,
+    "played": "e5",
+    "best": "e5",
+    "loss": 0.0
+   },
+   {
+    "ply": 3,
+    "played": "Nc3",
+    "best": "Nf3",
+    "loss": 0.1
+   },
+   {
+    "ply": 4,
+    "played": "Nc6",
+    "best": "Nf6",
+    "loss": 0.03
+   },
+   {
+    "ply": 5,
+    "played": "f4",
+    "best": "Nf3",
+    "loss": 0.74
+   },
+   {
+    "ply": 6,
+    "played": "exf4",
+    "best": "exf4",
+    "loss": 0.0
+   },
+   {
+    "ply": 7,
+    "played": "Nf3",
+    "best": "h4",
+    "loss": 0.0
+   },
+   {
+    "ply": 8,
+    "played": "g5",
+    "best": "g5",
+    "loss": 0.0
+   },
+   {
+    "ply": 9,
+    "played": "d4",
+    "best": "g3",
+    "loss": 0.62
+   },
+   {
+    "ply": 10,
+    "played": "g4",
+    "best": "g4",
+    "loss": 0.07
+   },
+   {
+    "ply": 11,
+    "played": "Bxf4",
+    "best": "Ne5",
+    "loss": 0.6
+   },
+   {
+    "ply": 12,
+    "played": "gxf3",
+    "best": "gxf3",
+    "loss": null
+   }
+  ]
+ },
+ "reti-opening": {
+  "0": [
+   {
+    "ply": 1,
+    "played": "Nf3",
+    "best": "d4",
+    "loss": 0.0
+   },
+   {
+    "ply": 2,
+    "played": "d5",
+    "best": "Nf6",
+    "loss": 0.09
+   },
+   {
+    "ply": 3,
+    "played": "c4",
+    "best": "d4",
+    "loss": 0.64
+   },
+   {
+    "ply": 4,
+    "played": "e6",
+    "best": "d4",
+    "loss": 0.51
+   },
+   {
+    "ply": 5,
+    "played": "g3",
+    "best": "d4",
+    "loss": 0.05
+   },
+   {
+    "ply": 6,
+    "played": "Nf6",
+    "best": "d4",
+    "loss": 0.03
+   },
+   {
+    "ply": 7,
+    "played": "Bg2",
+    "best": "Bg2",
+    "loss": 0.01
+   },
+   {
+    "ply": 8,
+    "played": "Be7",
+    "best": "c5",
+    "loss": 0.12
+   },
+   {
+    "ply": 9,
+    "played": "O-O",
+    "best": "d4",
+    "loss": 0.02
+   },
+   {
+    "ply": 10,
+    "played": "O-O",
+    "best": "c5",
+    "loss": 0.13
+   },
+   {
+    "ply": 11,
+    "played": "d3",
+    "best": "d4",
+    "loss": 0.43
+   },
+   {
+    "ply": 12,
+    "played": "c5",
+    "best": "Nc6",
+    "loss": 0.09
+   },
+   {
+    "ply": 13,
+    "played": "cxd5",
+    "best": "cxd5",
+    "loss": 0.0
+   },
+   {
+    "ply": 14,
+    "played": "exd5",
+    "best": "exd5",
+    "loss": 0.06
+   },
+   {
+    "ply": 15,
+    "played": "d4",
+    "best": "d4",
+    "loss": 0.0
+   },
+   {
+    "ply": 16,
+    "played": "c4",
+    "best": "Nc6",
+    "loss": 0.03
+   },
+   {
+    "ply": 17,
+    "played": "Nc3",
+    "best": "Nc3",
+    "loss": 0.0
+   },
+   {
+    "ply": 18,
+    "played": "h6",
+    "best": "Nc6",
+    "loss": 0.08
+   },
+   {
+    "ply": 19,
+    "played": "Ne5",
+    "best": "Ne5",
+    "loss": 0.0
+   },
+   {
+    "ply": 20,
+    "played": "Nc6",
+    "best": "Bb4",
+    "loss": 0.0
+   },
+   {
+    "ply": 21,
+    "played": "b3",
+    "best": "b3",
+    "loss": 0.1
+   },
+   {
+    "ply": 22,
+    "played": "cxb3",
+    "best": "cxb3",
+    "loss": 0.0
+   },
+   {
+    "ply": 23,
+    "played": "Nxc6",
+    "best": "Nxc6",
+    "loss": 0.0
+   },
+   {
+    "ply": 24,
+    "played": "bxc6",
+    "best": "bxc6",
+    "loss": 0.12
+   },
+   {
+    "ply": 25,
+    "played": "axb3",
+    "best": "axb3",
+    "loss": 0.0
+   },
+   {
+    "ply": 26,
+    "played": "Bb4",
+    "best": "Bb4",
+    "loss": 0.12
+   },
+   {
+    "ply": 27,
+    "played": "Na4",
+    "best": "Na4",
+    "loss": 0.0
+   },
+   {
+    "ply": 28,
+    "played": "Qe7",
+    "best": "Ne4",
+    "loss": 0.21
+   },
+   {
+    "ply": 29,
+    "played": "Bd2",
+    "best": "Nb6",
+    "loss": 0.0
+   },
+   {
+    "ply": 30,
+    "played": "Bd6",
+    "best": "Bd6",
+    "loss": 0.16
+   },
+   {
+    "ply": 31,
+    "played": "Nb6",
+    "best": "Nb6",
+    "loss": 0.0
+   },
+   {
+    "ply": 32,
+    "played": "Rb8",
+    "best": "Rb8",
+    "loss": 0.0
+   },
+   {
+    "ply": 33,
+    "played": "Nxc8",
+    "best": "Nxc8",
+    "loss": 0.0
+   },
+   {
+    "ply": 34,
+    "played": "Rfxc8",
+    "best": "Rfxc8",
+    "loss": 0.0
+   },
+   {
+    "ply": 35,
+    "played": "Bf3",
+    "best": "Bf3",
+    "loss": null
+   }
+  ],
+  "1": [
+   {
+    "ply": 1,
+    "played": "Nf3",
+    "best": "d4",
+    "loss": 0.0
+   },
+   {
+    "ply": 2,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.03
+   },
+   {
+    "ply": 3,
+    "played": "c4",
+    "best": "c4",
+    "loss": 0.04
+   },
+   {
+    "ply": 4,
+    "played": "c5",
+    "best": "c6",
+    "loss": 0.0
+   },
+   {
+    "ply": 5,
+    "played": "g3",
+    "best": "g3",
+    "loss": 0.16
+   },
+   {
+    "ply": 6,
+    "played": "g6",
+    "best": "d5",
+    "loss": 0.01
+   },
+   {
+    "ply": 7,
+    "played": "Bg2",
+    "best": "Bg2",
+    "loss": 0.0
+   },
+   {
+    "ply": 8,
+    "played": "Bg7",
+    "best": "Bg7",
+    "loss": 0.07
+   },
+   {
+    "ply": 9,
+    "played": "O-O",
+    "best": "d4",
+    "loss": 0.04
+   },
+   {
+    "ply": 10,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.06
+   },
+   {
+    "ply": 11,
+    "played": "Nc3",
+    "best": "d4",
+    "loss": 0.0
+   },
+   {
+    "ply": 12,
+    "played": "d5",
+    "best": "d5",
+    "loss": 0.1
+   },
+   {
+    "ply": 13,
+    "played": "cxd5",
+    "best": "cxd5",
+    "loss": 0.0
+   },
+   {
+    "ply": 14,
+    "played": "Nxd5",
+    "best": "Nxd5",
+    "loss": 0.0
+   },
+   {
+    "ply": 15,
+    "played": "d4",
+    "best": "Nxd5",
+    "loss": 0.22
+   },
+   {
+    "ply": 16,
+    "played": "Nxc3",
+    "best": "Nc6",
+    "loss": 0.2
+   },
+   {
+    "ply": 17,
+    "played": "bxc3",
+    "best": "bxc3",
+    "loss": 0.06
+   },
+   {
+    "ply": 18,
+    "played": "Be6",
+    "best": "cxd4",
+    "loss": 0.0
+   },
+   {
+    "ply": 19,
+    "played": "dxc5",
+    "best": "Ng5",
+    "loss": 0.0
+   },
+   {
+    "ply": 20,
+    "played": "Nc6",
+    "best": "Nc6",
+    "loss": 0.33
+   },
+   {
+    "ply": 21,
+    "played": "Qc2",
+    "best": "Bd2",
+    "loss": 0.0
+   },
+   {
+    "ply": 22,
+    "played": "Qa5",
+    "best": "Qa5",
+    "loss": 0.07
+   },
+   {
+    "ply": 23,
+    "played": "Rb1",
+    "best": "Rb1",
+    "loss": 0.03
+   },
+   {
+    "ply": 24,
+    "played": "Qxa2",
+    "best": "Qxa2",
+    "loss": 0.27
+   },
+   {
+    "ply": 25,
+    "played": "Qxa2",
+    "best": "Qxa2",
+    "loss": 0.0
+   },
+   {
+    "ply": 26,
+    "played": "Bxa2",
+    "best": "Bxa2",
+    "loss": 0.35
+   },
+   {
+    "ply": 27,
+    "played": "Rxb7",
+    "best": "Rxb7",
+    "loss": 0.0
+   },
+   {
+    "ply": 28,
+    "played": "Bd5",
+    "best": "Bd5",
+    "loss": 0.43
+   },
+   {
+    "ply": 29,
+    "played": "Nd4",
+    "best": "Rd1",
+    "loss": 0.0
+   },
+   {
+    "ply": 30,
+    "played": "Nxd4",
+    "best": "Nxd4",
+    "loss": 0.34
+   },
+   {
+    "ply": 31,
+    "played": "Bxd5",
+    "best": "Bxd5",
+    "loss": 0.0
+   },
+   {
+    "ply": 32,
+    "played": "Nxe2+",
+    "best": "Nxe2+",
+    "loss": 0.0
+   },
+   {
+    "ply": 33,
+    "played": "Kg2",
+    "best": "Kg2",
+    "loss": 0.39
+   },
+   {
+    "ply": 34,
+    "played": "e6",
+    "best": "Nxc3",
+    "loss": 0.07
+   },
+   {
+    "ply": 35,
+    "played": "Bf3",
+    "best": "Bf3",
+    "loss": null
+   }
+  ],
+  "2": [
+   {
+    "ply": 1,
+    "played": "Nf3",
+    "best": "d4",
+    "loss": 0.03
+   },
+   {
+    "ply": 2,
+    "played": "d5",
+    "best": "e6",
+    "loss": 0.0
+   },
+   {
+    "ply": 3,
+    "played": "c4",
+    "best": "d4",
+    "loss": 0.42
+   },
+   {
+    "ply": 4,
+    "played": "d4",
+    "best": "d4",
+    "loss": 0.0
+   },
+   {
+    "ply": 5,
+    "played": "b4",
+    "best": "b4",
+    "loss": 0.09
+   },
+   {
+    "ply": 6,
+    "played": "c5",
+    "best": "f6",
+    "loss": 0.0
+   },
+   {
+    "ply": 7,
+    "played": "e3",
+    "best": "e3",
+    "loss": 0.0
+   },
+   {
+    "ply": 8,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.1
+   },
+   {
+    "ply": 9,
+    "played": "exd4",
+    "best": "b5",
+    "loss": 0.34
+   },
+   {
+    "ply": 10,
+    "played": "cxd4",
+    "best": "cxd4",
+    "loss": 0.17
+   },
+   {
+    "ply": 11,
+    "played": "Bb2",
+    "best": "a3",
+    "loss": 0.0
+   },
+   {
+    "ply": 12,
+    "played": "e5",
+    "best": "e5",
+    "loss": 0.11
+   },
+   {
+    "ply": 13,
+    "played": "c5",
+    "best": "c5",
+    "loss": 0.0
+   },
+   {
+    "ply": 14,
+    "played": "Nc6",
+    "best": "Be7",
+    "loss": 0.0
+   },
+   {
+    "ply": 15,
+    "played": "Bb5",
+    "best": "Bc4",
+    "loss": 0.3
+   },
+   {
+    "ply": 16,
+    "played": "Bg4",
+    "best": "Nd7",
+    "loss": 0.0
+   },
+   {
+    "ply": 17,
+    "played": "h3",
+    "best": "h3",
+    "loss": 0.56
+   },
+   {
+    "ply": 18,
+    "played": "Bxf3",
+    "best": "Bxf3",
+    "loss": 0.0
+   },
+   {
+    "ply": 19,
+    "played": "Qxf3",
+    "best": "Qxf3",
+    "loss": 0.08
+   },
+   {
+    "ply": 20,
+    "played": "Qd5",
+    "best": "Qd5",
+    "loss": 0.01
+   },
+   {
+    "ply": 21,
+    "played": "Qxd5",
+    "best": "Qxd5",
+    "loss": 0.09
+   },
+   {
+    "ply": 22,
+    "played": "Nxd5",
+    "best": "Nxd5",
+    "loss": 0.0
+   },
+   {
+    "ply": 23,
+    "played": "a3",
+    "best": "a3",
+    "loss": 0.2
+   },
+   {
+    "ply": 24,
+    "played": "a5",
+    "best": "a5",
+    "loss": 0.09
+   },
+   {
+    "ply": 25,
+    "played": "Bc4",
+    "best": "Bc4",
+    "loss": 0.51
+   },
+   {
+    "ply": 26,
+    "played": "O-O-O",
+    "best": "Nf4",
+    "loss": 0.0
+   },
+   {
+    "ply": 27,
+    "played": "b5",
+    "best": "b5",
+    "loss": 0.22
+   },
+   {
+    "ply": 28,
+    "played": "Na7",
+    "best": "Na7",
+    "loss": 0.0
+   },
+   {
+    "ply": 29,
+    "played": "a4",
+    "best": "a4",
+    "loss": 0.32
+   },
+   {
+    "ply": 30,
+    "played": "Bxc5",
+    "best": "Bxc5",
+    "loss": 0.0
+   },
+   {
+    "ply": 31,
+    "played": "Ba3",
+    "best": "Ba3",
+    "loss": 0.51
+   },
+   {
+    "ply": 32,
+    "played": "Nb4",
+    "best": "Bxa3",
+    "loss": 0.0
+   },
+   {
+    "ply": 33,
+    "played": "d3",
+    "best": "d3",
+    "loss": 0.0
+   },
+   {
+    "ply": 34,
+    "played": "Nc2+",
+    "best": "Kb8",
+    "loss": 0.47
+   },
+   {
+    "ply": 35,
+    "played": "Kd1",
+    "best": "Kd1",
+    "loss": null
+   }
+  ]
+ },
+ "four-knights": {
+  "0": [
+   {
+    "ply": 1,
+    "played": "e4",
+    "best": "Nf3",
+    "loss": 0.09
+   },
+   {
+    "ply": 2,
+    "played": "e5",
+    "best": "e5",
+    "loss": 0.0
+   },
+   {
+    "ply": 3,
+    "played": "Nf3",
+    "best": "Nf3",
+    "loss": 0.03
+   },
+   {
+    "ply": 4,
+    "played": "Nc6",
+    "best": "Nc6",
+    "loss": 0.0
+   },
+   {
+    "ply": 5,
+    "played": "Nc3",
+    "best": "Bb5",
+    "loss": 0.19
+   },
+   {
+    "ply": 6,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.06
+   },
+   {
+    "ply": 7,
+    "played": "Bb5",
+    "best": "Bb5",
+    "loss": 0.0
+   },
+   {
+    "ply": 8,
+    "played": "Bb4",
+    "best": "Bb4",
+    "loss": 0.04
+   },
+   {
+    "ply": 9,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.0
+   },
+   {
+    "ply": 10,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.31
+   },
+   {
+    "ply": 11,
+    "played": "d3",
+    "best": "Re1",
+    "loss": 0.0
+   },
+   {
+    "ply": 12,
+    "played": "Bxc3",
+    "best": "Bxc3",
+    "loss": 0.1
+   },
+   {
+    "ply": 13,
+    "played": "bxc3",
+    "best": "bxc3",
+    "loss": 0.1
+   },
+   {
+    "ply": 14,
+    "played": "d6",
+    "best": "d6",
+    "loss": 0.03
+   },
+   {
+    "ply": 15,
+    "played": "Bg5",
+    "best": "Re1",
+    "loss": 0.0
+   },
+   {
+    "ply": 16,
+    "played": "Ne7",
+    "best": "Bd7",
+    "loss": 0.1
+   },
+   {
+    "ply": 17,
+    "played": "Bxf6",
+    "best": "Bc4",
+    "loss": 0.0
+   },
+   {
+    "ply": 18,
+    "played": "gxf6",
+    "best": "gxf6",
+    "loss": 0.22
+   },
+   {
+    "ply": 19,
+    "played": "Nh4",
+    "best": "Nh4",
+    "loss": 0.0
+   },
+   {
+    "ply": 20,
+    "played": "c6",
+    "best": "f5",
+    "loss": 0.06
+   },
+   {
+    "ply": 21,
+    "played": "Ba4",
+    "best": "Ba4",
+    "loss": 0.0
+   },
+   {
+    "ply": 22,
+    "played": "d5",
+    "best": "f5",
+    "loss": 0.05
+   },
+   {
+    "ply": 23,
+    "played": "Bb3",
+    "best": "Qf3",
+    "loss": 0.02
+   },
+   {
+    "ply": 24,
+    "played": "a5",
+    "best": "a5",
+    "loss": 0.03
+   },
+   {
+    "ply": 25,
+    "played": "a4",
+    "best": "a4",
+    "loss": 0.05
+   },
+   {
+    "ply": 26,
+    "played": "dxe4",
+    "best": "dxe4",
+    "loss": 0.05
+   },
+   {
+    "ply": 27,
+    "played": "dxe4",
+    "best": "dxe4",
+    "loss": 0.01
+   },
+   {
+    "ply": 28,
+    "played": "Qxd1",
+    "best": "Qxd1",
+    "loss": 0.01
+   },
+   {
+    "ply": 29,
+    "played": "Rfxd1",
+    "best": "Rfxd1",
+    "loss": 0.05
+   },
+   {
+    "ply": 30,
+    "played": "Kg7",
+    "best": "Kh8",
+    "loss": 0.0
+   },
+   {
+    "ply": 31,
+    "played": "f3",
+    "best": "f3",
+    "loss": 0.09
+   },
+   {
+    "ply": 32,
+    "played": "Ng6",
+    "best": "h6",
+    "loss": 0.0
+   },
+   {
+    "ply": 33,
+    "played": "Nxg6",
+    "best": "Nxg6",
+    "loss": 0.0
+   },
+   {
+    "ply": 34,
+    "played": "hxg6",
+    "best": "hxg6",
+    "loss": 0.07
+   },
+   {
+    "ply": 35,
+    "played": "Rd6",
+    "best": "Rd6",
+    "loss": null
+   }
+  ],
+  "1": [
+   {
+    "ply": 1,
+    "played": "e4",
+    "best": "Nf3",
+    "loss": 0.0
+   },
+   {
+    "ply": 2,
+    "played": "e5",
+    "best": "e5",
+    "loss": 0.0
+   },
+   {
+    "ply": 3,
+    "played": "Nf3",
+    "best": "Nf3",
+    "loss": 0.0
+   },
+   {
+    "ply": 4,
+    "played": "Nc6",
+    "best": "Nc6",
+    "loss": 0.09
+   },
+   {
+    "ply": 5,
+    "played": "Nc3",
+    "best": "Bb5",
+    "loss": 0.01
+   },
+   {
+    "ply": 6,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.0
+   },
+   {
+    "ply": 7,
+    "played": "d4",
+    "best": "Bb5",
+    "loss": 0.08
+   },
+   {
+    "ply": 8,
+    "played": "exd4",
+    "best": "exd4",
+    "loss": 0.0
+   },
+   {
+    "ply": 9,
+    "played": "Nxd4",
+    "best": "Nd5",
+    "loss": 0.01
+   },
+   {
+    "ply": 10,
+    "played": "Bb4",
+    "best": "Bb4",
+    "loss": 0.03
+   },
+   {
+    "ply": 11,
+    "played": "Nxc6",
+    "best": "Nxc6",
+    "loss": 0.02
+   },
+   {
+    "ply": 12,
+    "played": "bxc6",
+    "best": "bxc6",
+    "loss": 0.0
+   },
+   {
+    "ply": 13,
+    "played": "Bd3",
+    "best": "Bd3",
+    "loss": 0.04
+   },
+   {
+    "ply": 14,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.06
+   },
+   {
+    "ply": 15,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.0
+   },
+   {
+    "ply": 16,
+    "played": "d5",
+    "best": "d5",
+    "loss": 0.02
+   },
+   {
+    "ply": 17,
+    "played": "exd5",
+    "best": "exd5",
+    "loss": 0.03
+   },
+   {
+    "ply": 18,
+    "played": "cxd5",
+    "best": "cxd5",
+    "loss": 0.07
+   },
+   {
+    "ply": 19,
+    "played": "Qf3",
+    "best": "Bg5",
+    "loss": 0.07
+   },
+   {
+    "ply": 20,
+    "played": "c6",
+    "best": "c6",
+    "loss": 0.02
+   },
+   {
+    "ply": 21,
+    "played": "h3",
+    "best": "h3",
+    "loss": 0.0
+   },
+   {
+    "ply": 22,
+    "played": "a5",
+    "best": "Re8",
+    "loss": 0.06
+   },
+   {
+    "ply": 23,
+    "played": "Na4",
+    "best": "a3",
+    "loss": 0.0
+   },
+   {
+    "ply": 24,
+    "played": "Re8",
+    "best": "Re8",
+    "loss": 0.0
+   },
+   {
+    "ply": 25,
+    "played": "Rd1",
+    "best": "Rd1",
+    "loss": 0.08
+   },
+   {
+    "ply": 26,
+    "played": "Be6",
+    "best": "h6",
+    "loss": 0.0
+   },
+   {
+    "ply": 27,
+    "played": "Bf4",
+    "best": "Bf4",
+    "loss": 0.11
+   },
+   {
+    "ply": 28,
+    "played": "Nd7",
+    "best": "h6",
+    "loss": 0.05
+   },
+   {
+    "ply": 29,
+    "played": "c4",
+    "best": "c3",
+    "loss": 0.06
+   },
+   {
+    "ply": 30,
+    "played": "Qf6",
+    "best": "Qf6",
+    "loss": 0.0
+   },
+   {
+    "ply": 31,
+    "played": "cxd5",
+    "best": "cxd5",
+    "loss": 0.0
+   },
+   {
+    "ply": 32,
+    "played": "Bxd5",
+    "best": "Bxd5",
+    "loss": 0.03
+   },
+   {
+    "ply": 33,
+    "played": "Qg4",
+    "best": "Qg3",
+    "loss": 0.36
+   },
+   {
+    "ply": 34,
+    "played": "Nc5",
+    "best": "Ne5",
+    "loss": null
+   }
+  ],
+  "2": [
+   {
+    "ply": 1,
+    "played": "e4",
+    "best": "e4",
+    "loss": 0.0
+   },
+   {
+    "ply": 2,
+    "played": "e5",
+    "best": "e5",
+    "loss": 0.11
+   },
+   {
+    "ply": 3,
+    "played": "Nf3",
+    "best": "Nf3",
+    "loss": 0.0
+   },
+   {
+    "ply": 4,
+    "played": "Nc6",
+    "best": "Nc6",
+    "loss": 0.17
+   },
+   {
+    "ply": 5,
+    "played": "Nc3",
+    "best": "Bb5",
+    "loss": 0.08
+   },
+   {
+    "ply": 6,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.0
+   },
+   {
+    "ply": 7,
+    "played": "d4",
+    "best": "Bb5",
+    "loss": 0.13
+   },
+   {
+    "ply": 8,
+    "played": "exd4",
+    "best": "exd4",
+    "loss": 0.03
+   },
+   {
+    "ply": 9,
+    "played": "Nxd4",
+    "best": "Nxd4",
+    "loss": 0.0
+   },
+   {
+    "ply": 10,
+    "played": "Bb4",
+    "best": "Bb4",
+    "loss": 0.0
+   },
+   {
+    "ply": 11,
+    "played": "Nxc6",
+    "best": "Nxc6",
+    "loss": 0.0
+   },
+   {
+    "ply": 12,
+    "played": "bxc6",
+    "best": "bxc6",
+    "loss": 0.0
+   },
+   {
+    "ply": 13,
+    "played": "Bd3",
+    "best": "Bd3",
+    "loss": 0.06
+   },
+   {
+    "ply": 14,
+    "played": "d5",
+    "best": "O-O",
+    "loss": 0.06
+   },
+   {
+    "ply": 15,
+    "played": "exd5",
+    "best": "exd5",
+    "loss": 0.0
+   },
+   {
+    "ply": 16,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.0
+   },
+   {
+    "ply": 17,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.0
+   },
+   {
+    "ply": 18,
+    "played": "cxd5",
+    "best": "cxd5",
+    "loss": 0.02
+   },
+   {
+    "ply": 19,
+    "played": "Bg5",
+    "best": "h3",
+    "loss": 0.08
+   },
+   {
+    "ply": 20,
+    "played": "c6",
+    "best": "c6",
+    "loss": 0.0
+   },
+   {
+    "ply": 21,
+    "played": "Qf3",
+    "best": "Qf3",
+    "loss": 0.03
+   },
+   {
+    "ply": 22,
+    "played": "Bd6",
+    "best": "h6",
+    "loss": 0.0
+   },
+   {
+    "ply": 23,
+    "played": "h3",
+    "best": "h3",
+    "loss": 0.06
+   },
+   {
+    "ply": 24,
+    "played": "h6",
+    "best": "h6",
+    "loss": 0.02
+   },
+   {
+    "ply": 25,
+    "played": "Bh4",
+    "best": "Bf4",
+    "loss": 0.21
+   },
+   {
+    "ply": 26,
+    "played": "Be5",
+    "best": "Rb8",
+    "loss": 0.01
+   },
+   {
+    "ply": 27,
+    "played": "Rae1",
+    "best": "Rae1",
+    "loss": 0.03
+   },
+   {
+    "ply": 28,
+    "played": "Qd6",
+    "best": "Qd6",
+    "loss": 0.03
+   },
+   {
+    "ply": 29,
+    "played": "Na4",
+    "best": "Na4",
+    "loss": 0.0
+   },
+   {
+    "ply": 30,
+    "played": "Bd7",
+    "best": "Bd7",
+    "loss": 0.04
+   },
+   {
+    "ply": 31,
+    "played": "a3",
+    "best": "a3",
+    "loss": 0.0
+   },
+   {
+    "ply": 32,
+    "played": "a5",
+    "best": "Rfe8",
+    "loss": 0.3
+   },
+   {
+    "ply": 33,
+    "played": "Nb6",
+    "best": "c4",
+    "loss": 0.11
+   },
+   {
+    "ply": 34,
+    "played": "Rae8",
+    "best": "Ra7",
+    "loss": 0.2
+   },
+   {
+    "ply": 35,
+    "played": "Rxe5",
+    "best": "c4",
+    "loss": 0.2
+   },
+   {
+    "ply": 36,
+    "played": "Rxe5",
+    "best": "Rxe5",
+    "loss": null
+   }
+  ]
+ },
+ "sicilian-defense": {
+  "0": [
+   {
+    "ply": 1,
+    "played": "e4",
+    "best": "e4",
+    "loss": 0.03
+   },
+   {
+    "ply": 2,
+    "played": "c5",
+    "best": "e5",
+    "loss": 0.09
+   },
+   {
+    "ply": 3,
+    "played": "Nf3",
+    "best": "Nc3",
+    "loss": 0.01
+   },
+   {
+    "ply": 4,
+    "played": "d6",
+    "best": "d6",
+    "loss": 0.11
+   },
+   {
+    "ply": 5,
+    "played": "d4",
+    "best": "Nc3",
+    "loss": 0.0
+   },
+   {
+    "ply": 6,
+    "played": "cxd4",
+    "best": "cxd4",
+    "loss": 0.26
+   },
+   {
+    "ply": 7,
+    "played": "Nxd4",
+    "best": "Nxd4",
+    "loss": 0.0
+   },
+   {
+    "ply": 8,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.28
+   },
+   {
+    "ply": 9,
+    "played": "Nc3",
+    "best": "Nc3",
+    "loss": 0.0
+   },
+   {
+    "ply": 10,
+    "played": "a6",
+    "best": "a6",
+    "loss": 0.12
+   },
+   {
+    "ply": 11,
+    "played": "Be3",
+    "best": "Be3",
+    "loss": 0.0
+   },
+   {
+    "ply": 12,
+    "played": "e6",
+    "best": "e5",
+    "loss": 0.23
+   },
+   {
+    "ply": 13,
+    "played": "Qd2",
+    "best": "g4",
+    "loss": 0.0
+   },
+   {
+    "ply": 14,
+    "played": "b5",
+    "best": "Be7",
+    "loss": 0.11
+   },
+   {
+    "ply": 15,
+    "played": "f3",
+    "best": "f3",
+    "loss": 0.04
+   },
+   {
+    "ply": 16,
+    "played": "h5",
+    "best": "d5",
+    "loss": 0.09
+   },
+   {
+    "ply": 17,
+    "played": "Be2",
+    "best": "a4",
+    "loss": 0.54
+   },
+   {
+    "ply": 18,
+    "played": "Be7",
+    "best": "Qc7",
+    "loss": 0.19
+   },
+   {
+    "ply": 19,
+    "played": "a4",
+    "best": "a4",
+    "loss": 0.07
+   },
+   {
+    "ply": 20,
+    "played": "b4",
+    "best": "b4",
+    "loss": 0.32
+   },
+   {
+    "ply": 21,
+    "played": "Na2",
+    "best": "Na2",
+    "loss": 0.01
+   },
+   {
+    "ply": 22,
+    "played": "e5",
+    "best": "e5",
+    "loss": 0.0
+   },
+   {
+    "ply": 23,
+    "played": "Nb3",
+    "best": "Nb3",
+    "loss": 0.31
+   },
+   {
+    "ply": 24,
+    "played": "a5",
+    "best": "a5",
+    "loss": 0.0
+   },
+   {
+    "ply": 25,
+    "played": "Bb5+",
+    "best": "Bb5+",
+    "loss": 0.11
+   },
+   {
+    "ply": 26,
+    "played": "Bd7",
+    "best": "Bd7",
+    "loss": 0.05
+   },
+   {
+    "ply": 27,
+    "played": "c4",
+    "best": "c4",
+    "loss": 0.03
+   },
+   {
+    "ply": 28,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.0
+   },
+   {
+    "ply": 29,
+    "played": "Nac1",
+    "best": "O-O",
+    "loss": 0.26
+   },
+   {
+    "ply": 30,
+    "played": "Na6",
+    "best": "Be6",
+    "loss": 0.15
+   },
+   {
+    "ply": 31,
+    "played": "Nd3",
+    "best": "Qf2",
+    "loss": 0.26
+   },
+   {
+    "ply": 32,
+    "played": "Nc7",
+    "best": "Nc7",
+    "loss": 0.19
+   },
+   {
+    "ply": 33,
+    "played": "Bb6",
+    "best": "Qe2",
+    "loss": 0.0
+   },
+   {
+    "ply": 34,
+    "played": "Qb8",
+    "best": "Qb8",
+    "loss": 0.57
+   },
+   {
+    "ply": 35,
+    "played": "Bxa5",
+    "best": "Bxa5",
+    "loss": 0.38
+   },
+   {
+    "ply": 36,
+    "played": "Nxb5",
+    "best": "Nxb5",
+    "loss": null
+   }
+  ],
+  "1": [
+   {
+    "ply": 1,
+    "played": "e4",
+    "best": "d4",
+    "loss": 0.05
+   },
+   {
+    "ply": 2,
+    "played": "c5",
+    "best": "e5",
+    "loss": 0.08
+   },
+   {
+    "ply": 3,
+    "played": "Nf3",
+    "best": "Nf3",
+    "loss": 0.0
+   },
+   {
+    "ply": 4,
+    "played": "Nc6",
+    "best": "e6",
+    "loss": 0.0
+   },
+   {
+    "ply": 5,
+    "played": "d4",
+    "best": "c3",
+    "loss": 0.0
+   },
+   {
+    "ply": 6,
+    "played": "cxd4",
+    "best": "cxd4",
+    "loss": 0.08
+   },
+   {
+    "ply": 7,
+    "played": "Nxd4",
+    "best": "Nxd4",
+    "loss": 0.0
+   },
+   {
+    "ply": 8,
+    "played": "Nf6",
+    "best": "e5",
+    "loss": 0.0
+   },
+   {
+    "ply": 9,
+    "played": "Nc3",
+    "best": "Nc3",
+    "loss": 0.0
+   },
+   {
+    "ply": 10,
+    "played": "d6",
+    "best": "e6",
+    "loss": 0.04
+   },
+   {
+    "ply": 11,
+    "played": "Be2",
+    "best": "Bg5",
+    "loss": 0.5
+   },
+   {
+    "ply": 12,
+    "played": "e6",
+    "best": "e5",
+    "loss": 0.42
+   },
+   {
+    "ply": 13,
+    "played": "Be3",
+    "best": "Be3",
+    "loss": 0.0
+   },
+   {
+    "ply": 14,
+    "played": "Be7",
+    "best": "Be7",
+    "loss": 0.04
+   },
+   {
+    "ply": 15,
+    "played": "Qd2",
+    "best": "Qd2",
+    "loss": 0.09
+   },
+   {
+    "ply": 16,
+    "played": "e5",
+    "best": "e5",
+    "loss": 0.0
+   },
+   {
+    "ply": 17,
+    "played": "Nb3",
+    "best": "Nb3",
+    "loss": 0.0
+   },
+   {
+    "ply": 18,
+    "played": "Ng4",
+    "best": "Ng4",
+    "loss": 0.0
+   },
+   {
+    "ply": 19,
+    "played": "Bxg4",
+    "best": "Bxg4",
+    "loss": 0.19
+   },
+   {
+    "ply": 20,
+    "played": "Bxg4",
+    "best": "Bxg4",
+    "loss": 0.0
+   },
+   {
+    "ply": 21,
+    "played": "f3",
+    "best": "h3",
+    "loss": 0.1
+   },
+   {
+    "ply": 22,
+    "played": "Be6",
+    "best": "Be6",
+    "loss": 0.0
+   },
+   {
+    "ply": 23,
+    "played": "Nd5",
+    "best": "Nd5",
+    "loss": 0.19
+   },
+   {
+    "ply": 24,
+    "played": "Bxd5",
+    "best": "Qd7",
+    "loss": 0.0
+   },
+   {
+    "ply": 25,
+    "played": "Qxd5",
+    "best": "Qxd5",
+    "loss": 0.0
+   },
+   {
+    "ply": 26,
+    "played": "O-O",
+    "best": "Bh4+",
+    "loss": 0.03
+   },
+   {
+    "ply": 27,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.0
+   },
+   {
+    "ply": 28,
+    "played": "Bg5",
+    "best": "Rc8",
+    "loss": 0.09
+   },
+   {
+    "ply": 29,
+    "played": "Bxg5",
+    "best": "Bxg5",
+    "loss": 0.0
+   },
+   {
+    "ply": 30,
+    "played": "Qxg5",
+    "best": "Qxg5",
+    "loss": 0.2
+   },
+   {
+    "ply": 31,
+    "played": "Rf2",
+    "best": "Rf2",
+    "loss": 0.0
+   },
+   {
+    "ply": 32,
+    "played": "Rfd8",
+    "best": "Rfd8",
+    "loss": 0.0
+   },
+   {
+    "ply": 33,
+    "played": "f4",
+    "best": "Nd2",
+    "loss": 0.16
+   },
+   {
+    "ply": 34,
+    "played": "Qe7",
+    "best": "Qh6",
+    "loss": 0.11
+   },
+   {
+    "ply": 35,
+    "played": "f5",
+    "best": "f5",
+    "loss": 0.22
+   },
+   {
+    "ply": 36,
+    "played": "Qf6",
+    "best": "a5",
+    "loss": null
+   }
+  ],
+  "2": [
+   {
+    "ply": 1,
+    "played": "e4",
+    "best": "e4",
+    "loss": 0.0
+   },
+   {
+    "ply": 2,
+    "played": "c5",
+    "best": "e5",
+    "loss": 0.12
+   },
+   {
+    "ply": 3,
+    "played": "Nf3",
+    "best": "Nf3",
+    "loss": 0.0
+   },
+   {
+    "ply": 4,
+    "played": "d6",
+    "best": "Nc6",
+    "loss": 0.18
+   },
+   {
+    "ply": 5,
+    "played": "d4",
+    "best": "d4",
+    "loss": 0.0
+   },
+   {
+    "ply": 6,
+    "played": "cxd4",
+    "best": "cxd4",
+    "loss": 0.11
+   },
+   {
+    "ply": 7,
+    "played": "Nxd4",
+    "best": "Nxd4",
+    "loss": 0.0
+   },
+   {
+    "ply": 8,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.14
+   },
+   {
+    "ply": 9,
+    "played": "Nc3",
+    "best": "Nc3",
+    "loss": 0.0
+   },
+   {
+    "ply": 10,
+    "played": "g6",
+    "best": "Nc6",
+    "loss": 0.19
+   },
+   {
+    "ply": 11,
+    "played": "Be3",
+    "best": "Be3",
+    "loss": 0.0
+   },
+   {
+    "ply": 12,
+    "played": "Bg7",
+    "best": "Nc6",
+    "loss": 0.07
+   },
+   {
+    "ply": 13,
+    "played": "f3",
+    "best": "f3",
+    "loss": 0.06
+   },
+   {
+    "ply": 14,
+    "played": "O-O",
+    "best": "a6",
+    "loss": 0.07
+   },
+   {
+    "ply": 15,
+    "played": "Qd2",
+    "best": "Qd2",
+    "loss": 0.0
+   },
+   {
+    "ply": 16,
+    "played": "Nc6",
+    "best": "Nc6",
+    "loss": 0.05
+   },
+   {
+    "ply": 17,
+    "played": "g4",
+    "best": "g4",
+    "loss": 0.02
+   },
+   {
+    "ply": 18,
+    "played": "Be6",
+    "best": "d5",
+    "loss": 0.13
+   },
+   {
+    "ply": 19,
+    "played": "Nxe6",
+    "best": "h4",
+    "loss": 0.45
+   },
+   {
+    "ply": 20,
+    "played": "fxe6",
+    "best": "fxe6",
+    "loss": 0.0
+   },
+   {
+    "ply": 21,
+    "played": "O-O-O",
+    "best": "O-O-O",
+    "loss": 0.0
+   },
+   {
+    "ply": 22,
+    "played": "Ne5",
+    "best": "d5",
+    "loss": 0.0
+   },
+   {
+    "ply": 23,
+    "played": "Be2",
+    "best": "Be2",
+    "loss": 0.03
+   },
+   {
+    "ply": 24,
+    "played": "Qc8",
+    "best": "Rc8",
+    "loss": 0.0
+   },
+   {
+    "ply": 25,
+    "played": "h4",
+    "best": "Bd4",
+    "loss": 0.04
+   },
+   {
+    "ply": 26,
+    "played": "Nfd7",
+    "best": "Nfd7",
+    "loss": 0.46
+   },
+   {
+    "ply": 27,
+    "played": "h5",
+    "best": "f4",
+    "loss": 0.0
+   },
+   {
+    "ply": 28,
+    "played": "Nc4",
+    "best": "Nc4",
+    "loss": 0.06
+   },
+   {
+    "ply": 29,
+    "played": "Bxc4",
+    "best": "Bxc4",
+    "loss": 0.03
+   },
+   {
+    "ply": 30,
+    "played": "Qxc4",
+    "best": "Qxc4",
+    "loss": 0.19
+   },
+   {
+    "ply": 31,
+    "played": "hxg6",
+    "best": "hxg6",
+    "loss": 0.05
+   },
+   {
+    "ply": 32,
+    "played": "hxg6",
+    "best": "hxg6",
+    "loss": 0.1
+   },
+   {
+    "ply": 33,
+    "played": "f4",
+    "best": "f4",
+    "loss": 0.0
+   },
+   {
+    "ply": 34,
+    "played": "Bxc3",
+    "best": "Bxc3",
+    "loss": 0.17
+   },
+   {
+    "ply": 35,
+    "played": "bxc3",
+    "best": "bxc3",
+    "loss": 0.0
+   },
+   {
+    "ply": 36,
+    "played": "Rac8",
+    "best": "Rac8",
+    "loss": 0.26
+   },
+   {
+    "ply": 37,
+    "played": "Qh2",
+    "best": "Bd4",
+    "loss": 0.0
+   },
+   {
+    "ply": 38,
+    "played": "Kf7",
+    "best": "Kf7",
+    "loss": null
+   }
+  ]
+ },
+ "caro-kann": {
+  "0": [
+   {
+    "ply": 1,
+    "played": "e4",
+    "best": "e4",
+    "loss": 0.0
+   },
+   {
+    "ply": 2,
+    "played": "c6",
+    "best": "e5",
+    "loss": 0.26
+   },
+   {
+    "ply": 3,
+    "played": "d4",
+    "best": "d4",
+    "loss": 0.15
+   },
+   {
+    "ply": 4,
+    "played": "d5",
+    "best": "d5",
+    "loss": 0.0
+   },
+   {
+    "ply": 5,
+    "played": "Nc3",
+    "best": "Nc3",
+    "loss": 0.25
+   },
+   {
+    "ply": 6,
+    "played": "dxe4",
+    "best": "dxe4",
+    "loss": 0.0
+   },
+   {
+    "ply": 7,
+    "played": "Nxe4",
+    "best": "Nxe4",
+    "loss": 0.01
+   },
+   {
+    "ply": 8,
+    "played": "Bf5",
+    "best": "Nf6",
+    "loss": 0.0
+   },
+   {
+    "ply": 9,
+    "played": "Ng3",
+    "best": "Ng3",
+    "loss": 0.16
+   },
+   {
+    "ply": 10,
+    "played": "Bg6",
+    "best": "Bg6",
+    "loss": 0.0
+   },
+   {
+    "ply": 11,
+    "played": "Nf3",
+    "best": "h4",
+    "loss": 0.12
+   },
+   {
+    "ply": 12,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.0
+   },
+   {
+    "ply": 13,
+    "played": "Bd3",
+    "best": "Bd3",
+    "loss": 0.02
+   },
+   {
+    "ply": 14,
+    "played": "e6",
+    "best": "e6",
+    "loss": 0.0
+   },
+   {
+    "ply": 15,
+    "played": "Bxg6",
+    "best": "O-O",
+    "loss": 0.17
+   },
+   {
+    "ply": 16,
+    "played": "hxg6",
+    "best": "hxg6",
+    "loss": 0.14
+   },
+   {
+    "ply": 17,
+    "played": "Qe2",
+    "best": "Bg5",
+    "loss": 0.0
+   },
+   {
+    "ply": 18,
+    "played": "Nbd7",
+    "best": "c5",
+    "loss": 0.0
+   },
+   {
+    "ply": 19,
+    "played": "c3",
+    "best": "c3",
+    "loss": 0.0
+   },
+   {
+    "ply": 20,
+    "played": "Bd6",
+    "best": "c5",
+    "loss": 0.13
+   },
+   {
+    "ply": 21,
+    "played": "O-O",
+    "best": "Bg5",
+    "loss": 0.02
+   },
+   {
+    "ply": 22,
+    "played": "O-O",
+    "best": "Qc7",
+    "loss": 0.1
+   },
+   {
+    "ply": 23,
+    "played": "Bg5",
+    "best": "Bg5",
+    "loss": 0.0
+   },
+   {
+    "ply": 24,
+    "played": "Qc7",
+    "best": "Qc7",
+    "loss": 0.06
+   },
+   {
+    "ply": 25,
+    "played": "Rfe1",
+    "best": "Rfe1",
+    "loss": 0.03
+   },
+   {
+    "ply": 26,
+    "played": "c5",
+    "best": "Rfe8",
+    "loss": 0.01
+   },
+   {
+    "ply": 27,
+    "played": "Rad1",
+    "best": "Ne4",
+    "loss": 0.0
+   },
+   {
+    "ply": 28,
+    "played": "Rfe8",
+    "best": "cxd4",
+    "loss": 0.14
+   },
+   {
+    "ply": 29,
+    "played": "Ne4",
+    "best": "Bxf6",
+    "loss": 0.0
+   },
+   {
+    "ply": 30,
+    "played": "Nxe4",
+    "best": "Nxe4",
+    "loss": 0.0
+   },
+   {
+    "ply": 31,
+    "played": "Qxe4",
+    "best": "Qxe4",
+    "loss": 0.0
+   },
+   {
+    "ply": 32,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.13
+   },
+   {
+    "ply": 33,
+    "played": "Qh4",
+    "best": "Qh4",
+    "loss": 0.0
+   },
+   {
+    "ply": 34,
+    "played": "Be7",
+    "best": "Nh7",
+    "loss": 0.29
+   },
+   {
+    "ply": 35,
+    "played": "dxc5",
+    "best": "Rd3",
+    "loss": null
+   }
+  ],
+  "1": [
+   {
+    "ply": 1,
+    "played": "e4",
+    "best": "e4",
+    "loss": 0.0
+   },
+   {
+    "ply": 2,
+    "played": "c6",
+    "best": "e5",
+    "loss": 0.0
+   },
+   {
+    "ply": 3,
+    "played": "d4",
+    "best": "d4",
+    "loss": 0.08
+   },
+   {
+    "ply": 4,
+    "played": "d5",
+    "best": "d5",
+    "loss": 0.0
+   },
+   {
+    "ply": 5,
+    "played": "e5",
+    "best": "Nc3",
+    "loss": 0.0
+   },
+   {
+    "ply": 6,
+    "played": "Bf5",
+    "best": "Bf5",
+    "loss": 0.2
+   },
+   {
+    "ply": 7,
+    "played": "Nf3",
+    "best": "h4",
+    "loss": 0.0
+   },
+   {
+    "ply": 8,
+    "played": "e6",
+    "best": "e6",
+    "loss": 0.15
+   },
+   {
+    "ply": 9,
+    "played": "Be2",
+    "best": "Nc3",
+    "loss": 0.0
+   },
+   {
+    "ply": 10,
+    "played": "c5",
+    "best": "c5",
+    "loss": 0.18
+   },
+   {
+    "ply": 11,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.0
+   },
+   {
+    "ply": 12,
+    "played": "Nc6",
+    "best": "Nc6",
+    "loss": 0.07
+   },
+   {
+    "ply": 13,
+    "played": "c3",
+    "best": "Be3",
+    "loss": 0.0
+   },
+   {
+    "ply": 14,
+    "played": "a6",
+    "best": "a6",
+    "loss": 0.13
+   },
+   {
+    "ply": 15,
+    "played": "Be3",
+    "best": "Be3",
+    "loss": 0.0
+   },
+   {
+    "ply": 16,
+    "played": "Qb6",
+    "best": "Bg4",
+    "loss": 0.05
+   },
+   {
+    "ply": 17,
+    "played": "Nh4",
+    "best": "Qb3",
+    "loss": 0.03
+   },
+   {
+    "ply": 18,
+    "played": "Be4",
+    "best": "Be4",
+    "loss": 0.0
+   },
+   {
+    "ply": 19,
+    "played": "Nd2",
+    "best": "Nd2",
+    "loss": 0.0
+   },
+   {
+    "ply": 20,
+    "played": "Be7",
+    "best": "Nge7",
+    "loss": 0.0
+   },
+   {
+    "ply": 21,
+    "played": "Nhf3",
+    "best": "g3",
+    "loss": 0.7
+   },
+   {
+    "ply": 22,
+    "played": "Bg6",
+    "best": "Bg6",
+    "loss": 0.14
+   },
+   {
+    "ply": 23,
+    "played": "c4",
+    "best": "Qb3",
+    "loss": 0.28
+   },
+   {
+    "ply": 24,
+    "played": "cxd4",
+    "best": "cxd4",
+    "loss": 0.0
+   },
+   {
+    "ply": 25,
+    "played": "cxd5",
+    "best": "cxd5",
+    "loss": 0.09
+   },
+   {
+    "ply": 26,
+    "played": "dxe3",
+    "best": "dxe3",
+    "loss": 0.0
+   },
+   {
+    "ply": 27,
+    "played": "Nc4",
+    "best": "Nc4",
+    "loss": 0.01
+   },
+   {
+    "ply": 28,
+    "played": "exf2+",
+    "best": "exf2+",
+    "loss": 0.07
+   },
+   {
+    "ply": 29,
+    "played": "Rxf2",
+    "best": "Rxf2",
+    "loss": 0.0
+   },
+   {
+    "ply": 30,
+    "played": "Qc5",
+    "best": "Qa7",
+    "loss": 0.0
+   },
+   {
+    "ply": 31,
+    "played": "dxc6",
+    "best": "dxc6",
+    "loss": 0.08
+   },
+   {
+    "ply": 32,
+    "played": "Rd8",
+    "best": "Rd8",
+    "loss": 0.0
+   },
+   {
+    "ply": 33,
+    "played": "Qb3",
+    "best": "Qb3",
+    "loss": 0.29
+   },
+   {
+    "ply": 34,
+    "played": "Nh6",
+    "best": "bxc6",
+    "loss": 0.23
+   },
+   {
+    "ply": 35,
+    "played": "cxb7",
+    "best": "cxb7",
+    "loss": null
+   }
+  ],
+  "2": [
+   {
+    "ply": 1,
+    "played": "e4",
+    "best": "e4",
+    "loss": 0.12
+   },
+   {
+    "ply": 2,
+    "played": "c6",
+    "best": "e5",
+    "loss": 0.0
+   },
+   {
+    "ply": 3,
+    "played": "d4",
+    "best": "c4",
+    "loss": 0.13
+   },
+   {
+    "ply": 4,
+    "played": "d5",
+    "best": "d5",
+    "loss": 0.0
+   },
+   {
+    "ply": 5,
+    "played": "e5",
+    "best": "e5",
+    "loss": 0.0
+   },
+   {
+    "ply": 6,
+    "played": "Bf5",
+    "best": "Bf5",
+    "loss": 0.04
+   },
+   {
+    "ply": 7,
+    "played": "Nc3",
+    "best": "Nf3",
+    "loss": 0.13
+   },
+   {
+    "ply": 8,
+    "played": "e6",
+    "best": "e6",
+    "loss": 0.13
+   },
+   {
+    "ply": 9,
+    "played": "g4",
+    "best": "Nf3",
+    "loss": 0.22
+   },
+   {
+    "ply": 10,
+    "played": "Bg6",
+    "best": "Bg6",
+    "loss": 0.0
+   },
+   {
+    "ply": 11,
+    "played": "Nge2",
+    "best": "Nge2",
+    "loss": 0.25
+   },
+   {
+    "ply": 12,
+    "played": "c5",
+    "best": "c5",
+    "loss": 0.0
+   },
+   {
+    "ply": 13,
+    "played": "h4",
+    "best": "Be3",
+    "loss": 0.06
+   },
+   {
+    "ply": 14,
+    "played": "cxd4",
+    "best": "cxd4",
+    "loss": 0.0
+   },
+   {
+    "ply": 15,
+    "played": "Nxd4",
+    "best": "Nxd4",
+    "loss": 0.02
+   },
+   {
+    "ply": 16,
+    "played": "h5",
+    "best": "h5",
+    "loss": 0.11
+   },
+   {
+    "ply": 17,
+    "played": "Bg5",
+    "best": "Bb5+",
+    "loss": 0.43
+   },
+   {
+    "ply": 18,
+    "played": "Qb6",
+    "best": "Qb6",
+    "loss": 0.34
+   },
+   {
+    "ply": 19,
+    "played": "Be3",
+    "best": "Qd2",
+    "loss": 0.29
+   },
+   {
+    "ply": 20,
+    "played": "Nd7",
+    "best": "Qxb2",
+    "loss": 0.39
+   },
+   {
+    "ply": 21,
+    "played": "Bb5",
+    "best": "Bb5",
+    "loss": 0.37
+   },
+   {
+    "ply": 22,
+    "played": "a6",
+    "best": "hxg4",
+    "loss": 0.67
+   },
+   {
+    "ply": 23,
+    "played": "Bxd7+",
+    "best": "Bxd7+",
+    "loss": 0.0
+   },
+   {
+    "ply": 24,
+    "played": "Kxd7",
+    "best": "Kxd7",
+    "loss": 0.17
+   },
+   {
+    "ply": 25,
+    "played": "Nxe6",
+    "best": "Nxe6",
+    "loss": 0.25
+   },
+   {
+    "ply": 26,
+    "played": "Qxe6",
+    "best": "Qxe6",
+    "loss": 0.0
+   },
+   {
+    "ply": 27,
+    "played": "Nxd5",
+    "best": "Nxd5",
+    "loss": 0.25
+   },
+   {
+    "ply": 28,
+    "played": "Rd8",
+    "best": "Rd8",
+    "loss": 0.0
+   },
+   {
+    "ply": 29,
+    "played": "Nf4+",
+    "best": "Nf4+",
+    "loss": 0.25
+   },
+   {
+    "ply": 30,
+    "played": "Ke8",
+    "best": "Ke8",
+    "loss": 0.0
+   },
+   {
+    "ply": 31,
+    "played": "Qxd8+",
+    "best": "Qxd8+",
+    "loss": 0.25
+   },
+   {
+    "ply": 32,
+    "played": "Kxd8",
+    "best": "Kxd8",
+    "loss": 0.0
+   },
+   {
+    "ply": 33,
+    "played": "Nxe6+",
+    "best": "Nxe6+",
+    "loss": 0.0
+   },
+   {
+    "ply": 34,
+    "played": "fxe6",
+    "best": "fxe6",
+    "loss": 0.0
+   },
+   {
+    "ply": 35,
+    "played": "Bb6+",
+    "best": "Bb6+",
+    "loss": 0.04
+   },
+   {
+    "ply": 36,
+    "played": "Ke7",
+    "best": "Ke7",
+    "loss": null
+   }
+  ]
+ },
+ "scandinavian-defense": {
+  "0": [
+   {
+    "ply": 1,
+    "played": "e4",
+    "best": "e4",
+    "loss": 0.0
+   },
+   {
+    "ply": 2,
+    "played": "d5",
+    "best": "c6",
+    "loss": 0.32
+   },
+   {
+    "ply": 3,
+    "played": "exd5",
+    "best": "exd5",
+    "loss": 0.07
+   },
+   {
+    "ply": 4,
+    "played": "Qxd5",
+    "best": "c6",
+    "loss": 0.02
+   },
+   {
+    "ply": 5,
+    "played": "Nc3",
+    "best": "Nc3",
+    "loss": 0.0
+   },
+   {
+    "ply": 6,
+    "played": "Qa5",
+    "best": "Qd8",
+    "loss": 0.0
+   },
+   {
+    "ply": 7,
+    "played": "d4",
+    "best": "d4",
+    "loss": 0.27
+   },
+   {
+    "ply": 8,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.0
+   },
+   {
+    "ply": 9,
+    "played": "Nf3",
+    "best": "Nf3",
+    "loss": 0.1
+   },
+   {
+    "ply": 10,
+    "played": "c6",
+    "best": "Ne4",
+    "loss": 0.0
+   },
+   {
+    "ply": 11,
+    "played": "Bd2",
+    "best": "h3",
+    "loss": 0.45
+   },
+   {
+    "ply": 12,
+    "played": "Bf5",
+    "best": "Bf5",
+    "loss": 0.0
+   },
+   {
+    "ply": 13,
+    "played": "Bc4",
+    "best": "Bc4",
+    "loss": 0.16
+   },
+   {
+    "ply": 14,
+    "played": "e6",
+    "best": "e6",
+    "loss": 0.04
+   },
+   {
+    "ply": 15,
+    "played": "Nd5",
+    "best": "Nh4",
+    "loss": 0.0
+   },
+   {
+    "ply": 16,
+    "played": "Qd8",
+    "best": "Qd8",
+    "loss": 0.17
+   },
+   {
+    "ply": 17,
+    "played": "Nxf6+",
+    "best": "Nxf6+",
+    "loss": 0.0
+   },
+   {
+    "ply": 18,
+    "played": "Qxf6",
+    "best": "Qxf6",
+    "loss": 0.03
+   },
+   {
+    "ply": 19,
+    "played": "Qe2",
+    "best": "Bc3",
+    "loss": 0.07
+   },
+   {
+    "ply": 20,
+    "played": "Nd7",
+    "best": "Bg4",
+    "loss": 0.3
+   },
+   {
+    "ply": 21,
+    "played": "O-O-O",
+    "best": "O-O-O",
+    "loss": 0.03
+   },
+   {
+    "ply": 22,
+    "played": "Bg4",
+    "best": "Bg4",
+    "loss": 0.75
+   },
+   {
+    "ply": 23,
+    "played": "d5",
+    "best": "d5",
+    "loss": 0.0
+   },
+   {
+    "ply": 24,
+    "played": "Bxf3",
+    "best": "Bxf3",
+    "loss": 0.55
+   },
+   {
+    "ply": 25,
+    "played": "gxf3",
+    "best": "gxf3",
+    "loss": 0.19
+   },
+   {
+    "ply": 26,
+    "played": "Ba3",
+    "best": "Ba3",
+    "loss": 0.04
+   },
+   {
+    "ply": 27,
+    "played": "c3",
+    "best": "c3",
+    "loss": 0.0
+   },
+   {
+    "ply": 28,
+    "played": "cxd5",
+    "best": "cxd5",
+    "loss": null
+   }
+  ],
+  "1": [
+   {
+    "ply": 1,
+    "played": "e4",
+    "best": "e4",
+    "loss": 0.0
+   },
+   {
+    "ply": 2,
+    "played": "d5",
+    "best": "e5",
+    "loss": 0.17
+   },
+   {
+    "ply": 3,
+    "played": "exd5",
+    "best": "exd5",
+    "loss": 0.1
+   },
+   {
+    "ply": 4,
+    "played": "Nf6",
+    "best": "Qxd5",
+    "loss": 0.12
+   },
+   {
+    "ply": 5,
+    "played": "d4",
+    "best": "Bb5+",
+    "loss": 0.06
+   },
+   {
+    "ply": 6,
+    "played": "Nxd5",
+    "best": "Nxd5",
+    "loss": 0.11
+   },
+   {
+    "ply": 7,
+    "played": "Nf3",
+    "best": "c4",
+    "loss": 0.0
+   },
+   {
+    "ply": 8,
+    "played": "g6",
+    "best": "Bf5",
+    "loss": 0.1
+   },
+   {
+    "ply": 9,
+    "played": "Be2",
+    "best": "c4",
+    "loss": 0.35
+   },
+   {
+    "ply": 10,
+    "played": "Bg7",
+    "best": "Bg7",
+    "loss": 0.0
+   },
+   {
+    "ply": 11,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.1
+   },
+   {
+    "ply": 12,
+    "played": "Nc6",
+    "best": "O-O",
+    "loss": 0.0
+   },
+   {
+    "ply": 13,
+    "played": "c4",
+    "best": "c4",
+    "loss": 0.02
+   },
+   {
+    "ply": 14,
+    "played": "Nf6",
+    "best": "Nb6",
+    "loss": 0.69
+   },
+   {
+    "ply": 15,
+    "played": "d5",
+    "best": "d5",
+    "loss": null
+   }
+  ],
+  "2": [
+   {
+    "ply": 1,
+    "played": "e4",
+    "best": "e4",
+    "loss": 0.0
+   },
+   {
+    "ply": 2,
+    "played": "d5",
+    "best": "e5",
+    "loss": 0.17
+   },
+   {
+    "ply": 3,
+    "played": "exd5",
+    "best": "exd5",
+    "loss": 0.02
+   },
+   {
+    "ply": 4,
+    "played": "Qxd5",
+    "best": "Qxd5",
+    "loss": 0.0
+   },
+   {
+    "ply": 5,
+    "played": "Nc3",
+    "best": "Nc3",
+    "loss": 0.0
+   },
+   {
+    "ply": 6,
+    "played": "Qd6",
+    "best": "Qa5",
+    "loss": 0.27
+   },
+   {
+    "ply": 7,
+    "played": "d4",
+    "best": "d4",
+    "loss": 0.14
+   },
+   {
+    "ply": 8,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.0
+   },
+   {
+    "ply": 9,
+    "played": "Nf3",
+    "best": "Be2",
+    "loss": 0.05
+   },
+   {
+    "ply": 10,
+    "played": "c6",
+    "best": "c6",
+    "loss": 0.0
+   },
+   {
+    "ply": 11,
+    "played": "Bc4",
+    "best": "Ne5",
+    "loss": 0.59
+   },
+   {
+    "ply": 12,
+    "played": "Bf5",
+    "best": "Bg4",
+    "loss": 0.35
+   },
+   {
+    "ply": 13,
+    "played": "Ne5",
+    "best": "Ne5",
+    "loss": 0.12
+   },
+   {
+    "ply": 14,
+    "played": "Be6",
+    "best": "Be6",
+    "loss": 0.21
+   },
+   {
+    "ply": 15,
+    "played": "Bxe6",
+    "best": "Bxe6",
+    "loss": null
+   }
+  ]
+ },
+ "pirc-defense": {
+  "0": [
+   {
+    "ply": 1,
+    "played": "e4",
+    "best": "e4",
+    "loss": 0.05
+   },
+   {
+    "ply": 2,
+    "played": "d6",
+    "best": "c6",
+    "loss": 0.12
+   },
+   {
+    "ply": 3,
+    "played": "d4",
+    "best": "d4",
+    "loss": 0.0
+   },
+   {
+    "ply": 4,
+    "played": "Nf6",
+    "best": "e5",
+    "loss": 0.25
+   },
+   {
+    "ply": 5,
+    "played": "Nc3",
+    "best": "Nc3",
+    "loss": 0.0
+   },
+   {
+    "ply": 6,
+    "played": "g6",
+    "best": "e5",
+    "loss": 0.12
+   },
+   {
+    "ply": 7,
+    "played": "Nf3",
+    "best": "h3",
+    "loss": 0.02
+   },
+   {
+    "ply": 8,
+    "played": "Bg7",
+    "best": "Bg7",
+    "loss": 0.0
+   },
+   {
+    "ply": 9,
+    "played": "Be2",
+    "best": "h3",
+    "loss": 0.07
+   },
+   {
+    "ply": 10,
+    "played": "O-O",
+    "best": "Bg4",
+    "loss": 0.02
+   },
+   {
+    "ply": 11,
+    "played": "O-O",
+    "best": "Be3",
+    "loss": 0.0
+   },
+   {
+    "ply": 12,
+    "played": "Bg4",
+    "best": "c5",
+    "loss": 0.0
+   },
+   {
+    "ply": 13,
+    "played": "a4",
+    "best": "a4",
+    "loss": 0.04
+   },
+   {
+    "ply": 14,
+    "played": "e5",
+    "best": "a6",
+    "loss": 0.11
+   },
+   {
+    "ply": 15,
+    "played": "d5",
+    "best": "dxe5",
+    "loss": 0.09
+   },
+   {
+    "ply": 16,
+    "played": "a5",
+    "best": "a5",
+    "loss": 0.23
+   },
+   {
+    "ply": 17,
+    "played": "Bg5",
+    "best": "Bg5",
+    "loss": 0.0
+   },
+   {
+    "ply": 18,
+    "played": "Na6",
+    "best": "Qd7",
+    "loss": 0.0
+   },
+   {
+    "ply": 19,
+    "played": "Nd2",
+    "best": "Nd2",
+    "loss": 0.38
+   },
+   {
+    "ply": 20,
+    "played": "Bxe2",
+    "best": "Bxe2",
+    "loss": 0.0
+   },
+   {
+    "ply": 21,
+    "played": "Qxe2",
+    "best": "Qxe2",
+    "loss": 0.0
+   },
+   {
+    "ply": 22,
+    "played": "Qd7",
+    "best": "Qd7",
+    "loss": 0.1
+   },
+   {
+    "ply": 23,
+    "played": "Nc4",
+    "best": "Nc4",
+    "loss": 0.04
+   },
+   {
+    "ply": 24,
+    "played": "b6",
+    "best": "b6",
+    "loss": 0.12
+   },
+   {
+    "ply": 25,
+    "played": "g3",
+    "best": "f3",
+    "loss": 0.12
+   },
+   {
+    "ply": 26,
+    "played": "Nh5",
+    "best": "Kh8",
+    "loss": 0.0
+   },
+   {
+    "ply": 27,
+    "played": "Rae1",
+    "best": "f3",
+    "loss": 0.42
+   },
+   {
+    "ply": 28,
+    "played": "Nc5",
+    "best": "Nc5",
+    "loss": 0.0
+   },
+   {
+    "ply": 29,
+    "played": "b3",
+    "best": "b3",
+    "loss": 0.06
+   },
+   {
+    "ply": 30,
+    "played": "f5",
+    "best": "f5",
+    "loss": 0.0
+   },
+   {
+    "ply": 31,
+    "played": "f3",
+    "best": "f3",
+    "loss": 0.0
+   },
+   {
+    "ply": 32,
+    "played": "Nf6",
+    "best": "f4",
+    "loss": 0.16
+   },
+   {
+    "ply": 33,
+    "played": "Bc1",
+    "best": "Bc1",
+    "loss": 0.2
+   },
+   {
+    "ply": 34,
+    "played": "h5",
+    "best": "Rf7",
+    "loss": 0.0
+   },
+   {
+    "ply": 35,
+    "played": "Qg2",
+    "best": "Kg2",
+    "loss": null
+   }
+  ],
+  "1": [
+   {
+    "ply": 1,
+    "played": "e4",
+    "best": "e4",
+    "loss": 0.0
+   },
+   {
+    "ply": 2,
+    "played": "d6",
+    "best": "c5",
+    "loss": 0.2
+   },
+   {
+    "ply": 3,
+    "played": "d4",
+    "best": "d4",
+    "loss": 0.0
+   },
+   {
+    "ply": 4,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.23
+   },
+   {
+    "ply": 5,
+    "played": "Nc3",
+    "best": "Nc3",
+    "loss": 0.0
+   },
+   {
+    "ply": 6,
+    "played": "g6",
+    "best": "e5",
+    "loss": 0.3
+   },
+   {
+    "ply": 7,
+    "played": "f4",
+    "best": "Nf3",
+    "loss": 0.0
+   },
+   {
+    "ply": 8,
+    "played": "Bg7",
+    "best": "Bg7",
+    "loss": 0.06
+   },
+   {
+    "ply": 9,
+    "played": "Nf3",
+    "best": "Nf3",
+    "loss": 0.0
+   },
+   {
+    "ply": 10,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.06
+   },
+   {
+    "ply": 11,
+    "played": "Bd3",
+    "best": "Be2",
+    "loss": 0.22
+   },
+   {
+    "ply": 12,
+    "played": "Nc6",
+    "best": "Nc6",
+    "loss": 0.08
+   },
+   {
+    "ply": 13,
+    "played": "e5",
+    "best": "e5",
+    "loss": 0.06
+   },
+   {
+    "ply": 14,
+    "played": "Nh5",
+    "best": "dxe5",
+    "loss": 0.28
+   },
+   {
+    "ply": 15,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.14
+   },
+   {
+    "ply": 16,
+    "played": "dxe5",
+    "best": "Bg4",
+    "loss": 0.0
+   },
+   {
+    "ply": 17,
+    "played": "dxe5",
+    "best": "dxe5",
+    "loss": 0.34
+   },
+   {
+    "ply": 18,
+    "played": "f6",
+    "best": "Nb4",
+    "loss": 0.2
+   },
+   {
+    "ply": 19,
+    "played": "exf6",
+    "best": "Bc4+",
+    "loss": 0.08
+   },
+   {
+    "ply": 20,
+    "played": "Nxf6",
+    "best": "Nxf6",
+    "loss": 0.23
+   },
+   {
+    "ply": 21,
+    "played": "Bc4+",
+    "best": "Bc4+",
+    "loss": 0.0
+   },
+   {
+    "ply": 22,
+    "played": "Kh8",
+    "best": "Kh8",
+    "loss": 0.16
+   },
+   {
+    "ply": 23,
+    "played": "Qxd8",
+    "best": "Qxd8",
+    "loss": 0.0
+   },
+   {
+    "ply": 24,
+    "played": "Nxd8",
+    "best": "Rxd8",
+    "loss": 0.13
+   },
+   {
+    "ply": 25,
+    "played": "Re1",
+    "best": "Re1",
+    "loss": 0.0
+   },
+   {
+    "ply": 26,
+    "played": "c5",
+    "best": "Nc6",
+    "loss": 0.0
+   },
+   {
+    "ply": 27,
+    "played": "h3",
+    "best": "Ne5",
+    "loss": 0.01
+   },
+   {
+    "ply": 28,
+    "played": "Nc6",
+    "best": "Ne8",
+    "loss": 0.04
+   },
+   {
+    "ply": 29,
+    "played": "Be3",
+    "best": "Be3",
+    "loss": 0.0
+   },
+   {
+    "ply": 30,
+    "played": "Nh5",
+    "best": "Nh5",
+    "loss": 0.32
+   },
+   {
+    "ply": 31,
+    "played": "Ne5",
+    "best": "Ng5",
+    "loss": 0.31
+   },
+   {
+    "ply": 32,
+    "played": "Nd4",
+    "best": "Nd4",
+    "loss": 0.27
+   },
+   {
+    "ply": 33,
+    "played": "Bxd4",
+    "best": "Bxd4",
+    "loss": 0.0
+   },
+   {
+    "ply": 34,
+    "played": "cxd4",
+    "best": "cxd4",
+    "loss": 0.25
+   },
+   {
+    "ply": 35,
+    "played": "Ne2",
+    "best": "Ne2",
+    "loss": null
+   }
+  ],
+  "2": [
+   {
+    "ply": 1,
+    "played": "e4",
+    "best": "e4",
+    "loss": 0.1
+   },
+   {
+    "ply": 2,
+    "played": "d6",
+    "best": "c5",
+    "loss": 0.23
+   },
+   {
+    "ply": 3,
+    "played": "d4",
+    "best": "d4",
+    "loss": 0.0
+   },
+   {
+    "ply": 4,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.01
+   },
+   {
+    "ply": 5,
+    "played": "Nc3",
+    "best": "Nc3",
+    "loss": 0.0
+   },
+   {
+    "ply": 6,
+    "played": "g6",
+    "best": "e5",
+    "loss": 0.32
+   },
+   {
+    "ply": 7,
+    "played": "f4",
+    "best": "f4",
+    "loss": 0.0
+   },
+   {
+    "ply": 8,
+    "played": "Bg7",
+    "best": "Bg7",
+    "loss": 0.06
+   },
+   {
+    "ply": 9,
+    "played": "Nf3",
+    "best": "Nf3",
+    "loss": 0.0
+   },
+   {
+    "ply": 10,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.07
+   },
+   {
+    "ply": 11,
+    "played": "Bd3",
+    "best": "Be2",
+    "loss": 0.32
+   },
+   {
+    "ply": 12,
+    "played": "c5",
+    "best": "Nc6",
+    "loss": 0.4
+   },
+   {
+    "ply": 13,
+    "played": "d5",
+    "best": "dxc5",
+    "loss": 0.56
+   },
+   {
+    "ply": 14,
+    "played": "e6",
+    "best": "e6",
+    "loss": 0.0
+   },
+   {
+    "ply": 15,
+    "played": "dxe6",
+    "best": "dxe6",
+    "loss": 0.01
+   },
+   {
+    "ply": 16,
+    "played": "fxe6",
+    "best": "fxe6",
+    "loss": 0.0
+   },
+   {
+    "ply": 17,
+    "played": "a4",
+    "best": "Bc4",
+    "loss": 0.09
+   },
+   {
+    "ply": 18,
+    "played": "Nc6",
+    "best": "Nc6",
+    "loss": 0.1
+   },
+   {
+    "ply": 19,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.0
+   },
+   {
+    "ply": 20,
+    "played": "a6",
+    "best": "b6",
+    "loss": 0.29
+   },
+   {
+    "ply": 21,
+    "played": "Bc4",
+    "best": "Bc4",
+    "loss": 0.0
+   },
+   {
+    "ply": 22,
+    "played": "Nxe4",
+    "best": "Nxe4",
+    "loss": 0.38
+   },
+   {
+    "ply": 23,
+    "played": "Nxe4",
+    "best": "Nxe4",
+    "loss": 0.0
+   },
+   {
+    "ply": 24,
+    "played": "d5",
+    "best": "d5",
+    "loss": 0.45
+   },
+   {
+    "ply": 25,
+    "played": "f5",
+    "best": "Be3",
+    "loss": 0.0
+   },
+   {
+    "ply": 26,
+    "played": "gxf5",
+    "best": "gxf5",
+    "loss": 0.29
+   },
+   {
+    "ply": 27,
+    "played": "Bg5",
+    "best": "Bg5",
+    "loss": 0.0
+   },
+   {
+    "ply": 28,
+    "played": "Qc7",
+    "best": "Qc7",
+    "loss": 0.13
+   },
+   {
+    "ply": 29,
+    "played": "Bxd5",
+    "best": "Bxd5",
+    "loss": 0.0
+   },
+   {
+    "ply": 30,
+    "played": "Nb4",
+    "best": "Nb4",
+    "loss": 0.0
+   },
+   {
+    "ply": 31,
+    "played": "Nc3",
+    "best": "Nc3",
+    "loss": 0.2
+   },
+   {
+    "ply": 32,
+    "played": "exd5",
+    "best": "c4",
+    "loss": 0.0
+   },
+   {
+    "ply": 33,
+    "played": "Nxd5",
+    "best": "Nxd5",
+    "loss": 0.13
+   },
+   {
+    "ply": 34,
+    "played": "Nxd5",
+    "best": "Nxd5",
+    "loss": 0.0
+   },
+   {
+    "ply": 35,
+    "played": "Qxd5+",
+    "best": "Qxd5+",
+    "loss": 0.06
+   },
+   {
+    "ply": 36,
+    "played": "Qf7",
+    "best": "Qf7",
+    "loss": 0.0
+   },
+   {
+    "ply": 37,
+    "played": "Qxc5",
+    "best": "Qxc5",
+    "loss": 0.01
+   },
+   {
+    "ply": 38,
+    "played": "Bd7",
+    "best": "Bd7",
+    "loss": null
+   }
+  ]
+ },
+ "modern-defense": {
+  "0": [
+   {
+    "ply": 1,
+    "played": "e4",
+    "best": "e4",
+    "loss": 0.0
+   },
+   {
+    "ply": 2,
+    "played": "g6",
+    "best": "c5",
+    "loss": 0.32
+   },
+   {
+    "ply": 3,
+    "played": "d4",
+    "best": "d4",
+    "loss": 0.0
+   },
+   {
+    "ply": 4,
+    "played": "Bg7",
+    "best": "Bg7",
+    "loss": 0.05
+   },
+   {
+    "ply": 5,
+    "played": "Nc3",
+    "best": "Be2",
+    "loss": 0.01
+   },
+   {
+    "ply": 6,
+    "played": "d6",
+    "best": "d6",
+    "loss": 0.02
+   },
+   {
+    "ply": 7,
+    "played": "Nf3",
+    "best": "Be3",
+    "loss": 0.0
+   },
+   {
+    "ply": 8,
+    "played": "a6",
+    "best": "Nf6",
+    "loss": 0.04
+   },
+   {
+    "ply": 9,
+    "played": "Be2",
+    "best": "Be2",
+    "loss": 0.0
+   },
+   {
+    "ply": 10,
+    "played": "b5",
+    "best": "Nf6",
+    "loss": 0.14
+   },
+   {
+    "ply": 11,
+    "played": "O-O",
+    "best": "h4",
+    "loss": 0.46
+   },
+   {
+    "ply": 12,
+    "played": "e6",
+    "best": "Bb7",
+    "loss": 0.28
+   },
+   {
+    "ply": 13,
+    "played": "a4",
+    "best": "b4",
+    "loss": 0.0
+   },
+   {
+    "ply": 14,
+    "played": "b4",
+    "best": "b4",
+    "loss": 0.1
+   },
+   {
+    "ply": 15,
+    "played": "Na2",
+    "best": "Na2",
+    "loss": 0.0
+   },
+   {
+    "ply": 16,
+    "played": "Nf6",
+    "best": "a5",
+    "loss": 0.05
+   },
+   {
+    "ply": 17,
+    "played": "e5",
+    "best": "e5",
+    "loss": 0.07
+   },
+   {
+    "ply": 18,
+    "played": "Nd5",
+    "best": "Nd5",
+    "loss": 0.08
+   },
+   {
+    "ply": 19,
+    "played": "Bg5",
+    "best": "Re1",
+    "loss": 0.0
+   },
+   {
+    "ply": 20,
+    "played": "Qd7",
+    "best": "Qd7",
+    "loss": 0.28
+   },
+   {
+    "ply": 21,
+    "played": "c4",
+    "best": "c4",
+    "loss": 0.0
+   },
+   {
+    "ply": 22,
+    "played": "bxc3",
+    "best": "bxc3",
+    "loss": 0.18
+   },
+   {
+    "ply": 23,
+    "played": "Nxc3",
+    "best": "Nxc3",
+    "loss": 0.0
+   },
+   {
+    "ply": 24,
+    "played": "Bb7",
+    "best": "Bb7",
+    "loss": 0.05
+   },
+   {
+    "ply": 25,
+    "played": "Qb3",
+    "best": "Re1",
+    "loss": 0.0
+   },
+   {
+    "ply": 26,
+    "played": "Bc6",
+    "best": "Qc8",
+    "loss": 0.0
+   },
+   {
+    "ply": 27,
+    "played": "Ne4",
+    "best": "Ne4",
+    "loss": null
+   }
+  ],
+  "1": [
+   {
+    "ply": 1,
+    "played": "d4",
+    "best": "e4",
+    "loss": 0.19
+   },
+   {
+    "ply": 2,
+    "played": "g6",
+    "best": "Nf6",
+    "loss": 0.51
+   },
+   {
+    "ply": 3,
+    "played": "c4",
+    "best": "e4",
+    "loss": 0.29
+   },
+   {
+    "ply": 4,
+    "played": "Bg7",
+    "best": "Nf6",
+    "loss": 0.1
+   },
+   {
+    "ply": 5,
+    "played": "Nc3",
+    "best": "Nc3",
+    "loss": 0.06
+   },
+   {
+    "ply": 6,
+    "played": "d6",
+    "best": "Nf6",
+    "loss": 0.17
+   },
+   {
+    "ply": 7,
+    "played": "e4",
+    "best": "e4",
+    "loss": 0.0
+   },
+   {
+    "ply": 8,
+    "played": "Nc6",
+    "best": "Nf6",
+    "loss": 0.41
+   },
+   {
+    "ply": 9,
+    "played": "Be3",
+    "best": "Be3",
+    "loss": 0.17
+   },
+   {
+    "ply": 10,
+    "played": "e5",
+    "best": "e5",
+    "loss": 0.0
+   },
+   {
+    "ply": 11,
+    "played": "d5",
+    "best": "d5",
+    "loss": 0.0
+   },
+   {
+    "ply": 12,
+    "played": "Nce7",
+    "best": "Nce7",
+    "loss": 0.13
+   },
+   {
+    "ply": 13,
+    "played": "c5",
+    "best": "h4",
+    "loss": 0.0
+   },
+   {
+    "ply": 14,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.05
+   },
+   {
+    "ply": 15,
+    "played": "Bb5+",
+    "best": "Qa4+",
+    "loss": 0.09
+   },
+   {
+    "ply": 16,
+    "played": "Nd7",
+    "best": "Nd7",
+    "loss": 0.31
+   },
+   {
+    "ply": 17,
+    "played": "cxd6",
+    "best": "h4",
+    "loss": 0.0
+   },
+   {
+    "ply": 18,
+    "played": "cxd6",
+    "best": "cxd6",
+    "loss": 0.25
+   },
+   {
+    "ply": 19,
+    "played": "f3",
+    "best": "h4",
+    "loss": 0.0
+   },
+   {
+    "ply": 20,
+    "played": "f5",
+    "best": "f5",
+    "loss": 0.01
+   },
+   {
+    "ply": 21,
+    "played": "Nh3",
+    "best": "a4",
+    "loss": 0.0
+   },
+   {
+    "ply": 22,
+    "played": "O-O",
+    "best": "f4",
+    "loss": 0.05
+   },
+   {
+    "ply": 23,
+    "played": "a4",
+    "best": "Be2",
+    "loss": 0.13
+   },
+   {
+    "ply": 24,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.37
+   },
+   {
+    "ply": 25,
+    "played": "Nf2",
+    "best": "Nf2",
+    "loss": 0.0
+   },
+   {
+    "ply": 26,
+    "played": "f4",
+    "best": "h5",
+    "loss": 0.11
+   },
+   {
+    "ply": 27,
+    "played": "Bd2",
+    "best": "Bd2",
+    "loss": 0.0
+   },
+   {
+    "ply": 28,
+    "played": "g5",
+    "best": "g5",
+    "loss": 0.0
+   },
+   {
+    "ply": 29,
+    "played": "Be2",
+    "best": "h4",
+    "loss": 0.25
+   },
+   {
+    "ply": 30,
+    "played": "h5",
+    "best": "Rf7",
+    "loss": 0.0
+   },
+   {
+    "ply": 31,
+    "played": "Qb3",
+    "best": "h3",
+    "loss": 0.11
+   },
+   {
+    "ply": 32,
+    "played": "Ng6",
+    "best": "g4",
+    "loss": 0.0
+   },
+   {
+    "ply": 33,
+    "played": "O-O-O",
+    "best": "h3",
+    "loss": null
+   }
+  ],
+  "2": [
+   {
+    "ply": 1,
+    "played": "e4",
+    "best": "e4",
+    "loss": 0.05
+   },
+   {
+    "ply": 2,
+    "played": "g6",
+    "best": "e5",
+    "loss": 0.26
+   },
+   {
+    "ply": 3,
+    "played": "d4",
+    "best": "Nc3",
+    "loss": 0.0
+   },
+   {
+    "ply": 4,
+    "played": "Bg7",
+    "best": "d6",
+    "loss": 0.11
+   },
+   {
+    "ply": 5,
+    "played": "Nc3",
+    "best": "Nc3",
+    "loss": 0.0
+   },
+   {
+    "ply": 6,
+    "played": "d6",
+    "best": "d6",
+    "loss": 0.0
+   },
+   {
+    "ply": 7,
+    "played": "Be3",
+    "best": "Be2",
+    "loss": 0.06
+   },
+   {
+    "ply": 8,
+    "played": "a6",
+    "best": "Nf6",
+    "loss": 0.0
+   },
+   {
+    "ply": 9,
+    "played": "Qd2",
+    "best": "a4",
+    "loss": 0.03
+   },
+   {
+    "ply": 10,
+    "played": "b5",
+    "best": "b5",
+    "loss": 0.05
+   },
+   {
+    "ply": 11,
+    "played": "O-O-O",
+    "best": "h4",
+    "loss": 0.11
+   },
+   {
+    "ply": 12,
+    "played": "Nd7",
+    "best": "Bb7",
+    "loss": 0.07
+   },
+   {
+    "ply": 13,
+    "played": "h4",
+    "best": "h4",
+    "loss": 0.04
+   },
+   {
+    "ply": 14,
+    "played": "h5",
+    "best": "h5",
+    "loss": 0.12
+   },
+   {
+    "ply": 15,
+    "played": "Nh3",
+    "best": "e5",
+    "loss": 0.12
+   },
+   {
+    "ply": 16,
+    "played": "c6",
+    "best": "Bb7",
+    "loss": 0.25
+   },
+   {
+    "ply": 17,
+    "played": "Ng5",
+    "best": "Ng5",
+    "loss": 0.0
+   },
+   {
+    "ply": 18,
+    "played": "Qa5",
+    "best": "Qc7",
+    "loss": 0.11
+   },
+   {
+    "ply": 19,
+    "played": "Kb1",
+    "best": "f3",
+    "loss": 0.09
+   },
+   {
+    "ply": 20,
+    "played": "Nh6",
+    "best": "Nh6",
+    "loss": 0.0
+   },
+   {
+    "ply": 21,
+    "played": "f3",
+    "best": "f3",
+    "loss": 0.06
+   },
+   {
+    "ply": 22,
+    "played": "Rb8",
+    "best": "Rb8",
+    "loss": 0.0
+   },
+   {
+    "ply": 23,
+    "played": "Qe1",
+    "best": "g4",
+    "loss": 0.3
+   },
+   {
+    "ply": 24,
+    "played": "Nb6",
+    "best": "Nb6",
+    "loss": 0.11
+   },
+   {
+    "ply": 25,
+    "played": "e5",
+    "best": "e5",
+    "loss": 0.0
+   },
+   {
+    "ply": 26,
+    "played": "Nd5",
+    "best": "b4",
+    "loss": 0.71
+   },
+   {
+    "ply": 27,
+    "played": "Bd2",
+    "best": "Nxd5",
+    "loss": null
+   }
+  ]
+ },
+ "kings-indian-defense": {
+  "0": [
+   {
+    "ply": 1,
+    "played": "d4",
+    "best": "e4",
+    "loss": 0.05
+   },
+   {
+    "ply": 2,
+    "played": "Nf6",
+    "best": "d5",
+    "loss": 0.16
+   },
+   {
+    "ply": 3,
+    "played": "c4",
+    "best": "c4",
+    "loss": 0.0
+   },
+   {
+    "ply": 4,
+    "played": "g6",
+    "best": "e6",
+    "loss": 0.13
+   },
+   {
+    "ply": 5,
+    "played": "Nc3",
+    "best": "Nc3",
+    "loss": 0.09
+   },
+   {
+    "ply": 6,
+    "played": "Bg7",
+    "best": "d5",
+    "loss": 0.12
+   },
+   {
+    "ply": 7,
+    "played": "e4",
+    "best": "e4",
+    "loss": 0.0
+   },
+   {
+    "ply": 8,
+    "played": "d6",
+    "best": "d6",
+    "loss": 0.09
+   },
+   {
+    "ply": 9,
+    "played": "Nf3",
+    "best": "h3",
+    "loss": 0.0
+   },
+   {
+    "ply": 10,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.0
+   },
+   {
+    "ply": 11,
+    "played": "Be2",
+    "best": "Be2",
+    "loss": 0.0
+   },
+   {
+    "ply": 12,
+    "played": "e5",
+    "best": "e5",
+    "loss": 0.01
+   },
+   {
+    "ply": 13,
+    "played": "d5",
+    "best": "O-O",
+    "loss": 0.2
+   },
+   {
+    "ply": 14,
+    "played": "a5",
+    "best": "a5",
+    "loss": 0.07
+   },
+   {
+    "ply": 15,
+    "played": "h3",
+    "best": "h3",
+    "loss": 0.0
+   },
+   {
+    "ply": 16,
+    "played": "Na6",
+    "best": "Nh5",
+    "loss": 0.07
+   },
+   {
+    "ply": 17,
+    "played": "g4",
+    "best": "g4",
+    "loss": 0.04
+   },
+   {
+    "ply": 18,
+    "played": "Nd7",
+    "best": "Nd7",
+    "loss": 0.0
+   },
+   {
+    "ply": 19,
+    "played": "Bg5",
+    "best": "Bg5",
+    "loss": 0.32
+   },
+   {
+    "ply": 20,
+    "played": "f6",
+    "best": "f6",
+    "loss": 0.21
+   },
+   {
+    "ply": 21,
+    "played": "Be3",
+    "best": "Be3",
+    "loss": 0.0
+   },
+   {
+    "ply": 22,
+    "played": "Ndc5",
+    "best": "Ndc5",
+    "loss": 0.01
+   },
+   {
+    "ply": 23,
+    "played": "Qd2",
+    "best": "Qd2",
+    "loss": 0.0
+   },
+   {
+    "ply": 24,
+    "played": "f5",
+    "best": "f5",
+    "loss": 0.07
+   },
+   {
+    "ply": 25,
+    "played": "Bg5",
+    "best": "Bg5",
+    "loss": 0.0
+   },
+   {
+    "ply": 26,
+    "played": "Bf6",
+    "best": "Qd7",
+    "loss": 0.22
+   },
+   {
+    "ply": 27,
+    "played": "gxf5",
+    "best": "gxf5",
+    "loss": 0.0
+   },
+   {
+    "ply": 28,
+    "played": "gxf5",
+    "best": "gxf5",
+    "loss": 0.04
+   },
+   {
+    "ply": 29,
+    "played": "Bh6",
+    "best": "Bh6",
+    "loss": 0.0
+   },
+   {
+    "ply": 30,
+    "played": "fxe4",
+    "best": "fxe4",
+    "loss": 0.11
+   },
+   {
+    "ply": 31,
+    "played": "Ng5",
+    "best": "Rg1+",
+    "loss": 0.0
+   },
+   {
+    "ply": 32,
+    "played": "Bf5",
+    "best": "Bf5",
+    "loss": 0.01
+   },
+   {
+    "ply": 33,
+    "played": "Rg1",
+    "best": "Rg1",
+    "loss": 0.1
+   },
+   {
+    "ply": 34,
+    "played": "Kh8",
+    "best": "Kh8",
+    "loss": 0.0
+   },
+   {
+    "ply": 35,
+    "played": "O-O-O",
+    "best": "Bxf8",
+    "loss": 0.26
+   },
+   {
+    "ply": 36,
+    "played": "Qe7",
+    "best": "Qe7",
+    "loss": null
+   }
+  ],
+  "1": [
+   {
+    "ply": 1,
+    "played": "d4",
+    "best": "d4",
+    "loss": 0.0
+   },
+   {
+    "ply": 2,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.06
+   },
+   {
+    "ply": 3,
+    "played": "c4",
+    "best": "c4",
+    "loss": 0.0
+   },
+   {
+    "ply": 4,
+    "played": "g6",
+    "best": "e6",
+    "loss": 0.13
+   },
+   {
+    "ply": 5,
+    "played": "Nf3",
+    "best": "Nf3",
+    "loss": 0.0
+   },
+   {
+    "ply": 6,
+    "played": "Bg7",
+    "best": "Bg7",
+    "loss": 0.0
+   },
+   {
+    "ply": 7,
+    "played": "g3",
+    "best": "Nc3",
+    "loss": 0.26
+   },
+   {
+    "ply": 8,
+    "played": "O-O",
+    "best": "c6",
+    "loss": 0.1
+   },
+   {
+    "ply": 9,
+    "played": "Bg2",
+    "best": "Bg2",
+    "loss": 0.0
+   },
+   {
+    "ply": 10,
+    "played": "d6",
+    "best": "c6",
+    "loss": 0.39
+   },
+   {
+    "ply": 11,
+    "played": "O-O",
+    "best": "Nc3",
+    "loss": 0.0
+   },
+   {
+    "ply": 12,
+    "played": "c6",
+    "best": "Ne4",
+    "loss": 0.03
+   },
+   {
+    "ply": 13,
+    "played": "Nc3",
+    "best": "Nc3",
+    "loss": 0.0
+   },
+   {
+    "ply": 14,
+    "played": "d5",
+    "best": "d5",
+    "loss": 0.03
+   },
+   {
+    "ply": 15,
+    "played": "cxd5",
+    "best": "cxd5",
+    "loss": 0.0
+   },
+   {
+    "ply": 16,
+    "played": "cxd5",
+    "best": "cxd5",
+    "loss": 0.0
+   },
+   {
+    "ply": 17,
+    "played": "Bf4",
+    "best": "Bf4",
+    "loss": 0.05
+   },
+   {
+    "ply": 18,
+    "played": "Nc6",
+    "best": "Nc6",
+    "loss": 0.0
+   },
+   {
+    "ply": 19,
+    "played": "Ne5",
+    "best": "Ne5",
+    "loss": 0.07
+   },
+   {
+    "ply": 20,
+    "played": "Bf5",
+    "best": "e6",
+    "loss": 0.0
+   },
+   {
+    "ply": 21,
+    "played": "Nxc6",
+    "best": "Nxc6",
+    "loss": 0.25
+   },
+   {
+    "ply": 22,
+    "played": "bxc6",
+    "best": "bxc6",
+    "loss": 0.0
+   },
+   {
+    "ply": 23,
+    "played": "Rc1",
+    "best": "Rc1",
+    "loss": 0.14
+   },
+   {
+    "ply": 24,
+    "played": "Rc8",
+    "best": "Nh5",
+    "loss": 0.0
+   },
+   {
+    "ply": 25,
+    "played": "b3",
+    "best": "Qd2",
+    "loss": 0.08
+   },
+   {
+    "ply": 26,
+    "played": "h5",
+    "best": "Nh5",
+    "loss": 0.0
+   },
+   {
+    "ply": 27,
+    "played": "Qd2",
+    "best": "Qd2",
+    "loss": 0.08
+   },
+   {
+    "ply": 28,
+    "played": "h4",
+    "best": "Re8",
+    "loss": 0.0
+   },
+   {
+    "ply": 29,
+    "played": "gxh4",
+    "best": "Na4",
+    "loss": 0.07
+   },
+   {
+    "ply": 30,
+    "played": "Nh5",
+    "best": "Re8",
+    "loss": 0.08
+   },
+   {
+    "ply": 31,
+    "played": "Bg3",
+    "best": "Bg3",
+    "loss": 0.04
+   },
+   {
+    "ply": 32,
+    "played": "Re8",
+    "best": "e6",
+    "loss": 0.09
+   },
+   {
+    "ply": 33,
+    "played": "e3",
+    "best": "e3",
+    "loss": 0.06
+   },
+   {
+    "ply": 34,
+    "played": "e6",
+    "best": "e6",
+    "loss": 0.03
+   },
+   {
+    "ply": 35,
+    "played": "Bf3",
+    "best": "Rfd1",
+    "loss": null
+   }
+  ],
+  "2": [
+   {
+    "ply": 1,
+    "played": "d4",
+    "best": "d4",
+    "loss": 0.0
+   },
+   {
+    "ply": 2,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.03
+   },
+   {
+    "ply": 3,
+    "played": "c4",
+    "best": "c4",
+    "loss": 0.0
+   },
+   {
+    "ply": 4,
+    "played": "g6",
+    "best": "e6",
+    "loss": 0.06
+   },
+   {
+    "ply": 5,
+    "played": "Nc3",
+    "best": "Nc3",
+    "loss": 0.01
+   },
+   {
+    "ply": 6,
+    "played": "Bg7",
+    "best": "d5",
+    "loss": 0.29
+   },
+   {
+    "ply": 7,
+    "played": "e4",
+    "best": "e4",
+    "loss": 0.0
+   },
+   {
+    "ply": 8,
+    "played": "d6",
+    "best": "d6",
+    "loss": 0.09
+   },
+   {
+    "ply": 9,
+    "played": "f3",
+    "best": "h3",
+    "loss": 0.25
+   },
+   {
+    "ply": 10,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.13
+   },
+   {
+    "ply": 11,
+    "played": "Be3",
+    "best": "Nge2",
+    "loss": 0.2
+   },
+   {
+    "ply": 12,
+    "played": "e5",
+    "best": "c5",
+    "loss": 0.34
+   },
+   {
+    "ply": 13,
+    "played": "d5",
+    "best": "d5",
+    "loss": 0.0
+   },
+   {
+    "ply": 14,
+    "played": "Nfd7",
+    "best": "Nfd7",
+    "loss": 0.18
+   },
+   {
+    "ply": 15,
+    "played": "h4",
+    "best": "g4",
+    "loss": 0.0
+   },
+   {
+    "ply": 16,
+    "played": "f5",
+    "best": "f5",
+    "loss": 0.03
+   },
+   {
+    "ply": 17,
+    "played": "g4",
+    "best": "g4",
+    "loss": 0.01
+   },
+   {
+    "ply": 18,
+    "played": "Nf6",
+    "best": "fxg4",
+    "loss": 0.38
+   },
+   {
+    "ply": 19,
+    "played": "exf5",
+    "best": "exf5",
+    "loss": 0.0
+   },
+   {
+    "ply": 20,
+    "played": "gxf5",
+    "best": "gxf5",
+    "loss": 0.06
+   },
+   {
+    "ply": 21,
+    "played": "h5",
+    "best": "h5",
+    "loss": 0.0
+   },
+   {
+    "ply": 22,
+    "played": "fxg4",
+    "best": "f4",
+    "loss": 0.0
+   },
+   {
+    "ply": 23,
+    "played": "h6",
+    "best": "h6",
+    "loss": 0.85
+   },
+   {
+    "ply": 24,
+    "played": "Bh8",
+    "best": "Bh8",
+    "loss": 0.0
+   },
+   {
+    "ply": 25,
+    "played": "Be2",
+    "best": "Be2",
+    "loss": 0.22
+   },
+   {
+    "ply": 26,
+    "played": "g3",
+    "best": "Nbd7",
+    "loss": 0.38
+   },
+   {
+    "ply": 27,
+    "played": "Qd2",
+    "best": "Qd2",
+    "loss": 0.03
+   },
+   {
+    "ply": 28,
+    "played": "Bf5",
+    "best": "Bf5",
+    "loss": 0.0
+   },
+   {
+    "ply": 29,
+    "played": "O-O-O",
+    "best": "Nh3",
+    "loss": 0.0
+   },
+   {
+    "ply": 30,
+    "played": "Na6",
+    "best": "Nbd7",
+    "loss": 0.32
+   },
+   {
+    "ply": 31,
+    "played": "Qe1",
+    "best": "Nh3",
+    "loss": null
+   }
+  ]
+ },
+ "queens-indian-defense": {
+  "0": [
+   {
+    "ply": 1,
+    "played": "d4",
+    "best": "d4",
+    "loss": 0.03
+   },
+   {
+    "ply": 2,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.01
+   },
+   {
+    "ply": 3,
+    "played": "c4",
+    "best": "c4",
+    "loss": 0.0
+   },
+   {
+    "ply": 4,
+    "played": "e6",
+    "best": "e6",
+    "loss": 0.03
+   },
+   {
+    "ply": 5,
+    "played": "Nf3",
+    "best": "Nf3",
+    "loss": 0.0
+   },
+   {
+    "ply": 6,
+    "played": "b6",
+    "best": "b6",
+    "loss": 0.05
+   },
+   {
+    "ply": 7,
+    "played": "g3",
+    "best": "g3",
+    "loss": 0.07
+   },
+   {
+    "ply": 8,
+    "played": "Bb7",
+    "best": "Bb4+",
+    "loss": 0.0
+   },
+   {
+    "ply": 9,
+    "played": "Bg2",
+    "best": "Bg2",
+    "loss": 0.12
+   },
+   {
+    "ply": 10,
+    "played": "Be7",
+    "best": "Bb4+",
+    "loss": 0.15
+   },
+   {
+    "ply": 11,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.28
+   },
+   {
+    "ply": 12,
+    "played": "O-O",
+    "best": "c6",
+    "loss": 0.0
+   },
+   {
+    "ply": 13,
+    "played": "d5",
+    "best": "d5",
+    "loss": 0.28
+   },
+   {
+    "ply": 14,
+    "played": "exd5",
+    "best": "exd5",
+    "loss": 0.0
+   },
+   {
+    "ply": 15,
+    "played": "Nh4",
+    "best": "Nd4",
+    "loss": 0.08
+   },
+   {
+    "ply": 16,
+    "played": "c6",
+    "best": "c6",
+    "loss": 0.15
+   },
+   {
+    "ply": 17,
+    "played": "cxd5",
+    "best": "cxd5",
+    "loss": 0.29
+   },
+   {
+    "ply": 18,
+    "played": "Nxd5",
+    "best": "cxd5",
+    "loss": 0.0
+   },
+   {
+    "ply": 19,
+    "played": "Nf5",
+    "best": "Nf5",
+    "loss": 0.45
+   },
+   {
+    "ply": 20,
+    "played": "Nc7",
+    "best": "Nf6",
+    "loss": 0.0
+   },
+   {
+    "ply": 21,
+    "played": "Nc3",
+    "best": "e4",
+    "loss": 0.21
+   },
+   {
+    "ply": 22,
+    "played": "d5",
+    "best": "d5",
+    "loss": 0.0
+   },
+   {
+    "ply": 23,
+    "played": "e4",
+    "best": "e4",
+    "loss": 0.19
+   },
+   {
+    "ply": 24,
+    "played": "Bf6",
+    "best": "Bf6",
+    "loss": 0.0
+   },
+   {
+    "ply": 25,
+    "played": "exd5",
+    "best": "Bf4",
+    "loss": 0.08
+   },
+   {
+    "ply": 26,
+    "played": "Nxd5",
+    "best": "cxd5",
+    "loss": 0.15
+   },
+   {
+    "ply": 27,
+    "played": "Nxd5",
+    "best": "Nxd5",
+    "loss": 0.01
+   },
+   {
+    "ply": 28,
+    "played": "cxd5",
+    "best": "cxd5",
+    "loss": 0.05
+   },
+   {
+    "ply": 29,
+    "played": "Bf4",
+    "best": "Ne3",
+    "loss": 0.0
+   },
+   {
+    "ply": 30,
+    "played": "Nc6",
+    "best": "Qd7",
+    "loss": 0.15
+   },
+   {
+    "ply": 31,
+    "played": "Bxd5",
+    "best": "Bxd5",
+    "loss": 0.05
+   },
+   {
+    "ply": 32,
+    "played": "Na5",
+    "best": "Na5",
+    "loss": 0.0
+   },
+   {
+    "ply": 33,
+    "played": "Bxb7",
+    "best": "Bxb7",
+    "loss": 0.13
+   },
+   {
+    "ply": 34,
+    "played": "Qxd1",
+    "best": "Qxd1",
+    "loss": 0.0
+   },
+   {
+    "ply": 35,
+    "played": "Raxd1",
+    "best": "Raxd1",
+    "loss": 0.15
+   },
+   {
+    "ply": 36,
+    "played": "Nxb7",
+    "best": "Nxb7",
+    "loss": null
+   }
+  ],
+  "1": [
+   {
+    "ply": 1,
+    "played": "d4",
+    "best": "d4",
+    "loss": 0.0
+   },
+   {
+    "ply": 2,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.0
+   },
+   {
+    "ply": 3,
+    "played": "c4",
+    "best": "c4",
+    "loss": 0.0
+   },
+   {
+    "ply": 4,
+    "played": "e6",
+    "best": "e6",
+    "loss": 0.0
+   },
+   {
+    "ply": 5,
+    "played": "Nf3",
+    "best": "Nf3",
+    "loss": 0.05
+   },
+   {
+    "ply": 6,
+    "played": "b6",
+    "best": "d5",
+    "loss": 0.03
+   },
+   {
+    "ply": 7,
+    "played": "a3",
+    "best": "g3",
+    "loss": 0.04
+   },
+   {
+    "ply": 8,
+    "played": "Bb7",
+    "best": "Bb7",
+    "loss": 0.08
+   },
+   {
+    "ply": 9,
+    "played": "Nc3",
+    "best": "Bf4",
+    "loss": 0.0
+   },
+   {
+    "ply": 10,
+    "played": "d5",
+    "best": "d5",
+    "loss": 0.11
+   },
+   {
+    "ply": 11,
+    "played": "cxd5",
+    "best": "Qc2",
+    "loss": 0.0
+   },
+   {
+    "ply": 12,
+    "played": "Nxd5",
+    "best": "Nxd5",
+    "loss": 0.1
+   },
+   {
+    "ply": 13,
+    "played": "Bd2",
+    "best": "Bd2",
+    "loss": 0.15
+   },
+   {
+    "ply": 14,
+    "played": "Be7",
+    "best": "Be7",
+    "loss": 0.0
+   },
+   {
+    "ply": 15,
+    "played": "Qa4+",
+    "best": "Qc2",
+    "loss": 0.39
+   },
+   {
+    "ply": 16,
+    "played": "Nd7",
+    "best": "Nd7",
+    "loss": 0.2
+   },
+   {
+    "ply": 17,
+    "played": "Nxd5",
+    "best": "Nxd5",
+    "loss": 0.11
+   },
+   {
+    "ply": 18,
+    "played": "exd5",
+    "best": "exd5",
+    "loss": 0.0
+   },
+   {
+    "ply": 19,
+    "played": "Ne5",
+    "best": "Ne5",
+    "loss": 0.03
+   },
+   {
+    "ply": 20,
+    "played": "Bd6",
+    "best": "Bd6",
+    "loss": 0.0
+   },
+   {
+    "ply": 21,
+    "played": "Nxd7",
+    "best": "Qxd7+",
+    "loss": 0.0
+   },
+   {
+    "ply": 22,
+    "played": "Qxd7",
+    "best": "Qxd7",
+    "loss": 0.02
+   },
+   {
+    "ply": 23,
+    "played": "Qxd7+",
+    "best": "Qxd7+",
+    "loss": 0.12
+   },
+   {
+    "ply": 24,
+    "played": "Kxd7",
+    "best": "Kxd7",
+    "loss": 0.0
+   },
+   {
+    "ply": 25,
+    "played": "h4",
+    "best": "g3",
+    "loss": 0.11
+   },
+   {
+    "ply": 26,
+    "played": "a5",
+    "best": "a5",
+    "loss": 0.04
+   },
+   {
+    "ply": 27,
+    "played": "Rh3",
+    "best": "g3",
+    "loss": 0.04
+   },
+   {
+    "ply": 28,
+    "played": "f5",
+    "best": "f5",
+    "loss": 0.15
+   },
+   {
+    "ply": 29,
+    "played": "Rc3",
+    "best": "Rf3",
+    "loss": 0.0
+   },
+   {
+    "ply": 30,
+    "played": "Rhe8",
+    "best": "c5",
+    "loss": 0.11
+   },
+   {
+    "ply": 31,
+    "played": "g3",
+    "best": "g3",
+    "loss": 0.08
+   },
+   {
+    "ply": 32,
+    "played": "c5",
+    "best": "Re4",
+    "loss": 0.02
+   },
+   {
+    "ply": 33,
+    "played": "dxc5",
+    "best": "Rb3",
+    "loss": 0.15
+   },
+   {
+    "ply": 34,
+    "played": "bxc5",
+    "best": "bxc5",
+    "loss": 0.31
+   },
+   {
+    "ply": 35,
+    "played": "Rac1",
+    "best": "Rac1",
+    "loss": 0.0
+   },
+   {
+    "ply": 36,
+    "played": "c4",
+    "best": "c4",
+    "loss": null
+   }
+  ],
+  "2": [
+   {
+    "ply": 1,
+    "played": "d4",
+    "best": "d4",
+    "loss": 0.0
+   },
+   {
+    "ply": 2,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.0
+   },
+   {
+    "ply": 3,
+    "played": "c4",
+    "best": "c4",
+    "loss": 0.01
+   },
+   {
+    "ply": 4,
+    "played": "e6",
+    "best": "e6",
+    "loss": 0.0
+   },
+   {
+    "ply": 5,
+    "played": "Nf3",
+    "best": "Nf3",
+    "loss": 0.04
+   },
+   {
+    "ply": 6,
+    "played": "b6",
+    "best": "d5",
+    "loss": 0.06
+   },
+   {
+    "ply": 7,
+    "played": "g3",
+    "best": "g3",
+    "loss": 0.02
+   },
+   {
+    "ply": 8,
+    "played": "Bb7",
+    "best": "Bb7",
+    "loss": 0.0
+   },
+   {
+    "ply": 9,
+    "played": "Bg2",
+    "best": "Bg2",
+    "loss": 0.0
+   },
+   {
+    "ply": 10,
+    "played": "Be7",
+    "best": "Bb4+",
+    "loss": 0.26
+   },
+   {
+    "ply": 11,
+    "played": "O-O",
+    "best": "d5",
+    "loss": 0.11
+   },
+   {
+    "ply": 12,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.16
+   },
+   {
+    "ply": 13,
+    "played": "Nc3",
+    "best": "Nc3",
+    "loss": 0.03
+   },
+   {
+    "ply": 14,
+    "played": "Ne4",
+    "best": "Ne4",
+    "loss": 0.01
+   },
+   {
+    "ply": 15,
+    "played": "Bd2",
+    "best": "Bd2",
+    "loss": 0.05
+   },
+   {
+    "ply": 16,
+    "played": "d6",
+    "best": "d5",
+    "loss": 0.11
+   },
+   {
+    "ply": 17,
+    "played": "Qc2",
+    "best": "Qc2",
+    "loss": 0.29
+   },
+   {
+    "ply": 18,
+    "played": "Nxd2",
+    "best": "Nxd2",
+    "loss": 0.0
+   },
+   {
+    "ply": 19,
+    "played": "Nxd2",
+    "best": "Nxd2",
+    "loss": 0.22
+   },
+   {
+    "ply": 20,
+    "played": "Bxg2",
+    "best": "Bxg2",
+    "loss": 0.0
+   },
+   {
+    "ply": 21,
+    "played": "Kxg2",
+    "best": "Kxg2",
+    "loss": 0.01
+   },
+   {
+    "ply": 22,
+    "played": "Nd7",
+    "best": "Bf6",
+    "loss": 0.0
+   },
+   {
+    "ply": 23,
+    "played": "Qd3",
+    "best": "e4",
+    "loss": 0.0
+   },
+   {
+    "ply": 24,
+    "played": "c6",
+    "best": "c6",
+    "loss": 0.02
+   },
+   {
+    "ply": 25,
+    "played": "a4",
+    "best": "Rac1",
+    "loss": 0.02
+   },
+   {
+    "ply": 26,
+    "played": "Bf6",
+    "best": "h6",
+    "loss": 0.07
+   },
+   {
+    "ply": 27,
+    "played": "e3",
+    "best": "f4",
+    "loss": 0.13
+   },
+   {
+    "ply": 28,
+    "played": "Rc8",
+    "best": "Qc7",
+    "loss": 0.03
+   },
+   {
+    "ply": 29,
+    "played": "Rad1",
+    "best": "h4",
+    "loss": 0.02
+   },
+   {
+    "ply": 30,
+    "played": "Re8",
+    "best": "Qe7",
+    "loss": 0.08
+   },
+   {
+    "ply": 31,
+    "played": "b4",
+    "best": "h3",
+    "loss": 0.11
+   },
+   {
+    "ply": 32,
+    "played": "a5",
+    "best": "a5",
+    "loss": 0.0
+   },
+   {
+    "ply": 33,
+    "played": "b5",
+    "best": "bxa5",
+    "loss": 0.0
+   },
+   {
+    "ply": 34,
+    "played": "c5",
+    "best": "c5",
+    "loss": 0.07
+   },
+   {
+    "ply": 35,
+    "played": "Rfe1",
+    "best": "h4",
+    "loss": 0.11
+   },
+   {
+    "ply": 36,
+    "played": "Qc7",
+    "best": "cxd4",
+    "loss": 0.0
+   },
+   {
+    "ply": 37,
+    "played": "Rc1",
+    "best": "Rc1",
+    "loss": 0.0
+   },
+   {
+    "ply": 38,
+    "played": "cxd4",
+    "best": "Qb7+",
+    "loss": null
+   }
+  ]
+ },
+ "dutch-defense": {
+  "0": [
+   {
+    "ply": 1,
+    "played": "d4",
+    "best": "d4",
+    "loss": 0.0
+   },
+   {
+    "ply": 2,
+    "played": "f5",
+    "best": "Nf6",
+    "loss": 0.23
+   },
+   {
+    "ply": 3,
+    "played": "c4",
+    "best": "Nf3",
+    "loss": 0.05
+   },
+   {
+    "ply": 4,
+    "played": "Nf6",
+    "best": "e6",
+    "loss": 0.03
+   },
+   {
+    "ply": 5,
+    "played": "g3",
+    "best": "Nh3",
+    "loss": 0.1
+   },
+   {
+    "ply": 6,
+    "played": "e6",
+    "best": "e6",
+    "loss": 0.05
+   },
+   {
+    "ply": 7,
+    "played": "Bg2",
+    "best": "Bg2",
+    "loss": 0.02
+   },
+   {
+    "ply": 8,
+    "played": "Be7",
+    "best": "Bb4+",
+    "loss": 0.03
+   },
+   {
+    "ply": 9,
+    "played": "Nf3",
+    "best": "Nf3",
+    "loss": 0.03
+   },
+   {
+    "ply": 10,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.0
+   },
+   {
+    "ply": 11,
+    "played": "O-O",
+    "best": "Qc2",
+    "loss": 0.06
+   },
+   {
+    "ply": 12,
+    "played": "c6",
+    "best": "d5",
+    "loss": 0.07
+   },
+   {
+    "ply": 13,
+    "played": "Nc3",
+    "best": "b3",
+    "loss": 0.0
+   },
+   {
+    "ply": 14,
+    "played": "d5",
+    "best": "d5",
+    "loss": 0.07
+   },
+   {
+    "ply": 15,
+    "played": "Qc2",
+    "best": "Qc2",
+    "loss": 0.0
+   },
+   {
+    "ply": 16,
+    "played": "dxc4",
+    "best": "Ne4",
+    "loss": 0.24
+   },
+   {
+    "ply": 17,
+    "played": "Re1",
+    "best": "e4",
+    "loss": 0.14
+   },
+   {
+    "ply": 18,
+    "played": "Nbd7",
+    "best": "Nbd7",
+    "loss": 0.0
+   },
+   {
+    "ply": 19,
+    "played": "a3",
+    "best": "a3",
+    "loss": 0.32
+   },
+   {
+    "ply": 20,
+    "played": "Nb6",
+    "best": "Nb6",
+    "loss": 0.0
+   },
+   {
+    "ply": 21,
+    "played": "e4",
+    "best": "e4",
+    "loss": 0.53
+   },
+   {
+    "ply": 22,
+    "played": "fxe4",
+    "best": "fxe4",
+    "loss": 0.0
+   },
+   {
+    "ply": 23,
+    "played": "Nxe4",
+    "best": "Nxe4",
+    "loss": 0.09
+   },
+   {
+    "ply": 24,
+    "played": "Nxe4",
+    "best": "Nxe4",
+    "loss": 0.06
+   },
+   {
+    "ply": 25,
+    "played": "Rxe4",
+    "best": "Qxe4",
+    "loss": 0.0
+   },
+   {
+    "ply": 26,
+    "played": "e5",
+    "best": "e5",
+    "loss": 0.52
+   },
+   {
+    "ply": 27,
+    "played": "Rxe5",
+    "best": "Rxe5",
+    "loss": 0.0
+   },
+   {
+    "ply": 28,
+    "played": "Bg4",
+    "best": "Bf6",
+    "loss": 0.11
+   },
+   {
+    "ply": 29,
+    "played": "Bg5",
+    "best": "Bg5",
+    "loss": 0.01
+   },
+   {
+    "ply": 30,
+    "played": "Bf6",
+    "best": "Bf6",
+    "loss": 0.42
+   },
+   {
+    "ply": 31,
+    "played": "Bxf6",
+    "best": "Bxf6",
+    "loss": 0.0
+   },
+   {
+    "ply": 32,
+    "played": "gxf6",
+    "best": "Qxf6",
+    "loss": 0.21
+   },
+   {
+    "ply": 33,
+    "played": "Ree1",
+    "best": "Re3",
+    "loss": 0.07
+   },
+   {
+    "ply": 34,
+    "played": "Qd7",
+    "best": "Qd7",
+    "loss": 0.0
+   },
+   {
+    "ply": 35,
+    "played": "Qc3",
+    "best": "a4",
+    "loss": null
+   }
+  ],
+  "1": [
+   {
+    "ply": 1,
+    "played": "d4",
+    "best": "d4",
+    "loss": 0.03
+   },
+   {
+    "ply": 2,
+    "played": "f5",
+    "best": "Nf6",
+    "loss": 0.28
+   },
+   {
+    "ply": 3,
+    "played": "c4",
+    "best": "Nf3",
+    "loss": 0.06
+   },
+   {
+    "ply": 4,
+    "played": "Nf6",
+    "best": "e6",
+    "loss": 0.0
+   },
+   {
+    "ply": 5,
+    "played": "g3",
+    "best": "Nc3",
+    "loss": 0.0
+   },
+   {
+    "ply": 6,
+    "played": "g6",
+    "best": "e6",
+    "loss": 0.11
+   },
+   {
+    "ply": 7,
+    "played": "Bg2",
+    "best": "Nc3",
+    "loss": 0.04
+   },
+   {
+    "ply": 8,
+    "played": "Bg7",
+    "best": "d6",
+    "loss": 0.05
+   },
+   {
+    "ply": 9,
+    "played": "Nf3",
+    "best": "Nf3",
+    "loss": 0.0
+   },
+   {
+    "ply": 10,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.01
+   },
+   {
+    "ply": 11,
+    "played": "O-O",
+    "best": "Nc3",
+    "loss": 0.24
+   },
+   {
+    "ply": 12,
+    "played": "d6",
+    "best": "d6",
+    "loss": 0.0
+   },
+   {
+    "ply": 13,
+    "played": "Nc3",
+    "best": "Nc3",
+    "loss": 0.14
+   },
+   {
+    "ply": 14,
+    "played": "c6",
+    "best": "c6",
+    "loss": 0.0
+   },
+   {
+    "ply": 15,
+    "played": "b4",
+    "best": "Re1",
+    "loss": 0.0
+   },
+   {
+    "ply": 16,
+    "played": "e5",
+    "best": "e5",
+    "loss": 0.27
+   },
+   {
+    "ply": 17,
+    "played": "dxe5",
+    "best": "dxe5",
+    "loss": 0.0
+   },
+   {
+    "ply": 18,
+    "played": "dxe5",
+    "best": "dxe5",
+    "loss": 0.13
+   },
+   {
+    "ply": 19,
+    "played": "e4",
+    "best": "e4",
+    "loss": 0.08
+   },
+   {
+    "ply": 20,
+    "played": "Qxd1",
+    "best": "Qxd1",
+    "loss": 0.03
+   },
+   {
+    "ply": 21,
+    "played": "Rxd1",
+    "best": "Rxd1",
+    "loss": 0.12
+   },
+   {
+    "ply": 22,
+    "played": "Re8",
+    "best": "Be6",
+    "loss": 0.0
+   },
+   {
+    "ply": 23,
+    "played": "Rb1",
+    "best": "b5",
+    "loss": 0.0
+   },
+   {
+    "ply": 24,
+    "played": "Be6",
+    "best": "Na6",
+    "loss": 0.13
+   },
+   {
+    "ply": 25,
+    "played": "c5",
+    "best": "c5",
+    "loss": 0.0
+   },
+   {
+    "ply": 26,
+    "played": "Nbd7",
+    "best": "Nbd7",
+    "loss": 0.17
+   },
+   {
+    "ply": 27,
+    "played": "Ng5",
+    "best": "Ng5",
+    "loss": 0.38
+   },
+   {
+    "ply": 28,
+    "played": "Bc4",
+    "best": "Bc4",
+    "loss": 0.0
+   },
+   {
+    "ply": 29,
+    "played": "exf5",
+    "best": "b5",
+    "loss": 0.17
+   },
+   {
+    "ply": 30,
+    "played": "gxf5",
+    "best": "gxf5",
+    "loss": 0.0
+   },
+   {
+    "ply": 31,
+    "played": "Bh3",
+    "best": "Bh3",
+    "loss": 0.0
+   },
+   {
+    "ply": 32,
+    "played": "Nd5",
+    "best": "h6",
+    "loss": 0.15
+   },
+   {
+    "ply": 33,
+    "played": "Nxd5",
+    "best": "Nxd5",
+    "loss": 0.21
+   },
+   {
+    "ply": 34,
+    "played": "cxd5",
+    "best": "cxd5",
+    "loss": 0.29
+   },
+   {
+    "ply": 35,
+    "played": "Bxf5",
+    "best": "Bxf5",
+    "loss": null
+   }
+  ],
+  "2": [
+   {
+    "ply": 1,
+    "played": "d4",
+    "best": "d4",
+    "loss": 0.0
+   },
+   {
+    "ply": 2,
+    "played": "f5",
+    "best": "Nf6",
+    "loss": 0.34
+   },
+   {
+    "ply": 3,
+    "played": "g3",
+    "best": "Nf3",
+    "loss": 0.0
+   },
+   {
+    "ply": 4,
+    "played": "Nf6",
+    "best": "e6",
+    "loss": 0.02
+   },
+   {
+    "ply": 5,
+    "played": "Bg2",
+    "best": "Nf3",
+    "loss": 0.0
+   },
+   {
+    "ply": 6,
+    "played": "e6",
+    "best": "e6",
+    "loss": 0.0
+   },
+   {
+    "ply": 7,
+    "played": "Nf3",
+    "best": "Nf3",
+    "loss": 0.06
+   },
+   {
+    "ply": 8,
+    "played": "Be7",
+    "best": "d5",
+    "loss": 0.0
+   },
+   {
+    "ply": 9,
+    "played": "O-O",
+    "best": "c4",
+    "loss": 0.01
+   },
+   {
+    "ply": 10,
+    "played": "O-O",
+    "best": "Ne4",
+    "loss": 0.0
+   },
+   {
+    "ply": 11,
+    "played": "c4",
+    "best": "c4",
+    "loss": 0.01
+   },
+   {
+    "ply": 12,
+    "played": "d6",
+    "best": "d5",
+    "loss": 0.04
+   },
+   {
+    "ply": 13,
+    "played": "Nc3",
+    "best": "b3",
+    "loss": 0.09
+   },
+   {
+    "ply": 14,
+    "played": "Ne4",
+    "best": "Ne4",
+    "loss": 0.21
+   },
+   {
+    "ply": 15,
+    "played": "Nxe4",
+    "best": "Qc2",
+    "loss": 0.29
+   },
+   {
+    "ply": 16,
+    "played": "fxe4",
+    "best": "fxe4",
+    "loss": 0.0
+   },
+   {
+    "ply": 17,
+    "played": "Nd2",
+    "best": "Ne1",
+    "loss": 0.04
+   },
+   {
+    "ply": 18,
+    "played": "d5",
+    "best": "d5",
+    "loss": 0.13
+   },
+   {
+    "ply": 19,
+    "played": "f3",
+    "best": "f3",
+    "loss": 0.06
+   },
+   {
+    "ply": 20,
+    "played": "Nc6",
+    "best": "Nc6",
+    "loss": 0.25
+   },
+   {
+    "ply": 21,
+    "played": "cxd5",
+    "best": "e3",
+    "loss": 0.16
+   },
+   {
+    "ply": 22,
+    "played": "exf3",
+    "best": "exd5",
+    "loss": 0.0
+   },
+   {
+    "ply": 23,
+    "played": "Nxf3",
+    "best": "Nxf3",
+    "loss": 0.3
+   },
+   {
+    "ply": 24,
+    "played": "exd5",
+    "best": "exd5",
+    "loss": 0.0
+   },
+   {
+    "ply": 25,
+    "played": "Bf4",
+    "best": "Bf4",
+    "loss": 0.23
+   },
+   {
+    "ply": 26,
+    "played": "a5",
+    "best": "a5",
+    "loss": 0.0
+   },
+   {
+    "ply": 27,
+    "played": "Qa4",
+    "best": "Rc1",
+    "loss": 0.0
+   },
+   {
+    "ply": 28,
+    "played": "Ra6",
+    "best": "Ra6",
+    "loss": 0.0
+   },
+   {
+    "ply": 29,
+    "played": "h4",
+    "best": "Ne5",
+    "loss": 0.14
+   },
+   {
+    "ply": 30,
+    "played": "Rb6",
+    "best": "Bd6",
+    "loss": 0.06
+   },
+   {
+    "ply": 31,
+    "played": "Ne5",
+    "best": "Ne5",
+    "loss": 0.08
+   },
+   {
+    "ply": 32,
+    "played": "Nxe5",
+    "best": "Nxe5",
+    "loss": 0.0
+   },
+   {
+    "ply": 33,
+    "played": "Bxe5",
+    "best": "Bxe5",
+    "loss": 0.07
+   },
+   {
+    "ply": 34,
+    "played": "Rxf1+",
+    "best": "Rxf1+",
+    "loss": 0.03
+   },
+   {
+    "ply": 35,
+    "played": "Rxf1",
+    "best": "Rxf1",
+    "loss": 0.14
+   },
+   {
+    "ply": 36,
+    "played": "c6",
+    "best": "c6",
+    "loss": 0.04
+   },
+   {
+    "ply": 37,
+    "played": "Qc2",
+    "best": "Qc2",
+    "loss": null
+   }
+  ]
+ },
+ "english-symmetrical-defense": {
+  "0": [
+   {
+    "ply": 1,
+    "played": "c4",
+    "best": "d4",
+    "loss": 0.5
+   },
+   {
+    "ply": 2,
+    "played": "c5",
+    "best": "e5",
+    "loss": 0.39
+   },
+   {
+    "ply": 3,
+    "played": "Nc3",
+    "best": "Nf3",
+    "loss": 0.19
+   },
+   {
+    "ply": 4,
+    "played": "Nc6",
+    "best": "g6",
+    "loss": 0.06
+   },
+   {
+    "ply": 5,
+    "played": "g3",
+    "best": "e3",
+    "loss": 0.1
+   },
+   {
+    "ply": 6,
+    "played": "g6",
+    "best": "g6",
+    "loss": 0.0
+   },
+   {
+    "ply": 7,
+    "played": "Bg2",
+    "best": "Nf3",
+    "loss": 0.12
+   },
+   {
+    "ply": 8,
+    "played": "Bg7",
+    "best": "Bg7",
+    "loss": 0.0
+   },
+   {
+    "ply": 9,
+    "played": "Nf3",
+    "best": "d3",
+    "loss": 0.11
+   },
+   {
+    "ply": 10,
+    "played": "Nf6",
+    "best": "e5",
+    "loss": 0.32
+   },
+   {
+    "ply": 11,
+    "played": "O-O",
+    "best": "d4",
+    "loss": 0.18
+   },
+   {
+    "ply": 12,
+    "played": "O-O",
+    "best": "e5",
+    "loss": 0.0
+   },
+   {
+    "ply": 13,
+    "played": "d4",
+    "best": "d4",
+    "loss": 0.19
+   },
+   {
+    "ply": 14,
+    "played": "d6",
+    "best": "cxd4",
+    "loss": 0.0
+   },
+   {
+    "ply": 15,
+    "played": "h3",
+    "best": "d5",
+    "loss": 0.53
+   },
+   {
+    "ply": 16,
+    "played": "cxd4",
+    "best": "cxd4",
+    "loss": 0.0
+   },
+   {
+    "ply": 17,
+    "played": "Nxd4",
+    "best": "Nxd4",
+    "loss": 0.06
+   },
+   {
+    "ply": 18,
+    "played": "Nxd4",
+    "best": "Nxd4",
+    "loss": 0.41
+   },
+   {
+    "ply": 19,
+    "played": "Qxd4",
+    "best": "Qxd4",
+    "loss": 0.0
+   },
+   {
+    "ply": 20,
+    "played": "Be6",
+    "best": "Be6",
+    "loss": 0.0
+   },
+   {
+    "ply": 21,
+    "played": "Qh4",
+    "best": "Qh4",
+    "loss": 0.1
+   },
+   {
+    "ply": 22,
+    "played": "Rc8",
+    "best": "Rc8",
+    "loss": 0.06
+   },
+   {
+    "ply": 23,
+    "played": "b3",
+    "best": "b3",
+    "loss": 0.0
+   },
+   {
+    "ply": 24,
+    "played": "d5",
+    "best": "Rc5",
+    "loss": 0.09
+   },
+   {
+    "ply": 25,
+    "played": "Rd1",
+    "best": "Rd1",
+    "loss": 0.35
+   },
+   {
+    "ply": 26,
+    "played": "Qa5",
+    "best": "Qa5",
+    "loss": 0.0
+   },
+   {
+    "ply": 27,
+    "played": "cxd5",
+    "best": "cxd5",
+    "loss": 0.0
+   },
+   {
+    "ply": 28,
+    "played": "Nxd5",
+    "best": "Nxd5",
+    "loss": 0.09
+   },
+   {
+    "ply": 29,
+    "played": "Bxd5",
+    "best": "Nxd5",
+    "loss": 0.0
+   },
+   {
+    "ply": 30,
+    "played": "Qxc3",
+    "best": "Qxc3",
+    "loss": 0.0
+   },
+   {
+    "ply": 31,
+    "played": "Bd2",
+    "best": "Bd2",
+    "loss": 0.02
+   },
+   {
+    "ply": 32,
+    "played": "Qe5",
+    "best": "Qe5",
+    "loss": 0.01
+   },
+   {
+    "ply": 33,
+    "played": "Bf3",
+    "best": "Bf3",
+    "loss": 0.0
+   },
+   {
+    "ply": 34,
+    "played": "Rfd8",
+    "best": "Rfd8",
+    "loss": 0.0
+   },
+   {
+    "ply": 35,
+    "played": "Be3",
+    "best": "Be3",
+    "loss": 0.0
+   },
+   {
+    "ply": 36,
+    "played": "Qa5",
+    "best": "Qa5",
+    "loss": null
+   }
+  ],
+  "1": [
+   {
+    "ply": 1,
+    "played": "c4",
+    "best": "d4",
+    "loss": 0.41
+   },
+   {
+    "ply": 2,
+    "played": "c5",
+    "best": "e5",
+    "loss": 0.49
+   },
+   {
+    "ply": 3,
+    "played": "Nf3",
+    "best": "Nf3",
+    "loss": 0.03
+   },
+   {
+    "ply": 4,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.0
+   },
+   {
+    "ply": 5,
+    "played": "Nc3",
+    "best": "Nc3",
+    "loss": 0.1
+   },
+   {
+    "ply": 6,
+    "played": "Nc6",
+    "best": "d5",
+    "loss": 0.11
+   },
+   {
+    "ply": 7,
+    "played": "g3",
+    "best": "d4",
+    "loss": 0.16
+   },
+   {
+    "ply": 8,
+    "played": "g6",
+    "best": "d5",
+    "loss": 0.46
+   },
+   {
+    "ply": 9,
+    "played": "Bg2",
+    "best": "Bg2",
+    "loss": 0.0
+   },
+   {
+    "ply": 10,
+    "played": "Bg7",
+    "best": "Bg7",
+    "loss": 0.02
+   },
+   {
+    "ply": 11,
+    "played": "O-O",
+    "best": "d4",
+    "loss": 0.12
+   },
+   {
+    "ply": 12,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.03
+   },
+   {
+    "ply": 13,
+    "played": "d4",
+    "best": "d4",
+    "loss": 0.0
+   },
+   {
+    "ply": 14,
+    "played": "d6",
+    "best": "d6",
+    "loss": 0.04
+   },
+   {
+    "ply": 15,
+    "played": "d5",
+    "best": "d5",
+    "loss": 0.0
+   },
+   {
+    "ply": 16,
+    "played": "Na5",
+    "best": "Na5",
+    "loss": 0.0
+   },
+   {
+    "ply": 17,
+    "played": "Nd2",
+    "best": "Nd2",
+    "loss": 0.28
+   },
+   {
+    "ply": 18,
+    "played": "Rb8",
+    "best": "e6",
+    "loss": 0.16
+   },
+   {
+    "ply": 19,
+    "played": "Rb1",
+    "best": "Rb1",
+    "loss": 0.22
+   },
+   {
+    "ply": 20,
+    "played": "a6",
+    "best": "a6",
+    "loss": 0.0
+   },
+   {
+    "ply": 21,
+    "played": "b3",
+    "best": "b3",
+    "loss": 0.0
+   },
+   {
+    "ply": 22,
+    "played": "b5",
+    "best": "b5",
+    "loss": 0.25
+   },
+   {
+    "ply": 23,
+    "played": "Bb2",
+    "best": "Bb2",
+    "loss": 0.0
+   },
+   {
+    "ply": 24,
+    "played": "bxc4",
+    "best": "bxc4",
+    "loss": 0.16
+   },
+   {
+    "ply": 25,
+    "played": "bxc4",
+    "best": "bxc4",
+    "loss": 0.0
+   },
+   {
+    "ply": 26,
+    "played": "Bh6",
+    "best": "Bh6",
+    "loss": 0.26
+   },
+   {
+    "ply": 27,
+    "played": "Ba1",
+    "best": "Ba1",
+    "loss": 0.0
+   },
+   {
+    "ply": 28,
+    "played": "Rb4",
+    "best": "Rb4",
+    "loss": 0.0
+   },
+   {
+    "ply": 29,
+    "played": "Rxb4",
+    "best": "Rxb4",
+    "loss": 0.0
+   },
+   {
+    "ply": 30,
+    "played": "cxb4",
+    "best": "cxb4",
+    "loss": 0.0
+   },
+   {
+    "ply": 31,
+    "played": "Nce4",
+    "best": "Nce4",
+    "loss": 0.3
+   },
+   {
+    "ply": 32,
+    "played": "Nxe4",
+    "best": "Nxe4",
+    "loss": 0.0
+   },
+   {
+    "ply": 33,
+    "played": "Nxe4",
+    "best": "Nxe4",
+    "loss": 0.63
+   },
+   {
+    "ply": 34,
+    "played": "Nb7",
+    "best": "Nb7",
+    "loss": 0.0
+   },
+   {
+    "ply": 35,
+    "played": "Qd4",
+    "best": "Qd4",
+    "loss": null
+   }
+  ],
+  "2": [
+   {
+    "ply": 1,
+    "played": "c4",
+    "best": "d4",
+    "loss": 0.34
+   },
+   {
+    "ply": 2,
+    "played": "c5",
+    "best": "e5",
+    "loss": 0.44
+   },
+   {
+    "ply": 3,
+    "played": "Nc3",
+    "best": "Nf3",
+    "loss": 0.15
+   },
+   {
+    "ply": 4,
+    "played": "Nc6",
+    "best": "g6",
+    "loss": 0.11
+   },
+   {
+    "ply": 5,
+    "played": "g3",
+    "best": "Nf3",
+    "loss": 0.07
+   },
+   {
+    "ply": 6,
+    "played": "g6",
+    "best": "g6",
+    "loss": 0.0
+   },
+   {
+    "ply": 7,
+    "played": "Bg2",
+    "best": "Nf3",
+    "loss": 0.0
+   },
+   {
+    "ply": 8,
+    "played": "Bg7",
+    "best": "Bg7",
+    "loss": 0.0
+   },
+   {
+    "ply": 9,
+    "played": "Nf3",
+    "best": "Nf3",
+    "loss": 0.0
+   },
+   {
+    "ply": 10,
+    "played": "Nf6",
+    "best": "e5",
+    "loss": 0.42
+   },
+   {
+    "ply": 11,
+    "played": "O-O",
+    "best": "d4",
+    "loss": 0.23
+   },
+   {
+    "ply": 12,
+    "played": "O-O",
+    "best": "d6",
+    "loss": 0.12
+   },
+   {
+    "ply": 13,
+    "played": "d3",
+    "best": "d4",
+    "loss": 0.36
+   },
+   {
+    "ply": 14,
+    "played": "d6",
+    "best": "d5",
+    "loss": 0.25
+   },
+   {
+    "ply": 15,
+    "played": "Rb1",
+    "best": "d4",
+    "loss": 0.02
+   },
+   {
+    "ply": 16,
+    "played": "a6",
+    "best": "d5",
+    "loss": 0.32
+   },
+   {
+    "ply": 17,
+    "played": "b3",
+    "best": "a3",
+    "loss": 0.33
+   },
+   {
+    "ply": 18,
+    "played": "Bd7",
+    "best": "Rb8",
+    "loss": 0.07
+   },
+   {
+    "ply": 19,
+    "played": "Bb2",
+    "best": "a3",
+    "loss": 0.05
+   },
+   {
+    "ply": 20,
+    "played": "b5",
+    "best": "b5",
+    "loss": 0.0
+   },
+   {
+    "ply": 21,
+    "played": "d4",
+    "best": "Re1",
+    "loss": 0.0
+   },
+   {
+    "ply": 22,
+    "played": "bxc4",
+    "best": "bxc4",
+    "loss": 0.14
+   },
+   {
+    "ply": 23,
+    "played": "dxc5",
+    "best": "dxc5",
+    "loss": 0.13
+   },
+   {
+    "ply": 24,
+    "played": "cxb3",
+    "best": "cxb3",
+    "loss": 0.0
+   },
+   {
+    "ply": 25,
+    "played": "axb3",
+    "best": "axb3",
+    "loss": 0.03
+   },
+   {
+    "ply": 26,
+    "played": "dxc5",
+    "best": "dxc5",
+    "loss": 0.0
+   },
+   {
+    "ply": 27,
+    "played": "Na4",
+    "best": "Na4",
+    "loss": 0.07
+   },
+   {
+    "ply": 28,
+    "played": "Nb4",
+    "best": "Rc8",
+    "loss": 0.0
+   },
+   {
+    "ply": 29,
+    "played": "Nxc5",
+    "best": "Ne5",
+    "loss": 0.0
+   },
+   {
+    "ply": 30,
+    "played": "Bc6",
+    "best": "Bc6",
+    "loss": 0.0
+   },
+   {
+    "ply": 31,
+    "played": "Qxd8",
+    "best": "Rc1",
+    "loss": 0.0
+   },
+   {
+    "ply": 32,
+    "played": "Raxd8",
+    "best": "Rfxd8",
+    "loss": 0.03
+   },
+   {
+    "ply": 33,
+    "played": "Rfc1",
+    "best": "Rfc1",
+    "loss": 0.14
+   },
+   {
+    "ply": 34,
+    "played": "Na2",
+    "best": "Na2",
+    "loss": 0.02
+   },
+   {
+    "ply": 35,
+    "played": "Rc2",
+    "best": "Rc2",
+    "loss": 0.0
+   },
+   {
+    "ply": 36,
+    "played": "Nb4",
+    "best": "Nb4",
+    "loss": 0.0
+   },
+   {
+    "ply": 37,
+    "played": "Rc4",
+    "best": "Rc4",
+    "loss": null
+   }
+  ]
+ },
+ "budapest-defense": {
+  "0": [
+   {
+    "ply": 1,
+    "played": "d4",
+    "best": "e4",
+    "loss": 0.09
+   },
+   {
+    "ply": 2,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.0
+   },
+   {
+    "ply": 3,
+    "played": "c4",
+    "best": "c4",
+    "loss": 0.0
+   },
+   {
+    "ply": 4,
+    "played": "e5",
+    "best": "e6",
+    "loss": 0.17
+   },
+   {
+    "ply": 5,
+    "played": "dxe5",
+    "best": "dxe5",
+    "loss": 0.41
+   },
+   {
+    "ply": 6,
+    "played": "Ng4",
+    "best": "Ng4",
+    "loss": 0.0
+   },
+   {
+    "ply": 7,
+    "played": "Nf3",
+    "best": "Nf3",
+    "loss": 0.02
+   },
+   {
+    "ply": 8,
+    "played": "Nc6",
+    "best": "Bc5",
+    "loss": 0.1
+   },
+   {
+    "ply": 9,
+    "played": "Bf4",
+    "best": "Bg5",
+    "loss": 0.11
+   },
+   {
+    "ply": 10,
+    "played": "Bb4+",
+    "best": "Bb4+",
+    "loss": 0.0
+   },
+   {
+    "ply": 11,
+    "played": "Nbd2",
+    "best": "Nbd2",
+    "loss": 0.1
+   },
+   {
+    "ply": 12,
+    "played": "d6",
+    "best": "d6",
+    "loss": 0.31
+   },
+   {
+    "ply": 13,
+    "played": "Bg5",
+    "best": "Bg5",
+    "loss": 0.1
+   },
+   {
+    "ply": 14,
+    "played": "Qd7",
+    "best": "Qd7",
+    "loss": 0.0
+   },
+   {
+    "ply": 15,
+    "played": "exd6",
+    "best": "exd6",
+    "loss": 0.0
+   },
+   {
+    "ply": 16,
+    "played": "h6",
+    "best": "Bxd6",
+    "loss": 0.04
+   },
+   {
+    "ply": 17,
+    "played": "Bh4",
+    "best": "Bh4",
+    "loss": 0.03
+   },
+   {
+    "ply": 18,
+    "played": "g5",
+    "best": "Bxd6",
+    "loss": 0.05
+   },
+   {
+    "ply": 19,
+    "played": "Bg3",
+    "best": "Bg3",
+    "loss": 0.0
+   },
+   {
+    "ply": 20,
+    "played": "Bxd6",
+    "best": "Bxd6",
+    "loss": 0.11
+   },
+   {
+    "ply": 21,
+    "played": "Qb3",
+    "best": "Qc2",
+    "loss": 0.11
+   },
+   {
+    "ply": 22,
+    "played": "Bxg3",
+    "best": "Bxg3",
+    "loss": 0.12
+   },
+   {
+    "ply": 23,
+    "played": "hxg3",
+    "best": "hxg3",
+    "loss": 0.01
+   },
+   {
+    "ply": 24,
+    "played": "Qe7",
+    "best": "Qe7",
+    "loss": 0.0
+   },
+   {
+    "ply": 25,
+    "played": "Qc3",
+    "best": "Qc3",
+    "loss": 0.0
+   },
+   {
+    "ply": 26,
+    "played": "Rf8",
+    "best": "Rf8",
+    "loss": 0.12
+   },
+   {
+    "ply": 27,
+    "played": "e3",
+    "best": "e3",
+    "loss": 0.05
+   },
+   {
+    "ply": 28,
+    "played": "Bf5",
+    "best": "Bf5",
+    "loss": 0.02
+   },
+   {
+    "ply": 29,
+    "played": "Bd3",
+    "best": "a3",
+    "loss": 0.0
+   },
+   {
+    "ply": 30,
+    "played": "Bd7",
+    "best": "Bg6",
+    "loss": 0.5
+   },
+   {
+    "ply": 31,
+    "played": "Rb1",
+    "best": "c5",
+    "loss": 0.07
+   },
+   {
+    "ply": 32,
+    "played": "O-O-O",
+    "best": "O-O-O",
+    "loss": 0.0
+   },
+   {
+    "ply": 33,
+    "played": "b4",
+    "best": "b4",
+    "loss": 0.06
+   },
+   {
+    "ply": 34,
+    "played": "Nxe3",
+    "best": "Kb8",
+    "loss": 0.21
+   },
+   {
+    "ply": 35,
+    "played": "fxe3",
+    "best": "fxe3",
+    "loss": null
+   }
+  ],
+  "1": [
+   {
+    "ply": 1,
+    "played": "d4",
+    "best": "e4",
+    "loss": 0.12
+   },
+   {
+    "ply": 2,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.0
+   },
+   {
+    "ply": 3,
+    "played": "c4",
+    "best": "c4",
+    "loss": 0.0
+   },
+   {
+    "ply": 4,
+    "played": "e5",
+    "best": "e6",
+    "loss": 0.4
+   },
+   {
+    "ply": 5,
+    "played": "dxe5",
+    "best": "dxe5",
+    "loss": 0.19
+   },
+   {
+    "ply": 6,
+    "played": "Ng4",
+    "best": "Ng4",
+    "loss": 0.06
+   },
+   {
+    "ply": 7,
+    "played": "Nf3",
+    "best": "e4",
+    "loss": 0.41
+   },
+   {
+    "ply": 8,
+    "played": "Bb4+",
+    "best": "Nc6",
+    "loss": 0.55
+   },
+   {
+    "ply": 9,
+    "played": "Bd2",
+    "best": "Nc3",
+    "loss": 0.22
+   },
+   {
+    "ply": 10,
+    "played": "Nc6",
+    "best": "Bc5",
+    "loss": 1.52
+   },
+   {
+    "ply": 11,
+    "played": "Bxb4",
+    "best": "Bxb4",
+    "loss": null
+   }
+  ],
+  "2": [
+   {
+    "ply": 1,
+    "played": "d4",
+    "best": "e4",
+    "loss": 0.04
+   },
+   {
+    "ply": 2,
+    "played": "Nf6",
+    "best": "Nf6",
+    "loss": 0.01
+   },
+   {
+    "ply": 3,
+    "played": "c4",
+    "best": "c4",
+    "loss": 0.0
+   },
+   {
+    "ply": 4,
+    "played": "e5",
+    "best": "e6",
+    "loss": 0.53
+   },
+   {
+    "ply": 5,
+    "played": "dxe5",
+    "best": "dxe5",
+    "loss": 0.0
+   },
+   {
+    "ply": 6,
+    "played": "Ng4",
+    "best": "Ng4",
+    "loss": 0.0
+   },
+   {
+    "ply": 7,
+    "played": "Nf3",
+    "best": "e4",
+    "loss": 0.25
+   },
+   {
+    "ply": 8,
+    "played": "Nc6",
+    "best": "Nc6",
+    "loss": 0.04
+   },
+   {
+    "ply": 9,
+    "played": "Bf4",
+    "best": "Nc3",
+    "loss": 0.09
+   },
+   {
+    "ply": 10,
+    "played": "Bb4+",
+    "best": "Bb4+",
+    "loss": 0.12
+   },
+   {
+    "ply": 11,
+    "played": "Nbd2",
+    "best": "Nc3",
+    "loss": 0.08
+   },
+   {
+    "ply": 12,
+    "played": "Qe7",
+    "best": "Qe7",
+    "loss": 0.04
+   },
+   {
+    "ply": 13,
+    "played": "a3",
+    "best": "e3",
+    "loss": 0.17
+   },
+   {
+    "ply": 14,
+    "played": "Ngxe5",
+    "best": "Ngxe5",
+    "loss": 0.0
+   },
+   {
+    "ply": 15,
+    "played": "Nxe5",
+    "best": "Nxe5",
+    "loss": 0.0
+   },
+   {
+    "ply": 16,
+    "played": "Nxe5",
+    "best": "Nxe5",
+    "loss": 0.17
+   },
+   {
+    "ply": 17,
+    "played": "e3",
+    "best": "e3",
+    "loss": 0.0
+   },
+   {
+    "ply": 18,
+    "played": "Bxd2+",
+    "best": "Bxd2+",
+    "loss": 0.07
+   },
+   {
+    "ply": 19,
+    "played": "Qxd2",
+    "best": "Qxd2",
+    "loss": 0.01
+   },
+   {
+    "ply": 20,
+    "played": "d6",
+    "best": "d6",
+    "loss": 0.0
+   },
+   {
+    "ply": 21,
+    "played": "Be2",
+    "best": "Be2",
+    "loss": 0.12
+   },
+   {
+    "ply": 22,
+    "played": "b6",
+    "best": "O-O",
+    "loss": 0.0
+   },
+   {
+    "ply": 23,
+    "played": "Qd5",
+    "best": "O-O",
+    "loss": 0.05
+   },
+   {
+    "ply": 24,
+    "played": "Rb8",
+    "best": "Rb8",
+    "loss": 0.18
+   },
+   {
+    "ply": 25,
+    "played": "Qd4",
+    "best": "O-O",
+    "loss": 0.0
+   },
+   {
+    "ply": 26,
+    "played": "O-O",
+    "best": "O-O",
+    "loss": 0.08
+   },
+   {
+    "ply": 27,
+    "played": "O-O",
+    "best": "Bg3",
+    "loss": 0.01
+   },
+   {
+    "ply": 28,
+    "played": "h6",
+    "best": "Re8",
+    "loss": 0.0
+   },
+   {
+    "ply": 29,
+    "played": "b4",
+    "best": "b4",
+    "loss": 0.11
+   },
+   {
+    "ply": 30,
+    "played": "Re8",
+    "best": "Re8",
+    "loss": 0.0
+   },
+   {
+    "ply": 31,
+    "played": "Rfe1",
+    "best": "Rfd1",
+    "loss": 0.14
+   },
+   {
+    "ply": 32,
+    "played": "a5",
+    "best": "Bb7",
+    "loss": 0.0
+   },
+   {
+    "ply": 33,
+    "played": "Bg3",
+    "best": "c5",
+    "loss": 0.05
+   },
+   {
+    "ply": 34,
+    "played": "Ra8",
+    "best": "Ra8",
+    "loss": 0.0
+   },
+   {
+    "ply": 35,
+    "played": "Qe4",
+    "best": "Qe4",
+    "loss": 0.0
+   },
+   {
+    "ply": 36,
+    "played": "Rb8",
+    "best": "Bd7",
+    "loss": null
+   }
+  ]
+ }
+}
